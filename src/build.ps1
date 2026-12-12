@@ -17,9 +17,10 @@ $csc = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 if ($LASTEXITCODE -ne 0) { exit 1 }
 foreach ($d in 'Decrypted games', 'output\Translated games', 'output\Projects', 'bin\licenses') { New-Item -ItemType Directory -Force (Join-Path $root $d) | Out-Null }
 Copy-Item (Join-Path $repo 'LICENSE'), (Join-Path $repo 'THIRD-PARTY-NOTICES.md') $root -Force
-$readme = (Get-Content (Join-Path $repo 'README.md') -Raw -Encoding UTF8) -replace 'src/package/banner.png', 'bin/banner.png'
+$readme = (Get-Content (Join-Path $repo 'README.md') -Raw -Encoding UTF8) -replace 'src/package/banner-opensource.png', 'bin/banner.png'
 [IO.File]::WriteAllText((Join-Path $root 'README.md'), $readme)
-Copy-Item package\LEEME.txt, package\banner.png (Join-Path $root 'bin') -Force
+Copy-Item package\LEEME.txt (Join-Path $root 'bin') -Force
+Copy-Item package\banner-opensource.png (Join-Path $root 'bin\banner.png') -Force
 Copy-Item (Join-Path $repo 'licenses\*') (Join-Path $root 'bin\licenses') -Force
 $rulesOut = Join-Path $root 'bin\Data\formatos'
 if (Test-Path $rulesOut) { Remove-Item -Recurse -Force $rulesOut }
@@ -32,7 +33,8 @@ New-Item -ItemType Directory -Force $stage | Out-Null
 Copy-Item "$root\Kiri.exe", "$root\README.md", "$root\LICENSE", "$root\THIRD-PARTY-NOTICES.md" $stage
 foreach ($d in 'Decrypted games', 'output\Translated games', 'output\Projects', 'bin\licenses') { New-Item -ItemType Directory -Force (Join-Path $stage $d) | Out-Null }
 Copy-Item $app (Join-Path $stage 'bin\Kiri') -Recurse
-Copy-Item package\LEEME.txt, package\banner.png (Join-Path $stage 'bin')
+Copy-Item package\LEEME.txt (Join-Path $stage 'bin')
+Copy-Item package\banner-opensource.png (Join-Path $stage 'bin\banner.png')
 Copy-Item (Join-Path $repo 'licenses\*') (Join-Path $stage 'bin\licenses')
 New-Item -ItemType Directory -Force (Join-Path $stage 'bin\Data\formatos') | Out-Null
 Copy-Item Data\formatos\*.json (Join-Path $stage 'bin\Data\formatos')

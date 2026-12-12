@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/package/banner.png" alt="Kiri 3ds Universal Translator" width="100%">
+  <img src="src/package/banner-opensource.png" alt="Kiri 3ds Universal Translator" width="100%">
 </p>
 
 # Kiri 3ds Universal Translator — Open Source 1.0.0
