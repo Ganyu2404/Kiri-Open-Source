@@ -120,6 +120,15 @@ public partial class WorkspaceView : UserControl
 		}
 	}
 
+	public void ShowPictures(string? name)
+	{
+		Go("images");
+		if (name != null && views.TryGetValue("images", out FrameworkElement? page) && page is ImagesView images)
+		{
+			images.Search(name);
+		}
+	}
+
 	private void Show(string view)
 	{
 		if (!(view == Current))

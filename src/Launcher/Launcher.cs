@@ -10,8 +10,8 @@ using System.Text;
 [assembly: AssemblyTitle("Kiri")]
 [assembly: AssemblyProduct("Kiri 3ds Universal Translator")]
 [assembly: AssemblyCompany("KiriLUL")]
-[assembly: AssemblyVersion("1.1.4.0")]
-[assembly: AssemblyFileVersion("1.1.4.0")]
+[assembly: AssemblyVersion("1.1.5.0")]
+[assembly: AssemblyFileVersion("1.1.5.0")]
 
 static class Launcher
 {

@@ -1297,12 +1297,39 @@ public partial class TextsView : UserControl
 		}
 	}
 
+	// Some words on screen are drawn, not written. Show the way to the picture.
+	private void AddPictureHint()
+	{
+		if (Editor.IsEnabled && Original.Document != null && project.Index.Images.Count > 0)
+		{
+			string original = Serialize(Original.Document.ContentStart, Original.Document.ContentEnd);
+			string? picture = PictureTexts.Find(project, original);
+			TextBlock note = new TextBlock
+			{
+				TextWrapping = TextWrapping.Wrap,
+				FontSize = picture == null ? 11.0 : 12.0,
+				Margin = new Thickness(2.0, 0.0, 0.0, 4.0)
+			};
+			note.SetResourceReference(TextBlock.ForegroundProperty, picture == null ? "Faint" : "WarnText");
+			note.Inlines.Add(new Run(picture == null ? Tr.T("¿En el juego sigue igual? Puede estar dibujado en una imagen.") + " " : Tr.T("En el juego esto es un dibujo: cambiar el texto no lo cambia. Edita la imagen.") + " "));
+			Hyperlink link = new Hyperlink(new Run(picture == null ? Tr.T("Ver imágenes") : Tr.T("Ver esa imagen")));
+			link.SetResourceReference(TextElement.ForegroundProperty, "Accent");
+			link.Click += (object _, RoutedEventArgs _) =>
+			{
+				Shell.Workspace?.ShowPictures(picture);
+			};
+			note.Inlines.Add(link);
+			Warnings.Children.Add(note);
+		}
+	}
+
 	private void Refresh()
 	{
 		string text = ((current == null) ? "" : EditorText());
 		Placeholder.Visibility = ((text.Length != 0 || current == null) ? Visibility.Collapsed : Visibility.Visible);
 		RenderPreview((text.Length > 0) ? text : (current?.Original ?? ""), text.Length > 0);
 		Warnings.Children.Clear();
+		AddPictureHint();
 		if (current == null)
 		{
 			return;

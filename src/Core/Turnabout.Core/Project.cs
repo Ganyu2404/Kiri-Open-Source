@@ -1517,6 +1517,41 @@ public sealed partial class Project
 				}
 			}
 			SyncKeys();
+			FixOldPictures();
+		}
+	}
+
+	// Once per project: repair 16 colour pictures that were saved by Kiri 1.1.4.
+	private void FixOldPictures()
+	{
+		if (Meta["sd3_order"] != null)
+		{
+			return;
+		}
+		try
+		{
+			string folder = Path.Combine(Dir, "images");
+			foreach (string file in Directory.Exists(folder) ? Directory.GetFiles(folder, "*.tex") : Array.Empty<string>())
+			{
+				byte[]? better = Sd3.FixOldOrder(File.ReadAllBytes(file));
+				if (better == null)
+				{
+					continue;
+				}
+				string backup = Path.Combine(Dir, "copia-antes-de-migrar", "imagenes");
+				Directory.CreateDirectory(backup);
+				string copy = Path.Combine(backup, Path.GetFileName(file));
+				if (!File.Exists(copy))
+				{
+					File.Copy(file, copy);
+				}
+				File.WriteAllBytes(file, better);
+			}
+			Meta["sd3_order"] = 1;
+			SaveMeta();
+		}
+		catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
+		{
 		}
 	}
 
@@ -1767,7 +1802,8 @@ public sealed partial class Project
 				["title_id"] = item2 ?? "00040000000F1E00",
 				["title_id_guess"] = item2 == null,
 				["created"] = (double)DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() / 1000.0,
-				["uid"] = Guid.NewGuid().ToString("N")
+				["uid"] = Guid.NewGuid().ToString("N"),
+				["sd3_order"] = 1
 			};
 			AtomicWrite(Path.Combine(text, "project.json"), jsonObject.ToJsonString(Json));
 			Project project = new Project(id);
@@ -4889,6 +4925,15 @@ public sealed partial class Project
 				break;
 			}
 			File.WriteAllBytes(flag ? Path.Combine(text2, text6, Path.GetFileName(text5)) : Path.Combine(text2, text5), bytes);
+		}
+		if (jsonObject["sd3_order"] == null)
+		{
+			// The pictures just copied come from an older Kiri: check them again.
+			JsonObject kept = ReadMeta(text2);
+			if (kept.Remove("sd3_order"))
+			{
+				AtomicWrite(Path.Combine(text2, "project.json"), kept.ToJsonString(Json));
+			}
 		}
 		Project project = new Project(text);
 		if (project.Index == null)

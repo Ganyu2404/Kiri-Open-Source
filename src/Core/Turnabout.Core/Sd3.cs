@@ -118,6 +118,10 @@ public sealed class Sd3 : ITexture
 		return tile * 64 + inside;
 	}
 
+	// Tiled 16 colour pictures keep the left pixel in the high half of the byte.
+	// The "fixed colour" ones (0x14) keep it in the low half.
+	private bool IsLow(int n) => ((n & 1) != 0) == (format == 0x0F);
+
 	private int ReadIndex(byte[] d, int n)
 	{
 		if (Eight)
@@ -125,7 +129,7 @@ public sealed class Sd3 : ITexture
 			return d[data + n];
 		}
 		int b = d[data + n / 2];
-		return (n & 1) != 0 ? b >> 4 : b & 15;
+		return IsLow(n) ? b & 15 : b >> 4;
 	}
 
 	private void WriteIndex(byte[] d, int n, int v)
@@ -136,7 +140,7 @@ public sealed class Sd3 : ITexture
 			return;
 		}
 		int at = data + n / 2;
-		d[at] = (byte)((n & 1) != 0 ? (d[at] & 0x0F) | (v << 4) : (d[at] & 0xF0) | v);
+		d[at] = (byte)(IsLow(n) ? (d[at] & 0xF0) | v : (d[at] & 0x0F) | (v << 4));
 	}
 
 	private byte[] Palette()
@@ -161,6 +165,47 @@ public sealed class Sd3 : ITexture
 			}
 		}
 		return p;
+	}
+
+	// Kiri 1.1.4 wrote 16 colour pictures with the two pixels of each byte swapped.
+	// If a saved picture looks much cleaner the other way round, give it back that way.
+	public static byte[]? FixOldOrder(byte[] d)
+	{
+		if (!Is(d) || d[0x19] != 0x0F)
+		{
+			return null;
+		}
+		byte[] swapped = (byte[])d.Clone();
+		Sd3 saved = new Sd3(d);
+		int end = saved.data + saved.StoredW * saved.StoredH / 2;
+		for (int i = saved.data; i < end; i++)
+		{
+			swapped[i] = (byte)((d[i] << 4) | (d[i] >> 4));
+		}
+		long now = saved.Roughness();
+		return new Sd3(swapped).Roughness() * 5 < now * 4 ? swapped : null;
+	}
+
+	// How different each pixel is from its neighbour on the right.
+	private long Roughness()
+	{
+		byte[] rgba = ToRgba();
+		long sum = 0;
+		for (int y = 0; y < Height; y++)
+		{
+			for (int x = 0; x + 1 < Width; x++)
+			{
+				int a = (y * Width + x) * 4;
+				int left = rgba[a + 3];
+				int right = rgba[a + 7];
+				sum += Math.Abs(left - right);
+				for (int k = 0; k < 3; k++)
+				{
+					sum += Math.Abs(rgba[a + k] * left - rgba[a + 4 + k] * right) / 255;
+				}
+			}
+		}
+		return sum;
 	}
 
 	public byte[] ToRgba()

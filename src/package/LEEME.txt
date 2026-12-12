@@ -1,4 +1,4 @@
-Kiri 3ds Universal Translator - Ver 1.1.4
+Kiri 3ds Universal Translator - Ver 1.1.5
 =========================================
 
 ESPAÑOL
@@ -45,7 +45,7 @@ Si no abre
   No lleva datos personales: mándalo a KiriLUL junto con tu versión de Windows (winver).
 
 Este programa no trae ningún juego. Kiri 3ds Universal Translator, creado originalmente por KiriLUL: https://www.youtube.com/@KiriLUL
-Edición Open Source 1.0.0 (programa 1.1.4). Software libre, GPL-3.0, sin garantía: ver LICENSE. Código: https://github.com/Ganyu2404/Kiri-Open-Source
+Edición Open Source 1.0.0 (programa 1.1.5). Software libre, GPL-3.0, sin garantía: ver LICENSE. Código: https://github.com/Ganyu2404/Kiri-Open-Source
 
 
 ENGLISH
@@ -92,4 +92,4 @@ If it does not open
   It has no personal data: send it to KiriLUL together with your Windows version (winver).
 
 This program includes no games. Kiri 3ds Universal Translator, creado originalmente por KiriLUL: https://www.youtube.com/@KiriLUL
-Open Source edition 1.0.0 (program 1.1.4). Free software, GPL-3.0, no warranty: see LICENSE. Source: https://github.com/Ganyu2404/Kiri-Open-Source
+Open Source edition 1.0.0 (program 1.1.5). Free software, GPL-3.0, no warranty: see LICENSE. Source: https://github.com/Ganyu2404/Kiri-Open-Source

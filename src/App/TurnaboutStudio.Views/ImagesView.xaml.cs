@@ -318,6 +318,11 @@ public partial class ImagesView : UserControl
 		Build();
 	}
 
+	public void Search(string name)
+	{
+		Filter.Text = name;
+	}
+
 	public void TestOpen(string id)
 	{
 		Open(project.Index.Images.First((ImageEntry i) => i.Id == id));

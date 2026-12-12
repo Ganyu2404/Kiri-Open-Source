@@ -17,7 +17,7 @@ letras, sonidos y vídeos de **tus propios juegos**, te deja cambiarlos y vuelve
 para tu consola.
 
 **Open Source 1.0.0** es la primera edición con el código abierto. El programa que sale al compilarla es la
-versión **1.1.4** (ese es el número que verás dentro); los proyectos son los mismos que con la 1.1.4 publicada.
+versión **1.1.5** (ese es el número que verás dentro); los proyectos de la 1.1.4 y anteriores se abren igual.
 
 ### Para usar Kiri
 
@@ -57,7 +57,7 @@ powershell -ExecutionPolicy Bypass -File .\src\build.ps1
 El script publica el programa, ejecuta la prueba de retrocompatibilidad (si falla, no empaqueta) y deja:
 
 - `dist\Kiri.exe` — ábrelo para usar Kiri (mete tu juego en `dist\Decrypted games`).
-- `dist\Kiri-1.1.4.zip` — lo mismo, listo para compartir.
+- `dist\Kiri-1.1.5.zip` — lo mismo, listo para compartir.
 
 Ojo: volver a compilar **borra y rehace** `dist\bin\Kiri`. Tus proyectos (`dist\output`) no se tocan, pero no uses
 `dist` como tu instalación de trabajo sin copia de seguridad.
@@ -125,7 +125,7 @@ fonts, sounds and videos from **your own games**, lets you change them and rebui
 your console.
 
 **Open Source 1.0.0** is the first edition with open source code. The program you get by building it is version
-**1.1.4** (that is the number shown inside); projects are the same as with the published 1.1.4.
+**1.1.5** (that is the number shown inside); projects from 1.1.4 and earlier open as before.
 
 ### To use Kiri
 
@@ -165,7 +165,7 @@ powershell -ExecutionPolicy Bypass -File .\src\build.ps1
 The script publishes the program, runs the backwards-compatibility check (no package if it fails) and leaves:
 
 - `dist\Kiri.exe` — run it to use Kiri (put your game in `dist\Decrypted games`).
-- `dist\Kiri-1.1.4.zip` — the same, ready to share.
+- `dist\Kiri-1.1.5.zip` — the same, ready to share.
 
 Note: building again **deletes and recreates** `dist\bin\Kiri`. Your projects (`dist\output`) are left alone, but do
 not use `dist` as your working installation without a backup.
