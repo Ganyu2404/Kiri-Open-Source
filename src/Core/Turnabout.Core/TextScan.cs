@@ -1,4 +1,4 @@
-﻿// Guesses where the texts are inside a file it does not know.
+// Guesses where the texts are inside a file it does not know.
 using System;
 using System.Buffers.Binary;
 using System.Collections.Generic;
@@ -201,7 +201,10 @@ public static class TextScan
 		}
 	}
 
-	public static FoundTexts? Find(byte[] d, long loadBase = 0, bool legacy = false)
+	// Version 1.1.3 kept names like a club's initials glued to Japanese whole.
+	private static readonly System.Text.RegularExpressions.Regex LettersThenKana = new("^[A-Z]{2,8} ?[\u3041-\u30ff]");
+
+	public static FoundTexts? Find(byte[] d, long loadBase = 0, bool legacy = false, bool asIn113 = false)
 	{
 		List<Cand> list = (from c in Utf16Runs(d).Concat(ByteRuns(d))
 			orderby c.Off
@@ -254,12 +257,19 @@ public static class TextScan
 		}
 		for (int k = 0; !legacy && k < list3.Count; k++)
 		{
-			if (trimmedFrom.TryGetValue(list3[k].Off, out var whole) && IsRelaxedPhrase(whole.Text))
+			if (trimmedFrom.TryGetValue(list3[k].Off, out var full) && IsRelaxedPhrase(full.Text))
 			{
-				list3[k] = whole;
+				list3[k] = full;
 			}
 		}
 		List<Cand> extras = legacy ? new List<Cand>() : FindExtras(d, list2, list3);
+		for (int k = 0; asIn113 && k < list3.Count; k++)
+		{
+			if (trimmedFrom.TryGetValue(list3[k].Off, out var named) && LettersThenKana.IsMatch(named.Text))
+			{
+				list3[k] = named;
+			}
+		}
 		FoundTexts foundTexts = new FoundTexts
 		{
 			Size = d.Length

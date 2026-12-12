@@ -669,7 +669,7 @@ public static class Shell
 		foreach (string about in new string[4]
 		{
 			Brand.OriginalCredit,
-			Tr.T("Edición Open Source 1.0.0 (versión del programa 1.1.5)."),
+			Tr.T("Edición Open Source 1.0.0 (versión del programa 1.1.6)."),
 			Tr.T("Software libre con licencia GPL-3.0 y condiciones adicionales (archivo LICENSE). Sin ninguna garantía."),
 			Brand.Repository
 		})

@@ -2,6 +2,7 @@
   {
     "schema": 1,
     "id": "bs7j-datos-modelos",
+    "since": "1.1.3",
     "name": "Datos de modelos, animaciones y efectos (sin textos)",
     "status": "stable",
     "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",
@@ -19,6 +20,7 @@
   {
     "schema": 1,
     "id": "bs7j-datos-mapa",
+    "since": "1.1.3",
     "name": "Colocación de enemigos, cofres y zonas del mapa (identificadores internos)",
     "status": "stable",
     "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",
@@ -36,6 +38,7 @@
   {
     "schema": 1,
     "id": "bs7j-datos-texinfo",
+    "since": "1.1.3",
     "name": "Tabla de texturas comunes (sin textos)",
     "status": "stable",
     "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",
@@ -53,6 +56,7 @@
   {
     "schema": 1,
     "id": "bs7j-datos-sistema",
+    "since": "1.1.3",
     "name": "Tabla de datos del juego con identificadores internos (sin textos)",
     "status": "stable",
     "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",
@@ -70,6 +74,7 @@
   {
     "schema": 1,
     "id": "bs7j-datos-acf",
+    "since": "1.1.3",
     "name": "Configuración de sonido de CriWare (ACF, sin textos)",
     "status": "stable",
     "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",

@@ -142,17 +142,21 @@ public sealed partial class Project
 			return;
 		}
 		LoadAnchors();
+		LoadIds();
+		string backup = null;
+		bool indexChanged = false;
+		HashSet<string> kept = KeepOldReadings(ref backup, ref indexChanged);
 		List<string> files;
 		lock (gate)
 		{
-			files = Texts.Keys.Where((string k) => Index.Detected.ContainsKey(k)).OrderByDescending((string k) => k == "@exefs/code").ToList();
+			files = Texts.Keys.ToList();
 		}
 		bool fromOld = false;
 		int moved = 0;
 		int doubtful = 0;
-		bool indexChanged = false;
-		string backup = null;
 		List<string> report = new List<string>();
+		HashSet<string> followed = FollowTexts(ref backup, report, ref moved, ref doubtful);
+		files = files.Where((string k) => Index.Detected.ContainsKey(k) && !kept.Contains(k) && !followed.Contains(k)).OrderByDescending((string k) => k == "@exefs/code").ToList();
 		foreach (string aid in files)
 		{
 			byte[] data;
@@ -284,7 +288,8 @@ public sealed partial class Project
 				}
 				string[] parts = kv.Key.Split(':');
 				int i = int.Parse(parts[0]);
-				int target = found.Strings.FindIndex((FoundString s) => s.Offset == a.Offset);
+				// Some versions listed one text twice: a translation already on its text stays there.
+				int target = (i >= 0 && i < found.Strings.Count && found.Strings[i].Offset == a.Offset) ? i : found.Strings.FindIndex((FoundString s) => s.Offset == a.Offset);
 				if (target < 0 && IndexAt(found.Strings, a.Offset, a.Bytes) is int whole && whole >= 0)
 				{
 					found.Strings[whole] = new FoundString
@@ -373,6 +378,7 @@ public sealed partial class Project
 			{
 				SaveJson(Path.Combine(Dir, "texts.json"), Texts);
 				SaveDrafts();
+				SaveJson(Path.Combine(Dir, IdFile), ids);
 			}
 			if (indexChanged)
 			{
@@ -384,6 +390,7 @@ public sealed partial class Project
 			File.WriteAllLines(Path.Combine(Dir, "reparacion.txt"), report);
 		}
 		AnchorAll();
+		RememberAll();
 		if (moved > 0 && doubtful == 0)
 		{
 			KeysNotice = Tr.F("La numeración de los textos detectados había cambiado: {0} traducciones se han vuelto a poner en su texto. Hay una copia de antes en la carpeta del proyecto (copia-antes-de-reparar).", moved);
@@ -398,7 +405,7 @@ public sealed partial class Project
 	{
 		string dir = Path.Combine(Dir, "copia-antes-de-reparar", DateTime.Now.ToString("yyyyMMdd-HHmmss"));
 		Directory.CreateDirectory(dir);
-		foreach (string name in new string[4] { "texts.json", "drafts.json", "index.json", AnchorFile })
+		foreach (string name in new string[5] { "texts.json", "drafts.json", "index.json", AnchorFile, IdFile })
 		{
 			string from = Path.Combine(Dir, name);
 			if (File.Exists(from))

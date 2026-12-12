@@ -38,7 +38,7 @@ Copy-Item package\banner-opensource.png (Join-Path $stage 'bin\banner.png')
 Copy-Item (Join-Path $repo 'licenses\*') (Join-Path $stage 'bin\licenses')
 New-Item -ItemType Directory -Force (Join-Path $stage 'bin\Data\formatos') | Out-Null
 Copy-Item Data\formatos\*.json (Join-Path $stage 'bin\Data\formatos')
-$zip = Join-Path $pub 'Kiri-1.1.5.zip'
+$zip = Join-Path $pub 'Kiri-1.1.6.zip'
 if (Test-Path $zip) { Remove-Item $zip }
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 [IO.Compression.ZipFile]::CreateFromDirectory((Split-Path $stage), $zip, 'Optimal', $false)

@@ -1,4 +1,4 @@
-﻿// The heart of a translation project: reads the game, keeps your work and exports it.
+// The heart of a translation project: reads the game, keeps your work and exports it.
 using System;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
@@ -1473,6 +1473,7 @@ public sealed partial class Project
 		lock (opening.GetOrAdd(Path.GetFullPath(Dir), (string _) => new object()))
 		{
 			Meta = ReadMeta(Dir);
+			unmarked = Meta["kiri_format"] == null;
 			MigrateFormat();
 			Rules.RuleEngine.ActiveGame = (string?)Meta["title_id"];
 			string text = Path.Combine(Dir, "romfs_original");
@@ -1503,6 +1504,7 @@ public sealed partial class Project
 			{
 				// An old project reads the game again to update its lists, without losing your translations.
 				ProjectIndex? previous = Index;
+				listsBefore = previous;
 				try
 				{
 					BuildIndex((p == null) ? null : ((Progress)((double f, string d) =>
@@ -3212,6 +3214,14 @@ public sealed partial class Project
 		if (!string.IsNullOrEmpty(text))
 		{
 			Anchor(aid, key);
+			Remember(aid, key);
+		}
+		else
+		{
+			lock (gate)
+			{
+				Forget(aid, key);
+			}
 		}
 		Touch();
 	}
@@ -4658,7 +4668,7 @@ public sealed partial class Project
 			{
 				Put("texts.json", JsonSerializer.Serialize(Texts, Json));
 			}
-			string[] array = new string[3] { "drafts.json", "glossary.json", AnchorFile };
+			string[] array = new string[4] { "drafts.json", "glossary.json", AnchorFile, IdFile };
 			foreach (string name in array)
 			{
 				string text2 = MachineFile(name);
@@ -4817,6 +4827,7 @@ public sealed partial class Project
 					case "drafts.json":
 					case "glossary.json":
 					case "anchors.json":
+					case "ids.json":
 						flag3 = true;
 						break;
 					default:
@@ -4876,6 +4887,10 @@ public sealed partial class Project
 		if (!dictionary.ContainsKey(AnchorFile))
 		{
 			File.Delete(Path.Combine(text2, AnchorFile));
+		}
+		if (!dictionary.ContainsKey(IdFile))
+		{
+			File.Delete(Path.Combine(text2, IdFile));
 		}
 		string[] array = new string[4] { "images", "audio", "raw", "fonts" };
 		foreach (string path2 in array)
@@ -6780,6 +6795,10 @@ public sealed partial class Project
 			}
 			SaveJson(Path.Combine(Dir, "texts.json"), Texts);
 		}
+		foreach (ImportItem item in list.Where((ImportItem i) => i.Kind == "texto"))
+		{
+			Remember(item.Aid, item.Key);
+		}
 		int num = 0;
 		foreach (ImportItem item2 in list.Where((ImportItem i) => i.Kind != "texto"))
 		{
@@ -7488,6 +7507,7 @@ public sealed partial class Project
 			SaveDrafts();
 		}
 		Anchor(aid, key);
+		Remember(aid, key);
 		Touch();
 		return true;
 	}
@@ -7660,7 +7680,7 @@ public sealed partial class Project
 	{
 		lock (gate)
 		{
-			string path = ((name == "drafts.json") ? DraftsPath : ((name == AnchorFile) ? Path.Combine(Dir, AnchorFile) : GlossaryPath));
+			string path = ((name == "drafts.json") ? DraftsPath : ((name == AnchorFile || name == IdFile) ? Path.Combine(Dir, name) : GlossaryPath));
 			return File.Exists(path) ? File.ReadAllText(path) : null;
 		}
 	}

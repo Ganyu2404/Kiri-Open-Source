@@ -72,6 +72,13 @@ public abstract class SimpleArchive
 	private int Index(string name)
 	{
 		int num = Names.IndexOf(name);
+		if (num < 0 && name.EndsWith(".bin", StringComparison.Ordinal))
+		{
+			// Older versions called "xxx.bin" a file that now gets its real ending.
+			string stem = Path.GetFileNameWithoutExtension(name);
+			List<string> same = Names.FindAll((string n) => Path.GetFileNameWithoutExtension(n) == stem);
+			num = same.Count == 1 ? Names.IndexOf(same[0]) : -1;
+		}
 		if (num < 0)
 		{
 			throw new KeyNotFoundException(name);

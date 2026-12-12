@@ -30,6 +30,9 @@ public sealed class Rule
 
 	public int Priority { get; set; }
 
+	// The version of Kiri that first had this rule, when it matters for old projects.
+	public string? Since { get; set; }
+
 	public double? Confidence { get; set; }
 
 	public List<string>? Preview { get; set; }
