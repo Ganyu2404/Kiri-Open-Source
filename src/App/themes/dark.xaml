@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- The colours of the dark look. -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Color x:Key="C.Bg1">#1A1E26</Color>
+  <Color x:Key="C.Bg2">#0E1116</Color>
+  <Color x:Key="C.Glow">#2E3FB4FF</Color>
+  <Color x:Key="C.Shadow">#66000000</Color>
+  <SolidColorBrush x:Key="Stripe" Color="#09FFFFFF" />
+  <SolidColorBrush x:Key="Surface" Color="#D9222832" />
+  <SolidColorBrush x:Key="SurfaceSolid" Color="#1E242E" />
+  <SolidColorBrush x:Key="Surface2" Color="#99293140" />
+  <SolidColorBrush x:Key="Pearl" Color="#2A303C" />
+  <SolidColorBrush x:Key="Line" Color="#14FFFFFF" />
+  <SolidColorBrush x:Key="LineStrong" Color="#24FFFFFF" />
+  <SolidColorBrush x:Key="Text" Color="#E8EDF5" />
+  <SolidColorBrush x:Key="Muted" Color="#9AA5B7" />
+  <SolidColorBrush x:Key="Faint" Color="#6A778D" />
+  <SolidColorBrush x:Key="Accent" Color="#3D9EFF" />
+  <SolidColorBrush x:Key="AccentSoft" Color="#331A8CFF" />
+  <SolidColorBrush x:Key="OnAccent" Color="#FFFFFF" />
+  <SolidColorBrush x:Key="Green" Color="#2FBF71" />
+  <SolidColorBrush x:Key="GreenText" Color="#5FE39A" />
+  <SolidColorBrush x:Key="GreenSoft" Color="#262FBF71" />
+  <SolidColorBrush x:Key="Red" Color="#FF5A5D" />
+  <SolidColorBrush x:Key="RedSoft" Color="#26E5383B" />
+  <SolidColorBrush x:Key="Orange" Color="#FF9F1A" />
+  <SolidColorBrush x:Key="WarnText" Color="#FFC266" />
+  <SolidColorBrush x:Key="WarnSoft" Color="#26F59E0B" />
+  <SolidColorBrush x:Key="Purple" Color="#A98BFF" />
+  <SolidColorBrush x:Key="PurpleSoft" Color="#2E8B5CF6" />
+  <SolidColorBrush x:Key="IconOrangeText" Color="#FFC24A" />
+  <SolidColorBrush x:Key="IconOrangeSoft" Color="#26FF9F1A" />
+  <SolidColorBrush x:Key="Backdrop" Color="#8C000000" />
+  <SolidColorBrush x:Key="ToastBg" Color="#F02C3442" />
+  <SolidColorBrush x:Key="Checker1" Color="#5A6170" />
+  <SolidColorBrush x:Key="Checker2" Color="#4B5160" />
+  <LinearGradientBrush x:Key="ChannelBg" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="#2A313E" Offset="0" />
+    <GradientStop Color="#1D232D" Offset="1" />
+  </LinearGradientBrush>
+  <SolidColorBrush x:Key="ChannelBorder" Color="#323A4A" />
+  <SolidColorBrush x:Key="ChannelRing" Color="#20FFFFFF" />
+  <LinearGradientBrush x:Key="RoundBtnBg" StartPoint="0.3,0.2" EndPoint="0.8,1">
+    <GradientStop Color="#343C4B" Offset="0" />
+    <GradientStop Color="#1F2530" Offset="1" />
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="WiiBar" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="#00000000" Offset="0" />
+    <GradientStop Color="#40000000" Offset="1" />
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="Gloss" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="#2EFFFFFF" Offset="0" />
+    <GradientStop Color="#05FFFFFF" Offset="1" />
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="BtnFace" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="#2F3644" Offset="0" />
+    <GradientStop Color="#252B36" Offset="1" />
+  </LinearGradientBrush>
+  <SolidColorBrush x:Key="BtnLip" Color="#73000000" />
+  <LinearGradientBrush x:Key="Bezel" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="#2B313C" Offset="0" />
+    <GradientStop Color="#15191F" Offset="1" />
+  </LinearGradientBrush>
+  <SolidColorBrush x:Key="BezelEdge" Color="#07090C" />
+  <LinearGradientBrush x:Key="StatusBg" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="#F2262C37" Offset="0" />
+    <GradientStop Color="#D91C212A" Offset="1" />
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="TopScreenBg" StartPoint="0,0" EndPoint="1,1">
+    <GradientStop Color="#283040" Offset="0" />
+    <GradientStop Color="#1A1F29" Offset="1" />
+  </LinearGradientBrush>
+</ResourceDictionary>

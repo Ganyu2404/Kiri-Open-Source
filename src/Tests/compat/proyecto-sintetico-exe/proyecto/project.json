@@ -1,0 +1,12 @@
+{
+  "name": "Traducción al español",
+  "romfs": "C:\\carpeta-que-ya-no-existe\\romfs_original",
+  "source": "C:\\juegos\\juego-original.cia",
+  "title_id": "00040000000FFF01",
+  "title_id_guess": false,
+  "created": 1790000000.0,
+  "uid": "70726f796563746f2d73696e74657469",
+  "dirty": false,
+  "game": "ゲーム",
+  "product_code": "CTR-P-TEST"
+}

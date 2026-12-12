@@ -1,0 +1,22 @@
+{
+  "texts": [
+    {
+      "id": "archive/muestra_a.arc|msg/muestra_a.gmd",
+      "name": "muestra0",
+      "group": "Muestra",
+      "pages": 3
+    },
+    {
+      "id": "archive/muestra_b.arc|msg/muestra_b.gmd",
+      "name": "muestra1",
+      "group": "Muestra",
+      "pages": 3
+    }
+  ],
+  "images": [],
+  "audio": [],
+  "video": [],
+  "maxline": 30,
+  "engine": "mt",
+  "fonts": {}
+}

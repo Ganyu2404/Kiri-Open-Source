@@ -1,0 +1,12 @@
+{
+  "archive/muestra_a.arc|msg/muestra_a.gmd": {
+    "0:0": "Buenos días.",
+    "1:0": "Hoy hace sol\r\nen la plaza.",
+    "2:0": "Á é í ó ú ñ ¿ ¡"
+  },
+  "archive/muestra_b.arc|msg/muestra_b.gmd": {
+    "0:0": "<E003 16>Texto con códigos<E006>.",
+    "1:0": "  Con espacios  ",
+    "2:0": "Fin."
+  }
+}

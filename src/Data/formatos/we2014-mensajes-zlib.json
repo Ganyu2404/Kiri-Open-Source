@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "we2014-mensajes-zlib",
+  "name": "Paquete de mensajes zlib (Winning Eleven 2014)",
+  "status": "stable",
+  "game": "Winning Eleven 2014 Aoki Samurai no Chousen (CTR-P-BW4J): cpk/dt03_wes_j.cpk, entrada 00000.bin",
+  "notes": "Cabecera de 32 bytes (00 xx 01 00, tamaño comprimido, tamaño real) + zlib. Dentro: u32 n, u32 8, n desplazamientos a bloques (00 04 00 00) alineados a 16; cada bloque lleva cabecera de 32 bytes, tabla de registros (id u32, bytes u16 con nulo, caracteres u16, desplazamiento u32 relativo al cuerpo) y cadenas UTF-8 con nulo. Códigos de control: 0x11 + 2 letras (o 'c' + 8 hex = color) y 0x0D.",
+  "match": {
+    "magic": [ { "at": 0, "hex": "00??0100" } ],
+    "min_size": 40
+  },
+  "wrap": {
+    "header": 32,
+    "compression": "zlib",
+    "packed_size": { "at": 4, "type": "u32" },
+    "unpacked_size": { "at": 8, "type": "u32" },
+    "unpacked_min": 16
+  },
+  "layout": {
+    "type": "bundle_records",
+    "bundle_count_at": 0,
+    "bundle_offsets_at": 8,
+    "block_align": 16,
+    "block": {
+      "header": 32,
+      "magic_hex": "0004",
+      "size_fields": [ 4, 8 ],
+      "count_at": 0,
+      "group_at": 4,
+      "table_at": 8,
+      "stride": 12,
+      "id_at": 0,
+      "bytes_at": 4,
+      "chars_at": 6,
+      "offset_at": 8
+    }
+  },
+  "text": {
+    "encoding": "utf-8",
+    "newline_crlf": true,
+    "escape_lt": false,
+    "controls": [
+      { "code": 17, "tag": "11", "args": "c[0-9a-f]{8}|[a-z]{2}" },
+      { "code": 13, "tag": "0d" }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+Kiri 3ds Universal Translator - Ver 1.1.4
+=========================================
+
+ESPAÑOL
+-------
+Un programa para traducir juegos de 3DS al idioma que quieras.
+No hace falta instalar nada. Funciona desde esta carpeta, la pongas donde la pongas.
+
+Cómo empezar
+1. Mete tu juego en la carpeta "Decrypted games". Tiene que estar desencriptado (.cia, .cci o .3ds)
+   y ser de tu propia consola (se saca con GodMode9).
+2. Abre Kiri.exe. Tu juego sale en la pantalla de inicio. Dale a "Crear proyecto".
+3. Traduce. Con Ctrl+S guardas. Tu trabajo queda en "output\Projects".
+4. En "Exportar" eliges cómo quieres el juego (.cia, .cci o .3ds) o un parche LayeredFS.
+   Todo sale en "output\Translated games". El .cia solo se puede hacer si empezaste con un .cia.
+   El .cci y el .3ds son lo mismo y sirven para el emulador y para tu consola con CFW.
+
+Las carpetas se pueden mover de sitio en "Ajustes", en la pantalla de inicio.
+
+Qué hay en cada carpeta
+- Kiri.exe: el lanzador. Abre el programa y avisa si algo falla.
+- Decrypted games: tus juegos.
+- output\Projects: tus proyectos de traducción (archivos .tsproj).
+- output\Translated games: lo que exportas (juegos, parches, vídeos y subtítulos).
+- bin: lo que necesita el programa, no hace falta tocarlo.
+    bin\Kiri       el programa (no lo muevas ni lo borres)
+    bin\Programs   programas extra que se bajan desde Kiri si los quieres (Mobipeg, Whisper, llama.cpp, Azahar, conversor, FFmpeg)
+    bin\logs       registros (arranque.log)
+    bin\licenses   licencias (letra Nunito, partes de FFmpeg y Mobipeg, .NET)
+
+Cosas opcionales
+- Para ver y exportar vídeos hace falta FFmpeg. En la pantalla de inicio hay un botón para instalarlo.
+- Whisper (para subtitular solo) y Azahar (un emulador de 3DS) también se bajan desde el programa.
+
+Idioma: español o inglés, con el selector ES / EN de la barra superior (o en Ajustes). Se aplica al reiniciar.
+
+Si no abre
+- Hace falta Windows 10 (versión 1607 o más nueva, 64 bits) o Windows 11. No funciona en Windows 7, 8 ni 8.1.
+- Descomprime todo el zip antes (no abras Kiri.exe desde dentro del zip) y ponlo en una carpeta tuya
+  (Documentos, Escritorio), no en "Archivos de programa".
+- Windows o el antivirus pueden bloquear el .exe: SmartScreen > "Más información" > "Ejecutar de todas formas",
+  o clic derecho en Kiri.exe > Propiedades > Desbloquear.
+- En Windows 10 N / KN (sin Media Feature Pack) el programa abre, pero no puede reproducir audio ni vídeo dentro de Kiri.
+- Si sale un error, el detalle queda en bin\logs\arranque.log (o %LOCALAPPDATA%\Kiri\logs\arranque.log).
+  No lleva datos personales: mándalo a KiriLUL junto con tu versión de Windows (winver).
+
+Este programa no trae ningún juego. Kiri 3ds Universal Translator, creado originalmente por KiriLUL: https://www.youtube.com/@KiriLUL
+Edición Open Source 1.0.0 (programa 1.1.4). Software libre, GPL-3.0, sin garantía: ver LICENSE. Código: https://github.com/Ganyu2404/Kiri-Open-Source
+
+
+ENGLISH
+-------
+A program to translate 3DS games into any language you want.
+Nothing to install. It runs from this folder, wherever you put it.
+
+Getting started
+1. Put your game in the "Decrypted games" folder. It must be decrypted (.cia, .cci or .3ds)
+   and from your own console (you get it with GodMode9).
+2. Open Kiri.exe. Your game appears on the start screen. Press "Crear proyecto" (Create project).
+3. Translate. Ctrl+S saves. Your work stays in "output\Projects".
+4. In "Exportar" (Export) choose how you want the game (.cia, .cci or .3ds) or a LayeredFS patch.
+   Everything comes out in "output\Translated games". A .cia can only be made if you started from a .cia.
+   .cci and .3ds are the same thing and work on the emulator and on your CFW console.
+
+The folders can be moved in "Settings", on the start screen.
+
+What is in each folder
+- Kiri.exe: the launcher. It opens the program and warns you if something fails.
+- Decrypted games: your games.
+- output\Projects: your translation projects (.tsproj files).
+- output\Translated games: what you export (games, patches, videos and subtitles).
+- bin: what the program needs, you do not have to touch it.
+    bin\Kiri       the program (do not move or delete it)
+    bin\Programs   extra programs downloaded from Kiri if you want them (Mobipeg, Whisper, llama.cpp, Azahar, converter, FFmpeg)
+    bin\logs       logs (arranque.log)
+    bin\licenses   licences (Nunito font, parts from FFmpeg and Mobipeg, .NET)
+
+Optional things
+- FFmpeg is needed to view and export videos. There is a button on the start screen to install it.
+- Whisper (to auto-subtitle) and Azahar (a 3DS emulator) are also downloaded from inside the program.
+
+Language: Spanish or English, with the ES / EN switch in the top bar (or in Settings). It applies after a restart.
+
+If it does not open
+- It requires Windows 10 (version 1607 or newer, 64-bit) or Windows 11. It does not run on Windows 7, 8 or 8.1.
+- Unzip everything first (do not run Kiri.exe from inside the zip) and put it in a folder of your own
+  (Documents, Desktop), not in "Program Files".
+- Windows or your antivirus may block the .exe: SmartScreen > "More info" > "Run anyway",
+  or right-click Kiri.exe > Properties > Unblock.
+- On Windows 10 N / KN (no Media Feature Pack) the program opens, but cannot play audio or video inside Kiri.
+- If an error appears, the details are in bin\logs\arranque.log (or %LOCALAPPDATA%\Kiri\logs\arranque.log).
+  It has no personal data: send it to KiriLUL together with your Windows version (winver).
+
+This program includes no games. Kiri 3ds Universal Translator, creado originalmente por KiriLUL: https://www.youtube.com/@KiriLUL
+Open Source edition 1.0.0 (program 1.1.4). Free software, GPL-3.0, no warranty: see LICENSE. Source: https://github.com/Ganyu2404/Kiri-Open-Source

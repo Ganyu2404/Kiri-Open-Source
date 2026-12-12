@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "lmd-textos-utf16",
+  "name": "LMD: tabla de registros a textos UTF-16",
+  "status": "stable",
+  "notes": "Equivale al lector LMD de Kiri. Magia 'lmd', número de registros en +16, tabla en +28 con registros de 12 bytes (offset, longitud en caracteres, longitud repetida). Los textos no llevan terminador en la longitud; al guardar se reescriben seguidos (con nulo, alineados a 4) y se conserva el cierre ASCII que apunta el campo +32.",
+  "match": { "magic": [ { "at": 0, "hex": "6C6D64" } ], "min_size": 36 },
+  "layout": {
+    "type": "record_strings",
+    "table_field": { "at": 28, "type": "u32" },
+    "offset_count": { "at": 16, "type": "u32" },
+    "stride": 12, "offset_at": 0, "length_at": 4, "length_unit": "chars",
+    "mirror_length_at": [ 8 ],
+    "align": 4, "write_terminator": true,
+    "tail_pointer": { "at": 32, "type": "u32" }
+  },
+  "text": { "encoding": "utf-16le", "newline_crlf": true, "escape_lt": true }
+}

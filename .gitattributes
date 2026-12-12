@@ -1,0 +1,8 @@
+* text=auto eol=crlf
+*.bin binary
+*.tsproj binary
+*.ttf binary
+*.png binary
+*.ico binary
+LICENSE text eol=lf
+licenses/* text eol=lf

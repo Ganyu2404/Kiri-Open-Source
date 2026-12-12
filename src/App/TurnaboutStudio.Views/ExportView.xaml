@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- The drawing of the Export screen. -->
+<UserControl x:Class="TurnaboutStudio.Views.ExportView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ui="clr-namespace:TurnaboutStudio.Ui" xmlns:views="clr-namespace:TurnaboutStudio.Views;assembly=Kiri">
+  <DockPanel>
+    <StackPanel DockPanel.Dock="Top" Margin="20,6,20,16">
+      <TextBlock Style="{StaticResource Eyebrow}" Text="PROBAR Y COMPARTIR" />
+      <TextBlock Style="{StaticResource H1}" Text="Exportar" />
+    </StackPanel>
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="12,0,12,12">
+      <StackPanel>
+        <Border Style="{StaticResource Card}" Margin="0,0,0,18">
+          <DockPanel>
+            <Border Width="56" Height="56" CornerRadius="16" Background="{StaticResource G.blue}" VerticalAlignment="Top">
+              <ui:Ico Kind="home" Size="28" Foreground="#FFFFFFFF" />
+            </Border>
+            <StackPanel Margin="18,0,0,0">
+              <TextBlock Style="{StaticResource H2}" Text="Título y créditos en el menú HOME" />
+              <TextBlock Style="{StaticResource MutedText}" Margin="0,4,0,12" TextWrapping="Wrap" Text="Lo que se ve bajo el icono del juego, en la consola y en el emulador (en el .cia y el .cci/.3ds): su nombre y quién lo ha traducido. Deja los nombres vacíos para conservar los originales. «Traducido por Kiri» sale siempre; tu nombre va detrás. También va al archivo de créditos de la RomFS y, en Ace Attorney, al final de los créditos del juego." />
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="Auto" MinWidth="130" />
+                  <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="Auto" />
+                  <RowDefinition Height="Auto" />
+                  <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <TextBlock Style="{StaticResource Label}" Text="NOMBRE CORTO" VerticalAlignment="Center" Margin="0,0,12,10" />
+                <TextBox Name="HomeShortBox" Grid.Column="1" Style="{StaticResource Field}" MaxLength="63" Margin="0,0,0,10" TextChanged="OnHomeChanged" LostFocus="OnHomeSave" />
+                <TextBlock Grid.Row="1" Style="{StaticResource Label}" Text="NOMBRE LARGO" VerticalAlignment="Center" Margin="0,0,12,10" />
+                <TextBox Name="HomeLongBox" Grid.Row="1" Grid.Column="1" Style="{StaticResource Field}" MaxLength="127" Margin="0,0,0,10" TextChanged="OnHomeChanged" LostFocus="OnHomeSave" />
+                <TextBlock Grid.Row="2" Style="{StaticResource Label}" Text="TRADUCIDO POR" VerticalAlignment="Center" Margin="0,0,12,0" />
+                <DockPanel Grid.Row="2" Grid.Column="1">
+                  <TextBlock Text="Kiri &amp;" FontWeight="Bold" VerticalAlignment="Center" Margin="4,0,10,0" DockPanel.Dock="Left" ToolTip="El nombre del programa va siempre" />
+                  <TextBox Name="TranslatorBox" Style="{StaticResource Field}" MaxLength="40" TextChanged="OnTranslator" LostFocus="OnTranslatorSave" />
+                </DockPanel>
+              </Grid>
+              <TextBlock Name="HomeInfo" Style="{StaticResource MutedText}" FontSize="12.5" Margin="0,12,0,0" TextWrapping="Wrap" LineHeight="19" />
+              <TextBlock Name="CreditWarn" Style="{StaticResource MutedText}" FontSize="12" Margin="0,6,0,0" TextWrapping="Wrap" Visibility="Collapsed" />
+            </StackPanel>
+          </DockPanel>
+        </Border>
+        <Border Style="{StaticResource Card}" Margin="0,0,0,18" Effect="{StaticResource Shadow}">
+          <StackPanel>
+            <DockPanel>
+              <Border Width="56" Height="56" CornerRadius="16" Background="{StaticResource G.red}" VerticalAlignment="Top">
+                <ui:Ico Kind="cart" Size="28" Foreground="#FFFFFFFF" />
+              </Border>
+              <Button DockPanel.Dock="Right" Style="{StaticResource BtnPrimary}" Padding="22,12" FontSize="15" VerticalAlignment="Center" Click="OnSaveCia">
+                <StackPanel Orientation="Horizontal">
+                  <ui:Ico Kind="save" Size="17" Margin="0,0,8,0" />
+                  <TextBlock Name="SaveLabel" Text="Guardar .cia como…" />
+                </StackPanel>
+              </Button>
+              <StackPanel Margin="18,0,18,0">
+                <TextBlock Style="{StaticResource H2}" Text="Juego traducido" />
+                <TextBlock Name="GameDesc" Style="{StaticResource MutedText}" Margin="0,4,0,0" TextWrapping="Wrap" Text="Crea un .cia completo con todas tus traducciones e imágenes, listo para instalar con FBI. Tu .cia original no se modifica." />
+                <DockPanel Margin="0,12,0,0">
+                  <TextBlock Style="{StaticResource Label}" Text="FORMATO" VerticalAlignment="Center" Margin="0,0,12,0" />
+                  <Border Style="{StaticResource SegHost}" HorizontalAlignment="Left">
+                    <StackPanel Name="Formats" Orientation="Horizontal" />
+                  </Border>
+                </DockPanel>
+                <TextBlock Name="FormatNote" Style="{StaticResource MutedText}" FontSize="12" Margin="0,6,0,0" TextWrapping="Wrap" Visibility="Collapsed" />
+                <WrapPanel Name="CiaSource" Margin="0,10,0,0" />
+              </StackPanel>
+            </DockPanel>
+            <ContentControl Name="CiaResult" Focusable="False" />
+          </StackPanel>
+        </Border>
+        <Border Style="{StaticResource Card}" Margin="0,0,0,18">
+          <DockPanel>
+            <Border Width="56" Height="56" CornerRadius="16" Background="{StaticResource G.blue}" VerticalAlignment="Top">
+              <ui:Ico Kind="globe" Size="28" Foreground="#FFFFFFFF" />
+            </Border>
+            <StackPanel Margin="18,0,0,0">
+              <TextBlock Style="{StaticResource H2}" Text="Región" />
+              <TextBlock Name="RegionInfo" Style="{StaticResource MutedText}" Margin="0,4,0,12" TextWrapping="Wrap" />
+              <WrapPanel>
+                <StackPanel Margin="0,0,24,8">
+                  <TextBlock Style="{StaticResource Label}" Text="EN EL .CIA Y EL .CCI / .3DS" Margin="0,0,0,6" />
+                  <ComboBox Name="RegionMode" MinWidth="260" SelectionChanged="OnRegionMode" />
+                </StackPanel>
+                <StackPanel Margin="0,0,0,8">
+                  <TextBlock Style="{StaticResource Label}" Text="LUMA3DS (LOCALE.TXT)" Margin="0,0,0,6" />
+                  <StackPanel Orientation="Horizontal">
+                    <ComboBox Name="LocaleRegion" MinWidth="170" SelectionChanged="OnLocale" />
+                    <ComboBox Name="LocaleLang" MinWidth="150" Margin="8,0,0,0" SelectionChanged="OnLocale" />
+                  </StackPanel>
+                </StackPanel>
+              </WrapPanel>
+              <CheckBox Name="LocaleExtra" Margin="0,4,0,0" Content="Crear también el locale.txt junto al .cia / .cci (carpeta «luma» para la SD)" />
+              <TextBlock Name="RegionNote" Style="{StaticResource MutedText}" FontSize="12" Margin="0,8,0,0" TextWrapping="Wrap" />
+            </StackPanel>
+          </DockPanel>
+        </Border>
+        <Grid>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.15*" />
+            <ColumnDefinition Width="18" />
+            <ColumnDefinition Width="*" />
+          </Grid.ColumnDefinitions>
+          <Border Style="{StaticResource Card}" VerticalAlignment="Top">
+            <StackPanel>
+              <Border Width="56" Height="56" CornerRadius="16" Background="{StaticResource G.green}" HorizontalAlignment="Left">
+                <ui:Ico Kind="box" Size="28" Foreground="#FFFFFFFF" />
+              </Border>
+              <TextBlock Style="{StaticResource H2}" Text="Parche LayeredFS" Margin="0,14,0,6" />
+              <TextBlock Style="{StaticResource MutedText}" Text="Genera solo los archivos que has cambiado, listos para Luma3DS. Así puedes probar en la consola sin reinstalar el juego. (Luma no puede cambiar el nombre del menú HOME: eso solo va en el .cia.)" />
+              <TextBlock Style="{StaticResource Label}" Text="REGIÓN DE TU JUEGO" Margin="0,16,0,6" />
+              <ComboBox Name="Region" />
+              <WrapPanel Name="Summary" Margin="0,14,0,0" />
+              <Button Style="{StaticResource BtnPrimary}" Padding="20,12" FontSize="15" Margin="0,16,0,0" Click="OnLayered">
+                <StackPanel Orientation="Horizontal">
+                  <ui:Ico Kind="box" Size="17" Margin="0,0,8,0" />
+                  <TextBlock Text="Crear parche" />
+                </StackPanel>
+              </Button>
+              <ContentControl Name="LayeredResult" Focusable="False" />
+            </StackPanel>
+          </Border>
+          <Border Grid.Column="2" Style="{StaticResource Card}" VerticalAlignment="Top">
+            <StackPanel Name="Steps">
+              <TextBlock Style="{StaticResource H2}" Text="Cómo instalarlo" />
+            </StackPanel>
+          </Border>
+        </Grid>
+      </StackPanel>
+    </ScrollViewer>
+  </DockPanel>
+</UserControl>

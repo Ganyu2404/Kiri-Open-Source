@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+/dist/
+
+*.cia
+*.cci
+*.3ds
+*.cxi
+*.log
+settings.json

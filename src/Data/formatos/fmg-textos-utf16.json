@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "fmg-textos-utf16",
+  "name": "FMG: tabla de punteros a textos UTF-16",
+  "status": "stable",
+  "notes": "Equivale al lector FMG de Kiri. Cabecera: 00 00 01 00, tamaño del archivo en +4, número de entradas en +16, posición de la tabla en +20. Entradas u32 absolutas (0 = sin texto), cadenas UTF-16 con nulo; al guardar se reescriben seguidas, alineadas a 32.",
+  "match": {
+    "magic": [ { "at": 0, "hex": "00000100" } ],
+    "checks": [ { "at": 4, "type": "u32", "equals_to": "file_size" } ],
+    "min_size": 32
+  },
+  "layout": {
+    "type": "offset_table",
+    "table_field": { "at": 20, "type": "u32" },
+    "offset_count": { "at": 16, "type": "u32" },
+    "zero_is_empty": true,
+    "size_field": { "at": 4, "type": "u32" },
+    "pad_to": 32
+  },
+  "text": { "encoding": "utf-16le", "newline_crlf": true, "escape_lt": true }
+}

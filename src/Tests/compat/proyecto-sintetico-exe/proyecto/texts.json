@@ -1,0 +1,12 @@
+{
+  "@exefs/code": {
+    "0:0": "Hola",
+    "1:0": "Adiós",
+    "2:0": "Continuar"
+  },
+  "datos/mensajes.bin": {
+    "0:0": "Primera línea",
+    "1:0": "Segunda línea\r\ncon salto",
+    "2:0": "!"
+  }
+}

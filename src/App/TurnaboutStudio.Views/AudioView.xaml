@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- The drawing of the Audio screen. -->
+<UserControl x:Class="TurnaboutStudio.Views.AudioView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ui="clr-namespace:TurnaboutStudio.Ui" xmlns:v="clr-namespace:TurnaboutStudio.Views">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <BooleanToVisibilityConverter x:Key="BoolVis" />
+      <DataTemplate x:Key="{DataTemplateKey {x:Type v:AudioGroupRow}}" DataType="{x:Type v:AudioGroupRow}">
+        <StackPanel Orientation="Horizontal" Margin="4,16,0,10">
+          <TextBlock FontSize="15" FontWeight="Bold" VerticalAlignment="Center" Text="{Binding Name}" />
+          <Border Margin="8,0,0,0" Style="{StaticResource Badge}">
+            <TextBlock Text="{Binding Count}" />
+          </Border>
+        </StackPanel>
+      </DataTemplate>
+      <DataTemplate x:Key="{DataTemplateKey {x:Type v:AudioRow}}" DataType="{x:Type v:AudioRow}">
+        <Border Name="card" CornerRadius="16" Padding="10,8,12,8" Margin="0,0,10,6" Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Line}" BorderThickness="1" AllowDrop="True" Drop="OnDrop" DragOver="OnDragOver">
+          <DockPanel>
+            <Button DockPanel.Dock="Left" Width="38" Height="38" Cursor="Hand" Margin="0,0,12,0" ToolTip="Escuchar" Tag="{Binding}" Click="OnPlay">
+              <Control.Template>
+                <ControlTemplate TargetType="{x:Type Button}">
+                  <Border Name="b" CornerRadius="19" Background="{StaticResource G.pink}">
+                    <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                  </Border>
+                  <ControlTemplate.Triggers>
+                    <Trigger Property="UIElement.IsMouseOver" Value="True">
+                      <Setter TargetName="b" Property="UIElement.Opacity" Value="0.85" />
+                    </Trigger>
+                  </ControlTemplate.Triggers>
+                </ControlTemplate>
+              </Control.Template>
+              <TextBlock Foreground="#FFFFFFFF" FontSize="13" FontFamily="Segoe UI Symbol" Margin="1,0,0,0" Text="{Binding PlayGlyph}" />
+            </Button>
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+              <Border Margin="0,0,6,0" Background="{DynamicResource GreenSoft}" TextElement.Foreground="{DynamicResource GreenText}" Style="{StaticResource Badge}" Visibility="{Binding Modified, Converter={StaticResource BoolVis}}">
+                <TextBlock Text="Editado" />
+              </Border>
+              <Border Margin="0,0,6,0" Style="{StaticResource Badge}" Visibility="{Binding Loop, Converter={StaticResource BoolVis}}">
+                <TextBlock Text="Bucle" />
+              </Border>
+              <TextBlock FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource Muted}" VerticalAlignment="Center" Margin="4,0,10,0" MinWidth="92" TextAlignment="Right" Text="{Binding Info}" />
+              <Button ToolTip="Guardar como WAV…" Style="{StaticResource IconBtn}" Tag="{Binding}" Click="OnExport">
+                <ui:Ico Kind="download" Size="16" />
+              </Button>
+              <Button ToolTip="Importar tu WAV…" Style="{StaticResource IconBtn}" Tag="{Binding}" Click="OnImport">
+                <ui:Ico Kind="upload" Size="16" />
+              </Button>
+              <Button ToolTip="Restaurar original" Style="{StaticResource IconBtn}" Tag="{Binding}" Visibility="{Binding Modified, Converter={StaticResource BoolVis}}" Click="OnRevert">
+                <ui:Ico Kind="undo" Size="16" />
+              </Button>
+            </StackPanel>
+            <StackPanel VerticalAlignment="Center">
+              <TextBlock FontWeight="Bold" FontSize="13.5" TextTrimming="CharacterEllipsis" Text="{Binding Name}" />
+              <TextBlock FontSize="11.5" Foreground="{DynamicResource Faint}" TextTrimming="CharacterEllipsis" Text="{Binding File}" ToolTip="{Binding Id}" />
+            </StackPanel>
+          </DockPanel>
+        </Border>
+        <DataTemplate.Triggers>
+          <Trigger SourceName="card" Property="UIElement.IsMouseOver" Value="True">
+            <Setter TargetName="card" Value="{DynamicResource LineStrong}" Property="Border.BorderBrush" />
+          </Trigger>
+          <DataTrigger Value="True" Binding="{Binding Playing}">
+            <Setter TargetName="card" Value="{DynamicResource Accent}" Property="Border.BorderBrush" />
+            <Setter TargetName="card" Value="{DynamicResource SurfaceSolid}" Property="Border.Background" />
+          </DataTrigger>
+        </DataTemplate.Triggers>
+      </DataTemplate>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <DockPanel>
+    <DockPanel Dock="Top" Margin="20,6,20,8">
+      <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Bottom">
+        <Button Style="{StaticResource BtnGhost}" Content="Reemplazar varios…" Margin="0,0,10,0" VerticalAlignment="Center" Click="OnBatch" ToolTip="Elige una carpeta: cada archivo de audio reemplaza al audio del juego que se llama igual (el nombre de su WAV al guardarlo)" />
+        <Border Style="{StaticResource SegHost}" Margin="0,0,10,0">
+          <StackPanel Orientation="Horizontal">
+            <RadioButton Style="{StaticResource Seg}" GroupName="af" Tag="all" IsChecked="True" Content="Todos" Checked="OnFilter" />
+            <RadioButton Style="{StaticResource Seg}" GroupName="af" Tag="mod" Content="Editados" Checked="OnFilter" />
+          </StackPanel>
+        </Border>
+        <ComboBox Name="LangFilter" Visibility="Collapsed" Margin="0,0,10,0" MinWidth="150" VerticalAlignment="Center" ToolTip="Juego multi-idioma: muestra solo los audios de un idioma (y los comunes)" SelectionChanged="OnLang" />
+        <TextBox Name="Search" Style="{StaticResource SearchBox}" Tag="Buscar (p. ej. Phoenix, igiari, bgm)" Width="250" TextChanged="OnSearch" />
+      </StackPanel>
+      <StackPanel>
+        <TextBlock Style="{StaticResource Eyebrow}" Text="VOCES, MÚSICA Y EFECTOS" />
+        <TextBlock Style="{StaticResource H1}" Text="Audio" />
+      </StackPanel>
+    </DockPanel>
+    <Border DockPanel.Dock="Top" Margin="12,6,12,4" CornerRadius="16" Padding="14,10" Background="{DynamicResource Surface2}" BorderBrush="{DynamicResource Line}" BorderThickness="1">
+      <TextBlock Style="{StaticResource MutedText}" FontSize="12.5" Text="Escucha cualquier clip, guárdalo como WAV y vuelve a importar tu versión (botón ↑ o arrastrando el archivo sobre su fila: WAV, MP3, OGG, FLAC…). Se convierte solo a la frecuencia y canales del original y se incluye en el .cia y en el parche. «Reemplazar varios…» importa una carpeta entera por nombres." />
+    </Border>
+    <Grid>
+      <ListBox Name="List" Style="{StaticResource PlainList}" Margin="12,0,2,12" />
+      <StackPanel Name="Empty" VerticalAlignment="Center" HorizontalAlignment="Center" MaxWidth="360" Visibility="Collapsed">
+        <ui:Ico Kind="wave" Size="42" Foreground="{DynamicResource Faint}" />
+        <TextBlock Name="EmptyText" Style="{StaticResource MutedText}" TextAlignment="Center" Margin="0,10,0,0" />
+      </StackPanel>
+    </Grid>
+  </DockPanel>
+</UserControl>

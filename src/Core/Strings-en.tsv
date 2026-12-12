@@ -1,0 +1,2240 @@
+  (comprimido: 	  (compressed: 
+  [{0} palabras]	  [{0} words]
+  antes: 	  before: 
+  arreglar: 	  fix: 
+  espaciado +1: 	  spacing +1: 
+  faltan en 	  missing in 
+ - informe del analizador.log	 - analyzer report.log
+  otra fuente sin tocar: 	  another font left untouched: 
+  vuelta al original: 	  back to the original: 
+ ({0} fuentes no se han podido cambiar)	 ({0} fonts could not be changed)
+ ({0} letras, como las mayúsculas con tilde, se encogen un poco para caber.)	 ({0} letters, such as accented capitals, are shrunk a little to fit.)
+ (✦ {0} por revisar)	 (✦ {0} to review)
+ (adaptado a la frecuencia y canales del original)	 (adapted to the original's sample rate and channels)
+ (aunque estés en Azahar) o el botón «Tomar foto». Puedes hacer hasta 10 fotos, mejor con cuadros distintos. Deja Azahar a la vista, sin otras ventanas encima.	 (even if you are in Azahar) or the "Take photo" button. You can take up to 10 photos, ideally with different boxes. Leave Azahar in view, with no other windows on top.
+ (editado)	 (edited)
+ (en los créditos del juego saldrán mal; usa letras latinas).	 (they will look wrong in the game credits; use Latin letters).
+ (En todo el juego hay {0:N0}: si cancelas te preguntaré por todas.)	 (There are {0:N0} in the whole game: if you cancel I will ask about all of them.)
+ (enchufado)	 (plugged in)
+ (F9 no está libre en este PC: usa el botón «Tomar foto»)	 (F9 is not free on this PC: use the "Take photo" button)
+ (pista {0})	 (track {0})
+ (se sale del archivo: lo que falta se ve negro)	 (it goes outside the file: what is missing shows as black)
+ (solo ocupan hueco las que usen los textos)	 (only the ones the texts use take up space)
+ (subtitulado)	 (subtitled)
+ + {0} de letras que quitas	 + {0} of letters you remove
+ · {0:N0} por hacer	 · {0:N0} to do
+ · {0} a la vez	 · {0} at a time
+ · {0} con la traducción demasiado larga	 · {0} with translations that are too long
+ · {0} con letras que no caben	 · {0} with letters that do not fit
+ · {0} de {1} audios	 · {0} of {1} audios
+ · ✦ {0:N0} por revisar	 · ✦ {0:N0} to review
+ · clic: insertarlo en la traducción	 · click: insert it into the translation
+ · con locale.txt de Luma al lado	 · with Luma's locale.txt next to it
+ · conflictos: {0} importados, {1} tuyos	 · conflicts: {0} imported, {1} yours
+ · datos 	 · data 
+ · depuración (no aparece en el juego)	 · debug (does not appear in the game)
+ · elegido a mano	 · picked by hand
+ · menos de 1 min	 · less than 1 min
+ · no caben todas: quita letras que no se usen en «Más opciones».	 · not all of them fit: remove letters you do not use in "More options".
+ · origen: 	 · source: 
+ · quedan {0:N0} bytes detrás	 · {0:N0} bytes left behind
+ · quedan unas {0:F1} h	 · about {0:F1} h left
+ · quedan unos {0} min	 · about {0} min left
+ · recomendado	 · recommended
+ · sin poder hacer: 	 · could not do: 
+ · sin sonido	 · no sound
+ · solo NVIDIA	 · NVIDIA only
+ · traduces del 	 · you translate from 
+ Acórtalo o usa una abreviatura.	 Shorten it or use an abbreviation.
+⏸ Botón	⏸ Button
+ Cabe así: «	 It fits like this: «
+ como…	 as…
+ del juego	 of the game
+ Descífralo primero en tu consola con GodMode9 (opción «Build CIA (decrypted)») o usa una carpeta romfs ya extraída.	 Decrypt it first on your console with GodMode9 ("Build CIA (decrypted)" option) or use an already extracted romfs folder.
+ Esta fuente no tiene {0} de las letras: se quedan las del juego.	 This font lacks {0} of the letters: the game's own are kept.
+ fotogramas	 frames
+ Otras {0:N0} seguirán sin caber: necesitan un texto más corto. 	 Another {0:N0} will still not fit: they need shorter text. 
+ px	 px
+⏸ Toque	⏸ Touch
+ y {0} de {1} conflictos.	 and {0} of {1} conflicts.
+ y se escribe en la ranura del 	 and is written to the slot for 
+(archivo nuevo)	(new file)
+(ningún aviso)	(no warnings)
+(suelen ser nombres internos de los programadores).	(they are usually the programmers' internal names).
+) con todas tus traducciones, imágenes y audio, para emuladores (Citra / Azahar), flashcarts o consolas con CFW. Tu juego original no se modifica.	) with all your translations, images and audio, for emulators (Citra / Azahar), flashcarts or CFW consoles. Your original game is not modified.
+) si está instalado.	) if installed.
+) y su resumen al lado	) and its summary next to it
+, con tu edición	, with your edit
+, recortado	, trimmed
+. Algunos controlan pausas o efectos. Usa «+ Códigos que faltan».	. Some control pauses or effects. Use "+ Missing codes".
+. Cámbialas por otras (p. ej. sin tilde).	. Replace them with others (e.g. without accents).
+. Déjalo donde está.	. Leave it where it is.
+. El programa se descarga de su página oficial en GitHub y el modelo de Hugging Face, y se comprueba su huella SHA-256 antes de usarlos. Funciona sin internet una vez instalado.	. The program is downloaded from its official GitHub page and the model from Hugging Face, and their SHA-256 hash is checked before use. It works without internet once installed.
+. Elige una fuente del ordenador en «Dibujar». 	. Pick a font from your computer under "Draw". 
+. Pulsa «Añadir letras a la fuente» para dibujarlas con el estilo del juego.	. Press "Add letters to the font" to draw them in the game's style.
+. Saldrán en blanco o como «?»: cámbialos por otros (p. ej. sin tilde).	. They will show up blank or as "?": replace them with others (e.g. without accents).
+. Se descarga de sus páginas oficiales (GitHub y Hugging Face) y se comprueba su huella SHA-256.	. It is downloaded from its official pages (GitHub and Hugging Face) and its SHA-256 hash is checked.
+.cci y .3ds son el mismo formato (solo cambia la extensión). La firma de la tarjeta no se puede rehacer, igual que en cualquier juego modificado.	.cci and .3ds are the same format (only the extension changes). The card signature cannot be rebuilt, just like in any modified game.
+.cia, .cci, .3ds o .cxi descifrado	decrypted .cia, .cci, .3ds or .cxi
+.srt o .ass hecho fuera	.srt or .ass made elsewhere
+; su icono marca: 	; its icon shows: 
+\nPulsa para ver solo esas páginas (si este archivo no tiene, salta al siguiente que tenga); pulsa otra vez para quitar el filtro.	\nClick to show only those pages (if this file has none, it jumps to the next one that does); click again to remove the filter.
+{0:+0;-0} px	{0:+0;-0} px
+{0:0.#} px	{0:0.#} px
+{0:F0} min	{0:F0} min
+{0:F1} GB	{0:F1} GB
+{0:N0} / {1:N0} páginas	{0:N0} / {1:N0} pages
+{0:N0} archivos	{0:N0} files
+{0:N0} bytes. Prueba anchos, formatos y dónde empieza hasta que se vea una imagen. 	{0:N0} bytes. Try widths, formats and where it starts until an image shows up. 
+{0:N0} conflicto(s): ya tenías otra versión	{0:N0} conflict(s): you already had another version
+{0:N0} de {1:N0} páginas traducidas · {2} de {3} imágenes	{0:N0} of {1:N0} pages translated · {2} of {3} images
+{0:N0} formatos · {1:N0} archivos	{0:N0} formats · {1:N0} files
+{0:N0} KB	{0:N0} KB
+{0:N0} páginas {1} se salen del cuadro y se pueden arreglar recolocando los saltos de línea. No cambia las palabras, los códigos ni el estado «Por revisar».	{0:N0} pages {1} overflow the box and can be fixed by repositioning the line breaks. It does not change the words, the codes or the "To review" status.
+{0:N0} páginas ajustadas	{0:N0} pages adjusted
+{0:N0} páginas de texto	{0:N0} text pages
+{0:N0} páginas marcadas como revisadas	{0:N0} pages marked as reviewed
+{0:N0} páginas no caben ni recolocando las líneas: hay que acortar el texto.	{0:N0} pages do not fit even after repositioning the lines: the text has to be shortened.
+{0:N0} páginas no se pueden casar	{0:N0} pages cannot be matched
+{0:N0} páginas traducidas	{0:N0} pages translated
+{0:N0} páginas vuelven a como estaban	{0:N0} pages go back to how they were
+{0:N0} páginas vuelven a estar «Por revisar»	{0:N0} pages go back to "To review"
+{0:N0} ya iguales en tu proyecto	{0:N0} already the same in your project
+{0:N1} MB	{0:N1} MB
+{0}  {1} · usado {2} veces	{0}  {1} · used {2} times
+{0} / {1} editadas	{0} / {1} edited
+{0} / {1} editados	{0} / {1} edited
+{0} | {1} | {2} · filtro {3} · {4} páginas en «{5}»	{0} | {1} | {2} · filter {3} · {4} pages in "{5}"
+{0} · {1:F0} MB	{0} · {1:F0} MB
+{0} · {1:N0} letras · {2}	{0} · {1:N0} letters · {2}
+{0} · {1} · {2} · {3} GB de RAM	{0} · {1} · {2} · {3} GB of RAM
+{0} · {1} · {2} letras · {3} · faltan «{4}» · cambiada {5} · vista previa {6}	{0} · {1} · {2} letters · {3} · missing "{4}" · changed {5} · preview {6}
+{0} · {1} archivos: {2} distintos del original, {3} iguales, {4} nuevos	{0} · {1} files: {2} different from the original, {3} the same, {4} new
+{0} · {1} aviso(s)	{0} · {1} warning(s)
+{0} archivo(s) con la traducción demasiado larga para el juego	{0} file(s) with a translation too long for the game
+{0} archivos sustituidos (escenas, importados)	{0} files replaced (scenes, imported)
+{0} audios	{0} audios
+{0} audios editados	{0} edited audios
+{0} de {1}	{0} of {1}
+{0} de {1} fuentes cambiadas por {2}	{0} of {1} fonts changed to {2}
+{0} escena(s) tienen subtítulos, pero falta Mobipeg o FFmpeg completo para meterlos en el juego. ¿Exportar sin ellos?	{0} scene(s) have subtitles, but Mobipeg or the full FFmpeg is missing to put them into the game. Export without them?
+{0} fuente(s) con letras que no caben	{0} font(s) with letters that do not fit
+{0} fuente(s) sin letras que usa tu traducción	{0} font(s) missing letters your translation uses
+{0} imágenes	{0} images
+{0} imágenes editadas	{0} edited images
+{0} letras «{1}», sin resolver «{2}»	{0} letters "{1}", unresolved "{2}"
+{0} letras · faltan en los textos «{1}»	{0} letters · missing in the texts "{1}"
+{0} líneas · {1} traducidas	{0} lines · {1} translated
+{0} líneas importadas	{0} lines imported
+{0} líneas reconocidas (idioma: {1}). Revisa el original y la traducción.	{0} lines recognized (language: {1}). Check the original and the translation.
+{0} líneas, {1} traducidas	{0} lines, {1} translated
+{0} MB	{0} MB
+{0} otros archivos	{0} other files
+{0} términos	{0} terms
+{0} textos ({1:N0} páginas)	{0} texts ({1:N0} pages)
+{0} vídeos	{0} videos
+{0}:{1:00} min	{0}:{1:00} min
+{0}\n{1:N0} en este archivo · {2} en todo el juego	{0}\n{1:N0} in this file · {2} in the whole game
+{0}{1} resultados	{0}{1} results
+¡{0} creado! {1} archivo(s) del juego traducidos · {2:F0} MB	{0} created! {1} translated game file(s) · {2:F0} MB
+¡Audio importado! {0:0.0} s{1}	Audio imported! {0:0.0} s{1}
+¡Escena exportada!	Scene exported!
+¡Escena exportada! (sin sonido: su audio usa un códec que aún no se puede leer)	Scene exported! (without sound: its audio uses a codec that cannot be read yet)
+¡Esta línea está traducida a mano!	This line is translated by hand!
+¡Has llegado al final del archivo!	You have reached the end of the file!
+¡Imagen importada!	Image imported!
+¡No quedan más páginas así en el juego!	There are no more pages like this in the game!
+¡Parche creado! {0} archivo(s) modificados.	Patch created! {0} file(s) modified.
+¡Proyecto listo!	Project ready!
+¡Todo traducido en este archivo!	Everything in this file is translated!
+¿Borrar todas las líneas?	Delete all the lines?
+¿Descargar Azahar?	Download Azahar?
+¿Descargar las herramientas del conversor?	Download the converter tools?
+¿Dónde está el juego de «	Where is the game for «
+¿Eliminar «	Delete «
+¿Instalar FFmpeg?	Install FFmpeg?
+¿Marcar como revisadas las {0:N0} páginas «Por revisar» de este archivo?	Mark the {0:N0} "To review" pages in this file as reviewed?
+¿Marcar como revisadas las {0:N0} páginas «Por revisar» de todo el juego?	Mark the {0:N0} "To review" pages in the whole game as reviewed?
+¿Qué audio suena con 	Which audio plays with 
+¿Qué subtítulos uso?	Which subtitles should I use?
+¿Qué vamos a traducir?	What are we going to translate?
+¿Quitar CUDA?	Remove CUDA?
+¿Sustituir las líneas actuales?	Replace the current lines?
+¿Sustituir tu traducción?	Replace your translation?
+¿Traducir todo lo pendiente?	Translate everything pending?
+¿Traducirlos al español ahora?	Translate them into Spanish now?
++ Códigos que faltan	+ Missing codes
+«{0}» lo usan {1} mensajes sin traducir: no se puede quitar	«{0}» is used by {1} untranslated messages: it cannot be removed
+«¡Protesto!», menús, ilustraciones	"Objection!", menus, artwork
+«Cámara ortográfica»	«Orthographic camera»
+».\n\n¿Quieres guardarlos en el archivo antes de salir?\n(La app los conserva igualmente aunque no los guardes.)	».\n\nDo you want to save them to the file before leaving?\n(The app keeps them anyway even if you do not save.)
+▶ Reproducir	▶ Play
+◀ Anterior	◀ Previous
+◀ fotograma	◀ frame
+⇤ Marcar entrada · I	⇤ Set in point · I
+✂ Dividir aquí · D	✂ Split here · D
+✓ Al día	✓ Up to date
+✓ Cambiada · al día	✓ Changed · up to date
+✓ Guardado	✓ Saved
+✓ instalado	✓ installed
+✓ La fuente tiene todas las letras que usa tu traducción.	✓ The font has all the letters your translation uses.
+✓ Lista para el juego	✓ Ready for the game
+✓ Programa instalado: 	✓ Program installed: 
+✓ Subtitulada dentro del juego	✓ Subtitled inside the game
+✓ Todas las fuentes tienen las letras que usa tu traducción	✓ All fonts have the letters your translation uses
+✗ No guardado: no cabe	✗ Not saved: it does not fit
+✦ {0:N0} traducciones automáticas sin revisar (también se exportan)	✦ {0:N0} machine translations not yet reviewed (they are exported too)
+✦ {0} de {1} líneas traducidas; el resto no salió bien y sigue vacío.	✦ {0} of {1} lines translated; the rest did not come out right and are still empty.
+✦ {0} línea(s) traducida(s) como borrador: revísalas («Por revisar»).	✦ {0} line(s) translated as a draft: review them ("To review").
+✦ {0} páginas traducidas como borrador en {1}. Revísalas en «Por revisar».	✦ {0} pages translated as a draft in {1}. Review them in "To review".
+✦ Borrador	✦ Draft
+✦ Borrador listo	✦ Draft ready
+✦ Por revisar	✦ To review
+✦ Traduciendo…	✦ Translating…
+✦ Traducir	✦ Translate
+✦ Traducir todas	✦ Translate all
+❚❚ Pausa	❚❚ Pause
+⏎ Página	⏎ Page
+⚠ A {0:0.#} px no caben todas las letras en las celdas del juego ({1} px de alto): {2} se dibujan más pequeñas. El máximo que cabe es {3:0.#} px.	⚠ At {0:0.#} px not all the letters fit in the game's cells ({1} px high): {2} are drawn smaller. The maximum that fits is {3:0.#} px.
+⚠ Este archivo de mensajes ocupa unos {0:F0} KB más de lo que el juego sabe cargar: aun quitando de la fuente todo lo que no se usa, las letras de la última parte saldrían como ruido de colores en el juego.	⚠ This message file takes about {0:F0} KB more than the game can load: even after removing everything unused from the font, the letters in the last part would show up as colored noise in the game.
+⚠ No caben {0} letras que usa tu traducción: no queda un hueco libre para ellas y en el juego saldrían como «?».	⚠ {0} letters your translation uses do not fit: there is no free slot for them and they would show as "?" in the game.
+• {0}: unos {1} KB de más	• {0}: about {1} KB too many
+Abierto en Azahar con tu juego traducido	Opened in Azahar with your translated game
+Abre el juego en el emulador y copia el aspecto real de su cuadro de texto	Opens the game in the emulator and copies the real look of its text box
+Abre una ventana que instala FFmpeg con winget (la herramienta oficial de Windows)	Opens a window that installs FFmpeg with winget (the official Windows tool)
+Abriendo proyecto	Opening project
+Abrir	Open
+Abrir carpeta	Open folder
+Abrir el juego	Open the game
+Abrir el juego de nuevo	Open the game again
+Abrir proyecto	Open project
+Abrir…	Open…
+Acorta traducciones de este archivo (o déjalas sin traducir las menos importantes) hasta que este aviso desaparezca.	Shorten translations in this file (or leave the least important ones untranslated) until this warning goes away.
+Activa al personaje que habla	Activates the speaking character
+Adelante un fotograma (→)	Forward one frame (→)
+Adelante un segundo (Mayús+→)	Forward one second (Shift+→)
+Ahora no	Not now
+Ahora usa: 	Now uses: 
+Ajusta el texto al ancho del cuadro del juego	Fits the text to the width of the game's box
+Ajustar {0:N0} páginas	Adjust {0:N0} pages
+Ajustes	Settings
+Al terminar Whisper, traduce las líneas al español con el mismo motor que Textos (quedan «Por revisar»)	When Whisper finishes, translate the lines into Spanish with the same engine as Texts (they stay "To review")
+Algunas fuentes del juego ({0}{1}) no tienen estos caracteres: {2}. Pulsa «Añadir letras a la fuente» para dibujarlas con el estilo del juego.	Some of the game's fonts ({0}{1}) lack these characters: {2}. Press "Add letters to the font" to draw them in the game's style.
+Algunos juegos comprueban la región o el idioma por dentro; para esos, usa también el locale.txt.	Some games check the region or language internally; for those, use locale.txt too.
+Analizando el juego	Analyzing the game
+Añade los códigos del original que no están en la traducción, en su sitio aproximado	Adds the original's codes that are missing from the translation, in roughly the right place
+Añade o quita letras de esta fuente, con su vista antes y después	Add or remove letters in this font, with a before and after preview
+Añade una línea en el punto donde está el vídeo	Adds a line at the point where the video is
+Añadir	Add
+Añadir las letras españolas a todas las fuentes	Add the Spanish letters to all fonts
+Añadir letras a la fuente	Add letters to the font
+Añadir línea	Add line
+Añadir los que faltan	Add the missing ones
+Aplicar	Apply
+Aplicar a las que faltan	Apply to the ones still missing
+Aplicar este cambio a las que faltan ({0})	Apply this change to the ones still missing ({0})
+Aplicar también a las {0} copias idénticas de esta fuente ({1}{2})	Also apply to the {0} identical copies of this font ({1}{2})
+Aprender del juego	Learn from the game
+Aprendido: cuadro {0}, borde {1}, texto {2}	Learned: box {0}, border {1}, text {2}
+archivo 	file 
+Archivo del juego	Game file
+Arrastra aquí tu imagen	Drag your image here
+Arreglar las {0} fuentes	Fix the {0} fonts
+Arreglar las {0} letras que faltan	Fix the {0} missing letters
+Así lo dibuja el juego, con su fuente. La línea roja es el ancho que admite este {0} ({1} px): lo que la pasa sale en rojo.	This is how the game draws it, with its font. The red line is the width this {0} allows ({1} px): anything past it shows in red.
+Atrás un fotograma (←)	Back one frame (←)
+Atrás un segundo (Mayús+←)	Back one second (Shift+←)
+Audio	Audio
+Audio original restaurado	Original audio restored
+Audio WAV (*.wav)|*.wav	WAV audio (*.wav)|*.wav
+Audio: 	Audio: 
+Aún no guardado en archivo	Not saved to a file yet
+Aún no has editado ningún audio.	You have not edited any audio yet.
+Aún no hay líneas. Puedes escribirlas a mano con «Añadir línea» (usa el reproductor para ver los tiempos) o instalar Whisper para sacarlas solas.	There are no lines yet. You can type them by hand with "Add line" (use the player to see the timing) or install Whisper to get them automatically.
+Aún no hay páginas revisadas en este archivo.	There are no reviewed pages in this file yet.
+Aún no hay páginas traducidas aquí.	There are no translated pages here yet.
+Aún no hay proyectos	No projects yet
+Auto	Auto
+Autoajustar	Auto-fit
+Autoajustar líneas	Auto-fit lines
+Automático	Automatic
+Autosubtitulando con Whisper	Auto-subtitling with Whisper
+Autosubtitular	Auto-subtitle
+Autosubtitular…	Auto-subtitle…
+Avanza el tamaño de una imagen	Advances by the size of one image
+Azahar es un emulador de 3DS aparte de esta app. Se descarga de su página oficial en GitHub (unos 51 MB) a «bin\\Programs\\azahar» y se comprueba su huella SHA-256. No incluye juegos: usa tus propios dumps.	Azahar is a 3DS emulator, separate from this app. It is downloaded from its official GitHub page (about 51 MB) to "bin\Programs\azahar" and its SHA-256 hash is checked. It includes no games: use your own dumps.
+Azahar es un emulador de 3DS, opcional y aparte de la app (licencia GPL). Se descarga de su página oficial en GitHub y se comprueba su huella SHA-256	Azahar is a 3DS emulator, optional and separate from the app (GPL licence). It is downloaded from its official GitHub page and its SHA-256 hash is checked
+Azahar está minimizado: ponlo a la vista.	Azahar is minimized: bring it into view.
+Base: 	Base: 
+Batería	Battery
+Batería en la barra de estado	Battery in the status bar
+Batería: {0} %	Battery: {0} %
+Borra la carpeta bin-cuda (la copia de CUDA de esta app). No toca nada más del PC; seguirá funcionando Vulkan.	Deletes the bin-cuda folder (this app's copy of CUDA). It touches nothing else on the PC; Vulkan will keep working.
+Borrador automático: por revisar	Automatic draft: to review
+Borrar	Delete
+Borrar la línea	Delete the line
+Borrar todas	Delete all
+Bucle	Loop
+Buscando códigos…	Looking for codes…
+Buscando el cuadro…	Looking for the box…
+Buscando las fuentes del juego…	Looking for the game's fonts…
+Buscar por nombre…	Search by name…
+BÚSQUEDA	SEARCH
+Cabe: el máximo para estas celdas es {0:0.#} px.	Fits: the maximum for these cells is {0:0.#} px.
+Cada escena se exporta a MP4 en 2D (800×480) con su audio (si lo editas en Audio, con tu versión). «Autosubtitular…» saca lo que se dice con Whisper (opcional) y te deja traducirlo viendo la escena. «Con subtítulos…» graba encima esos subtítulos o un archivo .srt / .ass hecho, por ejemplo, con Subtitle Edit o Aegisub. «Subtitular dentro del juego…» vuelve a codificar la escena en .moflex (400×240, 3D, como el original) con Mobipeg y la mete en el .cia y en el parche LayeredFS. Se comprueba que el vídeo nuevo se lee bien en el PC, pero en una consola real todavía no está probado.	Each scene is exported to MP4 in 2D (800×480) with its audio (if you edit it in Audio, with your version). "Auto-subtitle…" extracts what is said with Whisper (optional) and lets you translate it while watching the scene. "With subtitles…" burns those subtitles or an .srt / .ass file made, for example, with Subtitle Edit or Aegisub on top. "Subtitle inside the game…" re-encodes the scene as .moflex (400×240, 3D, like the original) with Mobipeg and puts it into the .cia and the LayeredFS patch. The new video is checked to play correctly on the PC, but it has not been tested on a real console yet.
+Cada letra mueve 1 px más el texto (todas las letras de esta fuente)	Each letter moves the text 1 px more (all the letters of this font)
+Cada letra mueve 1 px menos el texto (todas las letras de esta fuente)	Each letter moves the text 1 px less (all the letters of this font)
+Calidad del reconocimiento	Recognition quality
+Cámara ortográfica	Orthographic camera
+Cambia del mismo modo todas las fuentes que siguen como en el juego	Changes in the same way all the fonts that are still as in the game
+Cambia esta fuente igual que esa: la misma fuente del ordenador, estilo y espaciado, con el tamaño en proporción a sus celdas	Changes this font the same way as that one: same computer font, style and spacing, with the size in proportion to its cells
+cambiada en el proyecto	changed in the project
+Cambiada en el proyecto\n	Changed in the project\n
+Cambiada por 	Changed to 
+Cambiar {0} fuentes	Change {0} fonts
+Cambiar carpeta…	Change folder…
+CAMBIAR LA FUENTE	CHANGE THE FONT
+Cambiar por una fuente del ordenador…	Change to a font from the computer…
+Cambiar…	Change…
+Cambio copiado de {0}: {1} letras	Change copied from {0}: {1} letters
+Cambio de color (código 	Color change (code 
+Cancelar	Cancel
+Caracteres	Characters
+caracteres editados	edited characters
+Caracteres guardados: {0} añadidos, {1} quitados	Characters saved: {0} added, {1} removed
+Carga un .srt o .ass ya hecho (su texto va a la columna Español)	Loads an existing .srt or .ass (its text goes into the Spanish column)
+Cargando el modelo de traducción	Loading the translation model
+Cargando el modelo de traducción…	Loading the translation model…
+Carpeta cambiada	Folder changed
+Carpeta cambiada. {0} elemento(s) no se pudieron mover (¿en uso?): se moverán al volver a abrir Kiri.	Folder changed. {0} item(s) could not be moved (in use?): they will be moved the next time you open Kiri.
+Carpeta cambiada. {0} proyecto(s) no se pudieron mover (¿otro disco?): siguen en la carpeta anterior.	Folder changed. {0} project(s) could not be moved (another drive?): they stay in the previous folder.
+Carpeta donde está llama-server.exe (y los modelos .gguf)	Folder containing llama-server.exe (and the .gguf models)
+Carpeta donde está whisper-cli.exe (y los modelos ggml-*.bin)	Folder containing whisper-cli.exe (and the ggml-*.bin models)
+Carpeta romfs	romfs folder
+CARPETAS DE TRABAJO	WORK FOLDERS
+Carpetas de trabajo: juegos, proyectos y exportados	Work folders: games, projects and exports
+Carpetas restablecidas	Folders reset
+Centrar línea	Center line
+Centrar y saltos	Center and line breaks
+Cerrar	Close
+Cerrar (Esc)	Close (Esc)
+Cierra el código 	Closes the code 
+Código del juego 	Game code 
+Código del juego (grupo {0}, tipo {1}){2}. Déjalo donde está.	Game code (group {0}, type {1}){2}. Leave it where it is.
+CÓDIGOS DEL JUEGO	GAME CODES
+Color de la caja	Box color
+Color del contorno	Outline color
+Color del texto	Text color
+Color: 	Color: 
+Combina con tu proyecto una carpeta romfs ya traducida (textos, imágenes, audio…)	Combines an already translated romfs folder (texts, images, audio…) with your project
+Comienzo del mensaje: déjalo al principio	Start of the message: leave it at the beginning
+Como el original	Like the original
+Cómo instalarlo	How to install it
+Cómo quedará tras tu cambio	How it will look after your change
+Cómo se ve en el juego ahora	How it looks in the game now
+Como Windows	Like Windows
+Comparando	Comparing
+Comparando con el juego original	Comparing with the original game
+Comparte fuente con {0}: {1}{2}. 	Shares its font with {0}: {1}{2}. 
+COMPLEMENTO OPCIONAL	OPTIONAL ADD-ON
+Comprobando…	Checking…
+Con el .cci / .3ds	With the .cci / .3ds
+Con el .cia	With the .cia
+Con el estilo de sus letras	With the style of its letters
+Con el parche LayeredFS (para probar rápido)	With the LayeredFS patch (for quick testing)
+con imágenes	with images
+Con subtítulos…	With subtitles…
+con texto	with text
+Con un {0} de base se crea un {1} (un .cia solo se puede hacer desde un .cia)	With a {0} as the base you create a {1} (a .cia can only be made from a .cia)
+Conservar todas las mías	Keep all of mine
+contando…	counting…
+Convertir y descifrar juegos  ▾	Convert and decrypt games  ▾
+Convierte un .cci o .3ds en un .cia descifrado	Converts a .cci or .3ds into a decrypted .cia
+Convierte un .cia en un .cci descifrado	Converts a .cia into a decrypted .cci
+Convirtiendo	Converting
+Convirtiendo a formato de 3DS…	Converting to 3DS format…
+Convirtiendo imagen al formato de 3DS…	Converting image to 3DS format…
+Copia el .cia a la tarjeta SD y ábrelo con FBI → «Install and delete CIA».	Copy the .cia to the SD card and open it with FBI → "Install and delete CIA".
+Copia la carpeta «luma» que se abrirá a la raíz de la tarjeta SD (combínala con la que ya existe).	Copy the "luma" folder that will open to the root of the SD card (merge it with the one that already exists).
+Copiar	Copy
+Copiar el cambio de:	Copy the change from:
+Copiar informe	Copy report
+Copiar original	Copy original
+Corta la línea en el instante actual: el texto se parte donde esté el cursor o, si no, entre las palabras oídas en ese momento. Mientras escribes: Alt+D	Cuts the line at the current moment: the text is split where the cursor is or, failing that, between the words heard at that moment. While typing: Alt+D
+Crea un .cia completo con todas tus traducciones e imágenes, listo para instalar con FBI. Tu .cia original no se modifica.	Creates a complete .cia with all your translations and images, ready to install with FBI. Your original .cia is not modified.
+Crea un .cia completo con todas tus traducciones, imágenes y audio, listo para instalar con FBI. Tu .cia original no se modifica.	Creates a complete .cia with all your translations, images and audio, ready to install with FBI. Your original .cia is not modified.
+Crea una copia del juego traducido con todos tus cambios y la abre en el emulador (no toca tu juego original). Las escenas con subtítulos no se graban en esta prueba.	Creates a copy of the translated game with all your changes and opens it in the emulator (your original game is not touched). Scenes with subtitles are not included in this test.
+Crea una imagen de cartucho (	Creates a cartridge image (
+Crea uno a partir de tu juego descifrado o abre un archivo .tsproj.	Create one from your decrypted game or open a .tsproj file.
+Creando el 	Creating the 
+Creando proyecto	Creating project
+Crear parche	Create patch
+Crear proyecto	Create project
+Crear también el locale.txt junto al .cia / .cci (carpeta «luma» para la SD)	Also create the locale.txt next to the .cia / .cci ("luma" folder for the SD)
+Ctrl+C copia el texto con sus códigos	Ctrl+C copies the text with its codes
+Cuadro 	Box 
+Cualquier color en formato #RRGGBB	Any color in #RRGGBB format
+Cualquier idioma	Any language
+CUDA quitado. Se usará Vulkan.	CUDA removed. Vulkan will be used.
+Cursiva	Italic
+Cursiva (Ctrl+I)	Italic (Ctrl+I)
+de audio	audio
+de este archivo	of this file
+de la traducción. Los de efecto (✦) y animación dependen de la escena: lo más seguro es usar los que trae el original de cada página.	of the translation. Effect (✦) and animation codes depend on the scene: the safest is to use the ones the original has on each page.
+de todo el juego	of the whole game
+de vídeo	video
+Decorativa, como en el menú HOME (en un portátil muestra su carga real).	Decorative, like the HOME menu (on a laptop it shows its real charge).
+Descargando Azahar	Downloading Azahar
+Descargando el traductor	Downloading the translator
+Descargando herramientas	Downloading tools
+Descargando Whisper	Downloading Whisper
+Descargar	Download
+Descargar (	Download (
+Descargar herramientas…	Download tools…
+Descargar Whisper	Download Whisper
+Descargar…	Download…
+Desconocido	Unknown
+Deshace los cambios de esta fuente en el proyecto (solo de esta)	Undoes this font's changes in the project (this one only)
+Deshacer	Undo
+Deshacer cambios	Undo changes
+Detalles ({0})	Details ({0})
+Detectado automáticamente (experimental)	Detected automatically (experimental)
+Detectar solo	Detect only
+Detener	Stop
+Deteniendo…	Stopping…
+Diálogos, menús y pruebas	Dialogues, menus and tests
+Dibuja de nuevo sus letras latinas (y las que falten: ñ, tildes…) con una fuente instalada o un archivo TTF / OTF, a su tamaño	Redraws its Latin letters (and any missing ones: ñ, accents…) with an installed font or a TTF / OTF file, at its size
+Dibuja ñ, á, é, í, ó, ú, ü, ¿ y ¡ (y sus mayúsculas) con el estilo de la propia fuente del juego, a partir de sus letras	Draws ñ, á, é, í, ó, ú, ü, ¿ and ¡ (and their capitals) in the style of the game's own font, based on its letters
+Dibuja ñ, tildes, ¿ y ¡ a partir de las letras de cada fuente, con su estilo (en todas las que lo necesiten)	Draws ñ, accents, ¿ and ¡ from each font's letters, in its style (in all that need them)
+Dibujar	Draw
+Dividir en 	Split into 
+Editada	Edited
+Editadas	Edited
+Editado	Edited
+Editados	Edited
+Editando…	Editing…
+EDITAR CARACTERES	EDIT CHARACTERS
+Editar caracteres…	Edit characters…
+Efecto/sonido 	Effect/sound 
+Efectos, sonidos y animaciones ✦	Effects, sounds and animations ✦
+Ejemplo: traduces los textos en inglés y eliges «Francés»: al exportar, tu traducción sustituye los textos franceses (en la consola, pon el juego en francés) y el inglés queda intacto. En Textos, Audio, Imágenes y Vídeo puedes filtrar por idioma.	Example: you translate the English texts and pick "French": when exporting, your translation replaces the French texts (set the game to French on the console) and the English stays untouched. In Texts, Audio, Images and Video you can filter by language.
+El archivo de proyecto guarda tus traducciones, pero no el juego. Indica dónde está tu .cia descifrado (o la carpeta romfs) en este PC.	The project file stores your translations, but not the game. Tell it where your decrypted .cia (or the romfs folder) is on this PC.
+El archivo es demasiado grande para verlo como imagen.	The file is too big to view as an image.
+el audio que va dentro del vídeo	the audio inside the video
+El editor se acortará a: «	The editor will be shortened to: «
+El emulador se ha cerrado. Fotos con cuadro: {0}. Pulsa «Terminar».	The emulator has closed. Photos with a box: {0}. Press "Finish".
+El final tiene que ir después del inicio	The end has to come after the start
+El informe completo es muy largo para pegarlo: se ha copiado el resumen. Usa «Guardar como .log» para el completo.	The full report is too long to paste: the summary has been copied. Use "Save as .log" for the full one.
+El inicio tiene que estar dentro del archivo (en hexadecimal con 0x, o en decimal).	The start has to be inside the file (in hexadecimal with 0x, or in decimal).
+El juego no carga tanto texto: en estos archivos las letras de la última parte saldrían como ruido de colores. Acorta traducciones (mira «Fuentes») o exporta igualmente solo para probar.	The game does not load that much text: in these files the letters of the last part would show up as colored noise. Shorten translations (see "Fonts") or export anyway just to test.
+El mismo archivo que traduzco	The same file I translate
+El nombre del programa va siempre	The program name is always shown
+el nombre original	the original name
+El parche LayeredFS no puede quitar el bloqueo de región: para eso está el locale.txt de Luma. 	The LayeredFS patch cannot remove the region lock: that is what Luma's locale.txt is for. 
+El primer subtítulo de la escena en el ojo izquierdo y en el derecho, como se grabará	The scene's first subtitle in the left and right eye, as it will be recorded
+el procesador	the processor
+Elegir audio…	Choose audio…
+Elige de qué idioma traduces y en qué idioma del juego se escribe la traducción	Choose which language you translate from and which game language the translation is written into
+Elige dónde se guardan los programas que Kiri descarga (lo ya instalado se mueve)	Choose where the programs Kiri downloads are stored (what is already installed is moved)
+Elige el archivo	Choose the file
+Elige el juego (descifrado)	Choose the game (decrypted)
+Elige la carpeta de llama.cpp	Choose the llama.cpp folder
+Elige la carpeta de whisper.cpp	Choose the whisper.cpp folder
+Elige la carpeta donde está el ffmpeg.exe de Mobipeg	Choose the folder containing Mobipeg's ffmpeg.exe
+Elige la carpeta para «{0}»	Choose the folder for «{0}»
+Elige la carpeta para «Programs»	Choose the folder for «Programs»
+Elige la carpeta romfs ya traducida	Choose the already translated romfs folder
+Elige la grabación de la escena (WAV)	Choose the scene's recording (WAV)
+Elige los subtítulos (.srt o .ass)	Choose the subtitles (.srt or .ass)
+Elige qué audio del juego suena con esta escena (en el MP4, la vista previa y Whisper)	Choose which game audio plays with this scene (in the MP4, the preview and Whisper)
+Elige tu .cia original descifrado	Choose your original decrypted .cia
+Elige tu juego original descifrado (.cia, .cci o .3ds)	Choose your original decrypted game (.cia, .cci or .3ds)
+Elige tu juego original descifrado: la app lo usa como base	Choose your original decrypted game: the app uses it as a base
+Elige un archivo	Choose a file
+Elige una fuente	Choose a font
+Eliminar	Remove
+Eliminar proyecto	Delete project
+Empieza en	Starts at
+Empieza una cuenta atrás de 3 segundos: pon Azahar a la vista con el cuadro abierto. Con F9 la foto es al instante, sin salir de Azahar	Starts a 3-second countdown: bring Azahar into view with the box open. With F9 the photo is instant, without leaving Azahar
+En «Decrypted games»	In "Decrypted games"
+EN EL .CIA Y EL .CCI / .3DS	IN THE .CIA AND THE .CCI / .3DS
+En el menú HOME saldrá: {0} · editor «{1}».	It will show in the HOME menu: {0} · editor "{1}".
+En el PC: ábrelo con un emulador de 3DS (Citra, Azahar…).	On PC: open it with a 3DS emulator (Citra, Azahar…).
+En esa carpeta no está llama-server.exe.	llama-server.exe is not in that folder.
+En esa carpeta no está whisper-cli.exe.	whisper-cli.exe is not in that folder.
+En esa carpeta no hay un ffmpeg.exe de Mobipeg (con el formato .moflex).	There is no Mobipeg ffmpeg.exe (with .moflex support) in that folder.
+En esta fuente no hace falta quitar letras: cada una tiene su sitio y las nuevas van a hojas o huecos aparte.	This font does not need letters removed: each one has its place and the new ones go to separate sheets or slots.
+En la consola, mantén SELECT al encenderla y activa «Enable game patching».	On the console, hold SELECT while powering on and enable "Enable game patching".
+En la consola: cópialo a tu flashcart, o usa el .cia o el parche LayeredFS si tienes Luma3DS.	On the console: copy it to your flashcart, or use the .cia or the LayeredFS patch if you have Luma3DS.
+En las escenas 3D, cada ojo ve el subtítulo un poco desplazado: con el regulador 3D sale hacia fuera. En las escenas 2D no cambia nada.	In 3D scenes, each eye sees the subtitle slightly shifted: with the 3D slider it pops out. In 2D scenes nothing changes.
+ERROR 	ERROR 
+Error inesperado: 	Unexpected error: 
+ERROR: 	ERROR: 
+ERRORES INESPERADOS:\n	UNEXPECTED ERRORS:\n
+Es un archivo grande: puede tardar unos minutos. Si lo omites, el informe lo marcará como no analizado.	It is a large file: it may take a few minutes. If you skip it, the report will mark it as not analyzed.
+Esa carpeta es igual que el juego original: no hay nada que importar.	That folder is the same as the original game: there is nothing to import.
+Esa fuente no se puede usar.	That font cannot be used.
+Esa fuente no tiene las letras de esta	That font lacks the letters of this one
+Esa fuente no tiene letras que poner aquí	That font has no letters to put here
+Escena lista para el juego: {0} fotogramas, {1}×{2} en 3D, {3} KB. Se incluirá al exportar. (Aún no probado en consola.)	Scene ready for the game: {0} frames, {1}×{2} in 3D, {3} KB. It will be included when exporting. (Not tested on a console yet.)
+ESCENAS ANIMADAS	ANIMATED SCENES
+Escenas animadas con subtítulos · {0} escenas	Animated scenes with subtitles · {0} scenes
+Escenas animadas con subtítulos · necesita el juego original	Animated scenes with subtitles · needs the original game
+Escribe aquí la traducción…	Type the translation here…
+Escribe aquí para verla con esta fuente	Type here to see it with this font
+Escribe aquí una traducción automática de esta página para corregirla	Type a machine translation of this page here to correct it
+Escribe el tiempo como minutos:segundos, por ejemplo 0:12.50	Write the time as minutes:seconds, for example 0:12.50
+Escribe las letras que quieres en esta fuente	Type the letters you want in this font
+Escucha cada pista en Audio para saber cuál es cuál (por ejemplo, japonés o inglés)	Listen to each track in Audio to know which is which (for example, Japanese or English)
+Escucha cualquier clip, guárdalo como WAV y vuelve a importar tu versión (botón ↑ o arrastrando el WAV sobre su fila). Se convierte solo a la frecuencia y canales del original y se incluye en el .cia y en el parche.	Listen to any clip, save it as WAV and import your version again (↑ button or by dragging the WAV onto its row). It is converted automatically to the original's sample rate and channels and included in the .cia and in the patch.
+Escucha la escena con Whisper y crea las líneas con sus tiempos	Listens to the scene with Whisper and creates the lines with their timing
+Escuchar	Listen
+Ese archivo no tiene subtítulos.	That file has no subtitles.
+Ese punto está justo en el borde de la línea: muévete un poco hacia dentro.	That point is right on the edge of the line: move a little further in.
+Ese WAV no sirve: 	That WAV is no good: 
+Espaciado	Spacing
+Espaciado {0}1 px en {1} letras	Spacing {0}1 px in {1} letters
+Espaciado, cambiar la fuente entera, editar letras una a una, copiar un cambio a otra fuente y detalles técnicos.	Spacing, changing the whole font, editing letters one by one, copying a change to another font and technical details.
+Espacio: reproducir/pausa. Mientras escribes, los atajos van con Alt (Alt+I, Alt+←…).	Space: play/pause. While typing, shortcuts use Alt (Alt+I, Alt+←…).
+Espera a que el jugador pulse un botón	Waits for the player to press a button
+Espera a que el jugador toque la pantalla	Waits for the player to touch the screen
+Espera a que termine la traducción automática de Textos: usan el mismo modelo.	Wait for the automatic translation in Texts to finish: they use the same model.
+Esperando al emulador…	Waiting for the emulator…
+Esta escena no tiene un audio que se pueda leer. Carga una grabación suya en WAV con «Usar mi WAV…» y vuelve a probar.	This scene has no audio that can be read. Load a recording of it as WAV with "Use my WAV…" and try again.
+Esta línea no tiene texto original que traducir.	This line has no original text to translate.
+Esta línea ya tiene una traducción escrita por ti. La traducción automática la sustituirá.	This line already has a translation written by you. Machine translation will replace it.
+Esta página es una lista de caracteres que el juego necesita en su fuente (teclado del nombre, letras de sus menús): no se traduce y al exportar se deja como estaba. Si la escribes, se ignora.	This page is a list of characters the game needs in its font (name keyboard, menu letters): it is not translated and is left as it was when exporting. If you type something, it is ignored.
+Esta página ya tiene una traducción escrita por ti. La traducción automática la sustituirá.	This page already has a translation written by you. Machine translation will replace it.
+Estas letras no se pueden dibujar con el estilo de la fuente: 	These letters cannot be drawn in the font's style: 
+Este archivo no tiene texto traducible.	This file has no translatable text.
+Este proyecto no contiene vídeos.	This project contains no videos.
+Este proyecto no tiene audio: hace falta el juego original (.cia, .cci o .3ds), no una carpeta romfs ya traducida.	This project has no audio: the original game (.cia, .cci or .3ds) is needed, not an already translated romfs folder.
+Este texto no puede guardar alguna de esas letras (codificación del original). No se guardará hasta que las cambies.	This text cannot store some of those letters (the original's encoding). It will not be saved until you change them.
+Este texto se guarda con la misma codificación que el original y esa codificación no tiene estas letras: 	This text is saved with the same encoding as the original and that encoding does not have these letters: 
+Estéreo	Stereo
+Estilo	Style
+Estilo de los subtítulos…	Subtitle style…
+Esto es lo que trae la carpeta	This is what the folder contains
+EXCEPCIÓN: 	EXCEPTION: 
+Experimental: sin tabla de punteros, la traducción tiene que caber en el sitio del original ({0} de {1} bytes). Lo que sobre se rellena como en el original.	Experimental: without a pointer table, the translation has to fit in the original's space ({0} of {1} bytes). Anything left over is padded as in the original.
+Experimental: texto en un formato conocido escondido dentro de un archivo que la app no conoce. Pruébalo en la consola o en un emulador.	Experimental: text in a known format hidden inside a file the app does not know. Try it on the console or in an emulator.
+Experimental: texto encontrado automáticamente con tabla de punteros, así que puede ser más largo que el original. Pruébalo en la consola o en un emulador.	Experimental: text found automatically with a pointer table, so it can be longer than the original. Try it on the console or in an emulator.
+EXPLORADOR	EXPLORER
+Exporta los subtítulos en español a .ass (el formato que se usa para grabarlos en el vídeo)	Exports the Spanish subtitles to .ass (the format used to burn them into the video)
+Exporta los subtítulos en español a .srt	Exports the Spanish subtitles to .srt
+Exportando	Exporting
+Exportando la escena	Exporting the scene
+Exportar	Export
+Exportar escena	Export scene
+Exportar igualmente	Export anyway
+Exportar imagen	Export image
+Exportar la escena a MP4 (2D, con su audio)	Export the scene to MP4 (2D, with its audio)
+Exportar PNG	Export PNG
+Exportar sin subtítulos	Export without subtitles
+Exportar subtítulos	Export subtitles
+Expresión del personaje	Character expression
+Falta algún color del original (Rojo/Azul): marca las palabras equivalentes.	One of the original's colors (Red/Blue) is missing: mark the equivalent words.
+Falta Mobipeg: elígelo en la revisión del sistema de la pantalla de inicio.	Mobipeg is missing: choose it in the system check on the start screen.
+Faltan {0} letras en tu traducción: {1}	{0} letters are missing from your translation: {1}
+Faltan códigos del original: 	Codes missing from the original: 
+Faltan en tus textos: 	Missing from your texts: 
+Filtrar (p. ej. E003, ICON, pausa…)	Filter (e.g. E003, ICON, pause…)
+fin 	end 
+Fin de la frase con voz	End of the voiced sentence
+Fin del texto	End of text
+fin voz	voice end
+Fondo	Background
+FORMATO	FORMAT
+Formato de las palabras elegidas:	Format of the chosen words:
+Foto en {0}…	Photo in {0}…
+fotograma ▶	frame ▶
+Fotos con cuadro: {0}/{1}. {2}Cuando quieras, pulsa «Terminar».	Photos with a box: {0}/{1}. {2}Press "Finish" whenever you want.
+fotos: {0} ({1})	photos: {0} ({1})
+Francés	French
+Fuente	Font
+Fuente 	Font 
+Fuente cambiada por {0} ({1} letras)	Font changed to {0} ({1} letters)
+Fuente, tamaño, color, contorno o caja transparente, sombra y posición	Font, size, color, outline or transparent box, shadow and position
+Fuentes	Fonts
+Fuentes (*.ttf;*.otf)|*.ttf;*.otf	Fonts (*.ttf;*.otf)|*.ttf;*.otf
+FUENTES DEL JUEGO	GAME FONTS
+Genera solo los archivos que has cambiado, listos para Luma3DS. Así puedes probar en la consola sin reinstalar el juego. (Luma no puede cambiar el nombre del menú HOME: eso solo va en el .cia.)	Generates only the files you changed, ready for Luma3DS. That way you can test on the console without reinstalling the game. (Luma cannot change the HOME menu name: that only goes in the .cia.)
+Gestionar…	Manage…
+Gesto o expresión del personaje (	Character gesture or expression (
+Glosario del proyecto	Project glossary
+Glosario guardado	Glossary saved
+Glosario: «{0}» se traduce «{1}».	Glossary: «{0}» is translated as «{1}».
+Glosario…	Glossary…
+Grabación cargada: se usará para Whisper y en la vista previa. Debe empezar justo cuando empieza la escena.	Recording loaded: it will be used for Whisper and in the preview. It must start exactly when the scene starts.
+Grabando subtítulos	Burning subtitles
+Grosor del contorno	Outline thickness
+Guarda el PNG, edítalo en tu programa favorito (Photoshop, GIMP, Krita…) sin cambiar su tamaño ({0}×{1}) y vuelve a importarlo, o arrástralo sobre «Tu versión». Se convierte solo al formato {2} de la 3DS.	Save the PNG, edit it in your favorite program (Photoshop, GIMP, Krita…) without changing its size ({0}×{1}) and import it again, or drag it onto "Your version". It is converted automatically to the 3DS {2} format.
+Guardar	Save
+Guardar 	Save 
+Guardar (Ctrl+S)	Save (Ctrl+S)
+Guardar .cia como…	Save .cia as…
+Guardar audio	Save audio
+Guardar como .log	Save as .log
+Guardar como WAV…	Save as WAV…
+Guardar como…	Save as…
+Guardar el informe del analizador	Save the analyzer report
+Guardar el juego traducido	Save the translated game
+Guardar glosario	Save glossary
+Guardar imagen	Save image
+Guardar PNG…	Save PNG…
+Guardar proyecto como	Save project as
+Hace falta Azahar (el emulador). Descárgalo en la pantalla de inicio, en «Programas».	Azahar (the emulator) is needed. Download it on the start screen, under "Programs".
+Has cambiado de página: la traducción automática no se ha escrito.	You changed page: the machine translation was not written.
+Hay {0:N0} frases en {1} archivos que la app no conoce. Como este juego ya tiene textos que la app sabe leer, no se añaden a Textos 	There are {0:N0} sentences in {1} files the app does not know. Since this game already has texts the app can read, they are not added to Texts 
+Hay {0} archivos con textos encontrados automáticamente en Textos › «{1}». 	There are {0} files with automatically found texts in Texts › «{1}». 
+Hay cambios sin guardar en «	There are unsaved changes in «
+Hay códigos que no están en el original: 	There are codes that are not in the original: 
+Hay más colores que en el original.	There are more colors than in the original.
+Hay traducciones demasiado largas	Some translations are too long
+Hay una tarea en marcha. ¿Seguro que quieres cerrar?	A task is running. Are you sure you want to close?
+Hay una traducción en marcha: podrás cambiar de motor cuando termine.	A translation is running: you will be able to change engine when it finishes.
+He encontrado Azahar abierto: comprueba que es este juego y haz las fotos.	I found Azahar open: check that it is this game and take the photos.
+Huecos libres: {0}{1} · letras nuevas: {2}	Free slots: {0}{1} · new letters: {2}
+Icono de botón 	Button icon 
+Iconos de botones 🎮	Button icons 🎮
+IDIOMA	LANGUAGE
+Idioma que se oye	Spoken language
+Idiomas del juego	Game languages
+Idiomas guardados	Languages saved
+Idiomas…	Languages…
+Imagen de cartucho 3DS (*	3DS cartridge image (*
+Imagen exportada.	Image exported.
+Imagen importada. Se incluirá al exportar el juego.	Image imported. It will be included when exporting the game.
+Imagen original restaurada	Original image restored
+Imagen PNG (*.png)|*.png	PNG image (*.png)|*.png
+Imágenes	Images
+Imágenes (*.png;*.jpg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp|Todos (*.*)|*.*	Images (*.png;*.jpg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp|All (*.*)|*.*
+Importada: 	Imported: 
+Importado: {0:N0} páginas, {1} imágenes, {2} audios, {3} archivos	Imported: {0:N0} pages, {1} images, {2} audios, {3} files
+Importando	Importing
+Importar	Import
+Importar audio para «	Import audio for «
+Importar imagen	Import image
+Importar PNG	Import PNG
+Importar PNG…	Import PNG…
+IMPORTAR TRADUCCIÓN	IMPORT TRANSLATION
+Importar tu WAV…	Import your WAV…
+Importar…	Import…
+Incompletos	Incomplete
+Informe (*.log)|*.log|Texto (*.txt)|*.txt	Report (*.log)|*.log|Text (*.txt)|*.txt
+Informe copiado: pégalo en el chat	Report copied: paste it in the chat
+Informe de todos los archivos del juego: qué formatos reconoce la app, cuáles puede editar y cuáles no	Report on all the game's files: which formats the app recognizes, which it can edit and which it cannot
+Informe guardado (	Report saved (
+Inglés	English
+Inicio	Home
+Insertar:	Insert:
+Instalado: 	Installed: 
+Instalando CUDA	Installing CUDA
+Instalar	Install
+Instalar CUDA (~0,6 GB)	Install CUDA (~0.6 GB)
+Instalar…	Install…
+INTERFAZ	INTERFACE
+Izquierda: ojo izquierdo · derecha: ojo derecho	Left: left eye · right: right eye
+ℹ La fuente se compacta sola al exportar (se quitan los kanji que ya no usa ningún mensaje y la hoja se acorta): así la traducción cabe en lo que el juego carga.	ℹ The font is compacted automatically when exporting (kanji no message uses any more are removed and the sheet is shortened): that way the translation fits in what the game loads.
+Japonés	Japanese
+Juega hasta que salga un cuadro de texto. Con el cuadro en pantalla pulsa 	Play until a text box appears. With the box on screen, press 
+Juego .cia traducido o parche LayeredFS	Translated .cia game or LayeredFS patch
+Juego 3DS descifrado (*.cia)|*.cia	Decrypted 3DS game (*.cia)|*.cia
+JUEGO MULTI-IDIOMA	MULTI-LANGUAGE GAME
+Juego multi-idioma: 	Multi-language game: 
+Juego multi-idioma: muestra solo las escenas de un idioma (y las comunes)	Multi-language game: shows only the scenes of one language (and the shared ones)
+Juego multi-idioma: muestra solo las imágenes de un idioma (y las comunes)	Multi-language game: shows only the images of one language (and the shared ones)
+Juego multi-idioma: muestra solo los audios de un idioma (y los comunes)	Multi-language game: shows only the audios of one language (and the shared ones)
+Juego multi-idioma: muestra solo los textos de un idioma (y los comunes)	Multi-language game: shows only the texts of one language (and the shared ones)
+Juego traducido	Translated game
+Juego traducido (.cia, .cci, .3ds) o LayeredFS	Translated game (.cia, .cci, .3ds) or LayeredFS
+Juegos .cia traducidos, parches LayeredFS, vídeos y subtítulos.	Translated .cia games, LayeredFS patches, videos and subtitles.
+Juegos 3DS (*.cia;*.cci;*.3ds)|*.cia;*.cci;*.3ds	3DS games (*.cia;*.cci;*.3ds)|*.cia;*.cci;*.3ds
+Juegos 3DS (*.cia;*.cci;*.3ds;*.cxi;*.app)|*.cia;*.cci;*.3ds;*.cxi;*.app|Todos los archivos (*.*)|*.*	3DS games (*.cia;*.cci;*.3ds;*.cxi;*.app)|*.cia;*.cci;*.3ds;*.cxi;*.app|All files (*.*)|*.*
+Junta la línea seleccionada con la que va después. Mientras escribes: Alt+U	Joins the selected line with the next one. While typing: Alt+U
+Kiri necesita Windows 10 (versión 1607 o posterior, de 64 bits) o Windows 11.\n\nEste Windows es más antiguo. Actualiza Windows o usa otro ordenador.	Kiri needs Windows 10 (version 1607 or later, 64-bit) or Windows 11.\n\nThis Windows is older. Update Windows or use another computer.
+Kiri no ha podido arrancar	Kiri could not start
+Kiri no ha podido arrancar.\n\n{0}\n\nSe ha guardado un registro con los detalles en:\n{1}\n\nEnvía ese archivo a quien te ayude (no lleva datos personales).	Kiri could not start.\n\n{0}\n\nA log with the details has been saved at:\n{1}\n\nSend that file to whoever is helping you (it contains no personal data).
+Kiri no las trae: son ctrtool, makerom y decrypt, los programas de «Batch CIA 3DS Decryptor Redux» (xxmichibxx). Se descargan de su GitHub oficial (unos 6 MB) a «bin\\Programs\\conversor» y se comprueba la huella SHA-256 de cada una.	Kiri does not include them: they are ctrtool, makerom and decrypt, the programs from "Batch CIA 3DS Decryptor Redux" (xxmichibxx). They are downloaded from their official GitHub (about 6 MB) to "bin\Programs\conversor" and the SHA-256 hash of each is checked.
+Kiri solo funciona en Windows de 64 bits.	Kiri only works on 64-bit Windows.
+La app aún no sabe dibujar esta fuente.	The app cannot draw this font yet.
+La app no ha encontrado fuentes en este juego (o están en un formato que aún no lee).	The app did not find any fonts in this game (or they are in a format it cannot read yet).
+La app todavía no sabe cambiar esta fuente, así que esas letras no se pueden añadir desde aquí.	The app cannot change this font yet, so those letters cannot be added from here.
+La escena dura {0:0.0} s: primero salen los audios de duración parecida. 	The scene lasts {0:0.0} s: audios of similar length come first. 
+La fuente del juego no tiene estos caracteres: 	The game's font does not have these characters: 
+La fuente del juego no tiene: 	The game's font does not have: 
+La fuente vuelve a ser la del juego	The font is back to the game's own
+La imagen debe medir {0}×{1} px (la tuya mide {2}×{3}).	The image must be {0}×{1} px (yours is {2}×{3}).
+La imagen tiene que medir {0}×{1} px (la tuya mide {2}×{3}).	The image has to be {0}×{1} px (yours is {2}×{3}).
+La línea {0} mide unos {1} px y este {2} del juego admite {3} px: en el juego se saldría o se cortaría.	Line {0} is about {1} px wide and this {2} in the game allows {3} px: in the game it would overflow or be cut off.
+La línea {0} tiene {1} caracteres (máx. recomendado {2}). Puede salirse del cuadro.	Line {0} has {1} characters (recommended max. {2}). It may overflow the box.
+La línea seleccionada empieza en el instante actual del vídeo (si no hay ninguna, crea una). Mientras escribes: Alt+I	The selected line starts at the video's current moment (if there is none, one is created). While typing: Alt+I
+La línea seleccionada termina en el instante actual. Mientras escribes: Alt+O	The selected line ends at the current moment. While typing: Alt+O
+La máquina escribe un borrador en la caja de Traducción y tú lo corriges. Funciona en este PC, gratis y sin conexión, con llama.cpp (MIT) y un modelo Gemma 4 de Google (Apache 2.0). No va dentro de la app: se guarda aparte, en 	The machine writes a draft in the Translation box and you correct it. It works on this PC, free and offline, with llama.cpp (MIT) and a Google Gemma 4 model (Apache 2.0). It is not inside the app: it is stored separately, in 
+La máquina no ha sabido traducir esta página.	The machine could not translate this page.
+la pista de la escena (	the scene's track (
+La salida tiene que ir después de la entrada de la línea.	The out point has to come after the line's in point.
+La traducción automática está bien así (Ctrl+Mayús+Enter): pasa a Traducida y va a la siguiente	The machine translation is fine as it is (Ctrl+Shift+Enter): it becomes Translated and moves on to the next one
+La traducción automática falló: 	Machine translation failed: 
+La traducción está bien: deja de estar «Por revisar»	The translation is fine: it stops being "To review"
+La traducción se escribe en	The translation is written in
+Las fuentes ya tenían todas las letras	The fonts already had all the letters
+Las letras con las que el juego escribe sus textos: menús, diálogos, créditos…	The letters the game uses to write its texts: menus, dialogues, credits…
+Las letras japonesas u otras no se tocan. 	Japanese and other letters are not touched. 
+Las letras latinas, números, signos, ñ, tildes, ¿ y ¡ se dibujan con la fuente que elijas en las celdas del juego ({0}×{1} px), cada una con su ancho. 	Latin letters, numbers, signs, ñ, accents, ¿ and ¡ are drawn with the font you choose in the game's cells ({0}×{1} px), each with its own width. 
+Las líneas sin traducir salen con su texto original.	Untranslated lines show their original text.
+Las que se puedan hacer con el estilo del juego (ñ, tildes…) las dibuja con él; las demás (Q, ?, :…) con Arial, o con la fuente del ordenador que ya hayas elegido para esta fuente	The ones that can be made in the game's style (ñ, accents…) are drawn with it; the rest (Q, ?, :…) with Arial, or with the computer font you have already chosen for this font
+Le faltan: 	It is missing: 
+Lectura pequeña sobre el texto (código 	Small reading above the text (code 
+Letras añadidas a {0} fuentes: {1}	Letters added to {0} fonts: {1}
+Letras de la fuente	Font letters
+Letras de la fuente · pulsa una que no se use para quitarla (en amarillo: ningún texto la usa)	Font letters · click one that is unused to remove it (in yellow: no text uses it)
+Letras más juntas	Letters closer together
+Letras más separadas	Letters further apart
+Letras nuevas: {0} · van a un hueco libre de sus texturas	New letters: {0} · they go into a free slot in its textures
+Letras puestas en 	Letters put in 
+Letras puestas en {0} de {1} fuentes	Letters put in {0} of {1} fonts
+Leyendo la fuente…	Reading the font…
+Libera sitio en «Más opciones» → «Editar caracteres» → «Quitar las que no se usan», o cambia la fuente por una con menos letras.	Free up space in "More options" → "Edit characters" → "Remove unused ones", or change the font to one with fewer letters.
+Línea {0} de {1}	Line {0} of {1}
+Línea nueva desde aquí. Avanza y pulsa «Marcar salida» (O) donde acabe.	New line from here. Advance and press "Set out point" (O) where it ends.
+Líneas	Lines
+Líneas reales de tu traducción, dibujadas como las dibuja el juego.	Real lines from your translation, drawn the way the game draws them.
+Lista de todos los códigos que usa el juego, para insertar cualquiera	List of all the codes the game uses, to insert any of them
+lista en inglés: 	list in English: 
+Listo: 	Done: 
+Lo que se graba (.ass):\n	What is burned in (.ass):\n
+Lo que se ve bajo el icono del juego, en la consola y en el emulador (en el .cia y el .cci/.3ds): su nombre y quién lo ha traducido. Deja los nombres vacíos para conservar los originales. «Traducido por Kiri» sale siempre; tu nombre va detrás. También va al archivo de créditos de la RomFS y, en Ace Attorney, al final de los créditos del juego.	What shows under the game's icon, on the console and in the emulator (in the .cia and the .cci/.3ds): its name and who translated it. Leave the names empty to keep the originals. "Translated by Kiri" always appears; your name goes after it. It also goes into the RomFS credits file and, in Ace Attorney, at the end of the game's credits.
+Los {0} códigos distintos que usa este juego en sus textos, del más usado al menos. Pulsa uno para insertarlo donde está el cursor 	The {0} different codes this game uses in its texts, from most to least used. Click one to insert it where the cursor is 
+Los 300 más grandes. «Ver como imagen» prueba a mostrar el archivo como una textura, por si es una.	The 300 biggest. "View as image" tries to show the file as a texture, in case it is one.
+Los clics y avisos suaves de la interfaz, como en la consola.	The soft clicks and alerts of the interface, like on the console.
+Los de esta escena	The ones in this scene
+Los programas que Kiri descarga (Azahar, Whisper, el conversor…). Al cambiarla, lo ya instalado se mueve.	The programs Kiri downloads (Azahar, Whisper, the converter…). When you change it, what is already installed is moved.
+LUMA3DS (LOCALE.TXT)	LUMA3DS (LOCALE.TXT)
+Marca de golpe como revisadas todas las páginas «Por revisar» de este archivo o de todo el juego	Marks as reviewed, all at once, every "To review" page in this file or in the whole game
+Marca de salto de línea	Line-break mark
+Marca las que quieras sustituir por la importada. Las demás conservan tu versión.	Tick the ones you want to replace with the imported ones. The rest keep your version.
+Marca los kana y kanji que ningún texto usa ya, para liberar sus huecos	Marks the kana and kanji that no text uses any more, to free their slots
+Marcar {0:N0} páginas	Mark {0:N0} pages
+Marcar salida · O ⇥	Set out point · O ⇥
+Marcar salida de la línea 2 en {0:F2}:\n	Set out point of line 2 at {0:F2}:\n
+Más grande	Bigger
+Más modelos…	More models…
+Más opciones	More options
+Más pequeño	Smaller
+Más rápido en tarjetas NVIDIA. 	Faster on NVIDIA cards. 
+Maximizar	Maximize
+máximo {0} px · línea base {1} · {2} letras · {3} encogidas	max. {0} px · baseline {1} · {2} letters · {3} shrunk
+Medidas que llenan el resto del archivo: 	Measures that fill the rest of the file: 
+Menús, carteles e ilustraciones	Menus, signs and artwork
+Mete aquí tus .cia descifrados para crear proyectos con un clic.	Put your decrypted .cia files here to create projects with one click.
+Mete aquí tus juegos descifrados (.cia, .cci o .3ds, volcados de tus propios juegos) y aparecerán para crear un proyecto con un clic.	Put your decrypted games here (.cia, .cci or .3ds, dumps of your own games) and they will show up so you can create a project with one click.
+Mi traducción	My translation
+Minimizar	Minimize
+Mirando qué letras usa tu traducción…	Checking which letters your translation uses…
+Mirando…	Looking…
+Mobipeg listo	Mobipeg ready
+Modelo	Model
+Mostrar en carpeta	Show in folder
+Motor de la tarjeta gráfica	Graphics card engine
+Motor de traducción local	Local translation engine
+Motor de traducción, modelo y glosario	Translation engine, model and glossary
+Motor y glosario	Engine and glossary
+Música o efecto de sonido	Music or sound effect
+Necesitas una consola con Luma3DS (el .cia modificado no lleva la firma de Nintendo).	You need a console with Luma3DS (the modified .cia does not carry Nintendo's signature).
+Negrita	Bold
+Negrita (Ctrl+B)	Bold (Ctrl+B)
+Ningún audio coincide con la búsqueda.	No audio matches the search.
+Ningún audio coincide.	No audio matches.
+Ninguna página de este archivo tiene líneas demasiado largas.	No page in this file has lines that are too long.
+Ninguna página de este archivo tiene más líneas de las que caben.	No page in this file has more lines than fit.
+ninguno que se pueda leer: carga una grabación en WAV	none that can be read: load a WAV recording
+Nivel del sonido: las partes planas son pausas. Pulsa o arrastra para mover el vídeo.	Sound level: the flat parts are pauses. Click or drag to move the video.
+No cabe: ocupa {0} bytes y el original tiene {1} (sobra{2} {3} byte{4}). Este archivo no tiene tabla de punteros: la traducción tiene que caber en el sitio del original. No se guardará hasta que lo acortes.	It does not fit: it takes {0} bytes and the original has {1} ({3} byte{4} too many). This file has no pointer table: the translation has to fit in the original's space. It will not be saved until you shorten it.
+No caben {0} letras: saldrán como «?»	{0} letters do not fit: they will show as "?"
+No caben todas: faltan {0} huecos. Quita letras que no se usen.	Not all of them fit: {0} slots are missing. Remove letters you do not use.
+No crear locale.txt	Do not create locale.txt
+No encuentro el juego original en el disco: hace falta para abrirlo en el emulador.	I cannot find the original game on disk: it is needed to open it in the emulator.
+No falta ningún código del original.	No code from the original is missing.
+No hacía falta ninguna letra	No letters were needed
+No hay borradores automáticos por revisar en este archivo.	There are no automatic drafts to review in this file.
+No hay coincidencias.	No matches.
+No hay formatos que mostrar.	There are no formats to show.
+No hay imágenes.	There are no images.
+No hay nada nuevo: tu proyecto ya tiene todo lo de esa carpeta.	There is nothing new: your project already has everything in that folder.
+No hay ninguna línea antes de este punto.	There is no line before this point.
+No hay páginas por revisar.	There are no pages to review.
+No he podido sacar la foto: Azahar no está a la vista.	I could not take the photo: Azahar is not in view.
+No he podido separar el cuadro del fondo en tus fotos. Prueba con otro cuadro, con Azahar a la vista y el cuadro quieto un par de segundos.	I could not separate the box from the background in your photos. Try another box, with Azahar in view and the box still for a couple of seconds.
+No instalado.	Not installed.
+No instalado: descarga ~0,6 GB (programa + librerías CUDA).	Not installed: ~0.6 GB download (program + CUDA libraries).
+No queda nada pendiente que traducir aquí.	There is nothing pending to translate here.
+No queda nada pendiente. ¡Todo tiene traducción!	Nothing is pending. Everything has a translation!
+No queda ninguna línea sin traducir (con texto original).	There are no untranslated lines left (with original text).
+No saqué ninguna foto con cuadro y por mi cuenta no he visto ninguno. Abre el juego otra vez y pulsa F9 cuando se vea un cuadro de texto.	I did not take any photo with a box and did not see one on my own. Open the game again and press F9 when a text box is visible.
+No se ha podido cambiar la fuente: 	The font could not be changed: 
+No se ha podido copiar el cambio a esta fuente	The change could not be copied to this font
+No se ha podido copiar: 	Could not copy: 
+No se ha podido guardar: 	Could not save: 
+No se ha podido importar: 	Could not import: 
+No se ha podido leer el archivo: 	Could not read the file: 
+No se han encontrado frases en los archivos que la app no conoce.	No sentences were found in the files the app does not know.
+No se han podido añadir las letras: 	The letters could not be added: 
+No se han podido dibujar: 	Could not draw: 
+No se han podido subtitular {0} escena(s): {1}. ¿Exportar igualmente?	{0} scene(s) could not be subtitled: {1}. Export anyway?
+No se pudieron guardar los subtítulos: 	The subtitles could not be saved: 
+no se pudo crear el proyecto	the project could not be created
+No se pudo leer: 	Could not read: 
+No se pudo preparar la vista	Could not prepare the view
+No se pudo preparar la vista previa (¿falta FFmpeg?).	Could not prepare the preview (is FFmpeg missing?).
+No se pudo preparar: 	Could not prepare: 
+No se pudo quitar: 	Could not remove: 
+No se pudo reproducir la vista previa: 	Could not play the preview: 
+No se puede cambiar más	It cannot be changed any further
+No se puede dibujar la vista previa: 	Cannot draw the preview: 
+No se puede dibujar: 	Cannot draw: 
+No se pueden leer sus letras: 	Cannot read its letters: 
+NOMBRE CORTO	SHORT NAME
+Nombre del personaje del jugador	Player character's name
+Nombre del proyecto	Project name
+NOMBRE LARGO	LONG NAME
+Nombres y términos que siempre se traducen igual	Names and terms that are always translated the same way
+Nuevo	New
+Nuevo proyecto	New project
+O elige un archivo .ttf / .otf…	Or pick a .ttf / .otf file…
+Ocupa {0:N0} bytes, de 0x{1:X} a 0x{2:X}	Takes {0:N0} bytes, from 0x{1:X} to 0x{2:X}
+Olvidar lo aprendido	Forget what was learned
+Omitiendo…	Skipping…
+Omitir 	Skip 
+Opacidad de la caja	Box opacity
+Orden de la 3DS (tiles)	3DS order (tiles)
+Origen del juego	Game source
+ORIGINAL	ORIGINAL
+Original (lo que se oye)	Original (what is heard)
+Original del juego	Game original
+Original: {0} · editor «{1}».\n	Original: {0} · editor «{1}».\n
+Página {0} de {1}: pulsa para pasar a la siguiente, como con el botón del juego	Page {0} of {1}: click to move to the next one, like with the game's button
+Páginas traducidas por la máquina, por revisar	Pages translated by the machine, to review
+Para dibujar los subtítulos hace falta FFmpeg completo (winget install ffmpeg).	Full FFmpeg is needed to draw the subtitles (winget install ffmpeg).
+Para escenas cuyo audio no se puede leer: graba la escena (por ejemplo desde la consola) y cárgala aquí	For scenes whose audio cannot be read: record the scene (for example from the console) and load it here
+Para subtitular dentro del juego falta Mobipeg: descárgalo desde la pantalla de inicio (Programas → Mobipeg → «Descargar…») o ponlo en la carpeta «bin\\Programs\\mobipeg».	To subtitle inside the game, Mobipeg is missing: download it from the start screen (Programs → Mobipeg → "Download…") or put it in the "bin\Programs\mobipeg" folder.
+Para un .cia hace falta partir de un .cia original	A .cia needs an original .cia as the starting point
+Para ver y exportar los vídeos hace falta FFmpeg. Instálalo abriendo «Terminal» y escribiendo:  winget install ffmpeg   (o copia ffmpeg.exe junto a Kiri.exe).	FFmpeg is needed to view and export the videos. Install it by opening "Terminal" and typing:  winget install ffmpeg   (or copy ffmpeg.exe next to Kiri.exe).
+Para verlo en el juego, descarga Azahar desde la pantalla de inicio (Revisión del sistema).	To see it in the game, download Azahar from the start screen (System check).
+Parche LayeredFS	LayeredFS patch
+Parece texto de depuración (un nombre interno del programa): no suele aparecer en el juego normal.	This looks like debug text (an internal program name): it does not usually appear in the normal game.
+Pasa un juego entre .cci, .3ds y .cia, y lo descifra por el camino	Moves a game between .cci, .3ds and .cia, and decrypts it along the way
+Pausa de 	Pause of 
+Pausa en fotogramas	Pause in frames
+Pausas ⏸	Pauses ⏸
+Pendientes	Pending
+Pensamiento (azul)	Thought (blue)
+Personaje que entra en escena (nombre · posición)	Character entering the scene (name · position)
+Personaje que habla (su nombre lo muestra el juego)	Speaking character (its name is shown by the game)
+Pista {0}	Track {0}
+PNG guardado	PNG saved
+Podrás deshacerlo.	You will be able to undo it.
+Pon el vídeo dentro de la línea que quieres dividir.	Put the video inside the line you want to split.
+Pone en cada una las letras que usa tu traducción: con el estilo del juego las que pueda, y el resto con Arial (o la fuente del ordenador que ya hayas elegido para esa fuente)	Puts in each one the letters your translation uses: in the game's style where possible, and the rest in Arial (or the computer font you have already chosen for that font)
+Poner aquí el momento actual del vídeo	Put the video's current moment here
+Por defecto están junto al programa, así que si copias la carpeta de la app a otro sitio o a otro PC, todo va con ella. Los diálogos de abrir y guardar empiezan aquí.	By default they are next to the program, so if you copy the app's folder somewhere else or to another PC, everything goes with it. The open and save dialogs start here.
+Por revisar	To review
+Posición	Position
+Preparando el informe	Preparing the report
+Preparando el juego para Azahar	Preparing the game for Azahar
+Preparando la escena	Preparing the scene
+Preparando la vista previa…	Preparing the preview…
+Preparando para el juego… {0:P0}	Preparing for the game… {0:P0}
+Preparando…	Preparing…
+Primero selecciona palabras en una traducción.	First select words in a translation.
+Primero tiene que verse una imagen.	An image has to be visible first.
+Probar en Azahar	Test in Azahar
+PROBAR Y COMPARTIR	TEST AND SHARE
+Profundidad	Depth
+Programa encontrado; ahora descarga un modelo de voz.	Program found; now download a voice model.
+Programa encontrado; ahora descarga un modelo.	Program found; now download a model.
+Programa: llama.cpp para Windows (~35 MB)	Program: llama.cpp for Windows (~35 MB)
+Programa: whisper.cpp para Windows (~9 MB)	Program: whisper.cpp for Windows (~9 MB)
+Programas movidos	Programs moved
+Proyecto abierto	Project opened
+Proyecto de 	Project from 
+Proyecto guardado en 	Project saved in 
+Proyectos	Projects
+Proyectos de trabajo y archivos .tsproj guardados.	Work projects and saved .tsproj files.
+Puedes escucharlos en la pestaña Audio.	You can listen to them in the Audio tab.
+Puedes seguir trabajando mientras tanto y detenerlo cuando quieras; lo ya traducido se queda como borrador «Por revisar». No toca las páginas que ya tienen traducción.	You can keep working in the meantime and stop it whenever you want; what is already translated stays as a "To review" draft. It does not touch pages that already have a translation.
+Puedes volver a la fuente original cuando quieras.	You can go back to the original font whenever you want.
+Pulsa «Abrir el juego»: Kiri lo abre en Azahar con el juego original.	Press "Open the game": Kiri opens it in Azahar with the original game.
+Pulsa «Autosubtitular» para que Whisper escuche la escena, o «Añadir línea» para escribirlas a mano.	Press "Auto-subtitle" so Whisper listens to the scene, or "Add line" to type them by hand.
+Pulsa «Terminar». Kiri busca el cuadro en tus fotos y copia sus colores y su tamaño.	Press "Finish". Kiri looks for the box in your photos and copies its colors and size.
+Qué entiende	What it understands
+Qué entiende la app de este juego	What the app understands about this game
+Que floten delante de la imagen	Let them float in front of the image
+Qué letras faltan	Which letters are missing
+Quitar	Remove
+Quitar CUDA	Remove CUDA
+Quitar formato	Remove formatting
+Quitar grabación	Remove recording
+Quitar las que no se usan	Remove the unused ones
+Rebote al abrir, deslizamiento al cambiar de pantalla. Si las quitas, todo aparece al momento.	Bounce on opening, slide when changing screens. If you turn them off, everything appears instantly.
+Recoloca los saltos de línea de las traducciones que se salen del cuadro (caracteres o líneas), sin cambiar las palabras ni los códigos	Repositions the line breaks of translations that overflow the box (characters or lines), without changing the words or the codes
+Recomendadas para escribir en español (ningún texto las usa todavía):	Recommended for writing in Spanish (no text uses them yet):
+Recordar mi respuesta (se cambia con «y traducir», junto a Autosubtitular)	Remember my answer (change it with "and translate", next to Auto-subtitle)
+Región	Region
+REGIÓN DE TU JUEGO	YOUR GAME'S REGION
+Región libre (recomendado)	Region free (recommended)
+Reproducir desde esta línea	Play from this line
+Restablecer el estilo	Reset the style
+Restaurar original	Restore original
+Retrocede el tamaño de una imagen	Goes back by the size of one image
+Revisada	Reviewed
+Revisado	Reviewed
+Revisando el sistema…	Checking the system…
+Saca los subtítulos con Whisper y tradúcelos viendo la escena	Extracts the subtitles with Whisper and lets you translate them while watching the scene
+Saca una copia descifrada de un .cci o .3ds	Makes a decrypted copy of a .cci or .3ds
+Saca una copia descifrada de un .cia	Makes a decrypted copy of a .cia
+Sacando fotos de Azahar. Cuando salga un cuadro de texto, pulsa F9.	Taking photos of Azahar. When a text box appears, press F9.
+Salto de página o espera (código 	Page break or wait (code 
+Se abrirá una ventana de Windows que ejecuta «winget install Gyan.FFmpeg». Cuando termine, cierra esa ventana y pulsa «Volver a comprobar».	A Windows window will open running "winget install Gyan.FFmpeg". When it finishes, close that window and press "Check again".
+Se aplica a	Applies to
+Se borra la copia de CUDA que instaló esta app (carpeta bin-cuda). No afecta a nada más de tu PC y seguirá funcionando Vulkan. Podrás volver a instalarla cuando quieras.	Deletes the copy of CUDA this app installed (the bin-cuda folder). It affects nothing else on your PC and Vulkan will keep working. You can reinstall it whenever you want.
+Se borrarán tus traducciones e imágenes de este proyecto en la app. Los archivos originales del juego y tus archivos .tsproj no se tocan.	Your translations and images in this project will be deleted from the app. The game's original files and your .tsproj files are not touched.
+Se cambiarán {0} fuentes por {1} (el tamaño, en proporción a las celdas de cada una):\n	{0} fonts will be changed to {1} (the size, in proportion to each one's cells):\n
+Se cargarán {0} líneas de {1} en lugar de las {2} actuales.	{0} lines from {1} will be loaded instead of the current {2}.
+Se convertirá desde tu .cia (juego, manual y modo Descarga).	It will be converted from your .cia (game, manual and Download Play).
+Se deshacen las letras añadidas, el espaciado y el cambio de fuente de esta fuente (las demás no se tocan).	The added letters, the spacing and the font change of this font are undone (the others are not touched).
+Se graban los subtítulos en la escena sin parar la app; al exportar ya estará hecha	The subtitles are burned into the scene without stopping the app; when you export it will already be done
+Se guardan en: 	They are saved in: 
+Se ha vuelto al archivo original.	Back to the original file.
+Se han revisado {0:N0} archivos, también los que hay dentro de contenedores y comprimidos. El análisis solo lee: no cambia nada del juego.	{0:N0} files were checked, including those inside containers and compressed files. The analysis only reads: it changes nothing in the game.
+Se importarán {0:N0} cambios nuevos	{0:N0} new changes will be imported
+Se quitan los subtítulos de esta escena del proyecto.	The subtitles of this scene are removed from the project.
+Sé realista: acierta mucho en frases normales, pero se equivoca con chistes, juegos de palabras, géneros (él/ella) y a veces cambia el sentido. Las páginas que traduce quedan en amarillo «Por revisar» hasta que las corriges o pulsas «Revisada».	Be realistic: it gets ordinary sentences right most of the time, but it makes mistakes with jokes, puns, gender (he/she) and sometimes changes the meaning. The pages it translates stay yellow "To review" until you correct them or press "Reviewed".
+Se traducen con el mismo modelo local y glosario que la pestaña Textos. Cada línea queda «Por revisar» hasta que la corrijas o pulses «Revisada». En el vídeo se graba la traducción (o el original si una línea se queda vacía).	They are translated with the same local model and glossary as the Texts tab. Each line stays "To review" until you correct it or press "Reviewed". The video burns in the translation (or the original if a line is left empty).
+Se usan en los textos traducidos de este archivo; las letras japonesas y los textos sin traducir siguen como están. 	They are used in the translated texts of this file; Japanese letters and untranslated texts stay as they are. 
+Selecciona un archivo de la izquierda para empezar a traducir.	Select a file on the left to start translating.
+Selecciona una línea que tenga otra después.	Select a line that has another one after it.
+Selecciona y copia, o pulsa un código para usarlo	Select and copy, or click a code to use it
+Separación del borde	Distance from the edge
+Separación entre los dos ojos. 4 px es suave y cómodo; más, sale más hacia fuera.	Distance between the two eyes. 4 px is soft and comfortable; more makes it pop out further.
+Si la cambias e importas un PNG, se escribe en el mismo sitio y con el mismo formato; el resto del archivo no se toca.	If you change it and import a PNG, it is written in the same place and with the same format; the rest of the file is not touched.
+Si puedes, saca alguna más con otro cuadro. 	If you can, take another one with a different box. 
+Siguiente	Next
+Siguiente ▶	Next ▶
+Siguiente archivo: 	Next file: 
+sin «Orthographic Camera» en code.bin	without "Orthographic Camera" in code.bin
+Sin datos de sonido	No sound data
+Sin entender ({0:N0})	Not understood ({0:N0})
+Sin errores inesperados	No unexpected errors
+sin imagen BCLIM conocida para comparar	no known BCLIM image to compare
+Sin líneas todavía	No lines yet
+Sin modelo de traducción instalado: no se prueba «Traducir todas».	No translation model installed: "Translate all" is not tested.
+sin página	no page
+Sin tarjeta gráfica compatible: usará el procesador (más lento).	No compatible graphics card: it will use the processor (slower).
+Sin traducir	Untranslated
+Sin tu nombre saldrá solo «	Without your name it will show only «
+sin ventana de azahar	no Azahar window
+Sirve para cualquier tarjeta (NVIDIA, AMD, Intel). 	Works with any graphics card (NVIDIA, AMD, Intel). 
+Sitio para letras nuevas: {0} celdas libres de {1}	Room for new letters: {0} free cells out of {1}
+Solo 	Only 
+Solo esta escena	This scene only
+Solo lectura	Read only
+Solo los archivos con páginas sin traducir o por revisar (p. ej. 82/83)	Only the files with untranslated or to-review pages (e.g. 82/83)
+Solo texto	Text only
+Sombra	Shadow
+Son {0:N0} páginas sin traducir en {1} archivos. Con {2} tardará {3} aproximadamente. 	There are {0:N0} untranslated pages in {1} files. With {2} it will take about {3}. 
+Son el mismo archivo en otros sitios del juego; cada uno se cambia por separado (al cambiarla puedes elegir aplicarlo también a esos).	They are the same file in other places in the game; each one is changed separately (when you change it you can choose to apply it to those too).
+Son experimentales: si el archivo no tiene tabla de punteros, la traducción tiene que caber en el sitio del original. Pruébalo en la consola o en un emulador.	They are experimental: if the file has no pointer table, the translation has to fit in the original's space. Try it on the console or in an emulator.
+Son los programas de Batch CIA 3DS Decryptor Redux. Se descargan de su GitHub oficial y se comprueba la huella SHA-256 de cada uno	These are the programs from Batch CIA 3DS Decryptor Redux. They are downloaded from their official GitHub and the SHA-256 hash of each is checked
+Sonido:	Sound:
+Sonidos de la interfaz	Interface sounds
+Subtitulada (se actualiza al exportar)	Subtitled (updated when exporting)
+Subtitulando {0} escena(s) para el juego	Subtitling {0} scene(s) for the game
+Subtitulando la escena para el juego	Subtitling the scene for the game
+Subtitular dentro del juego…	Subtitle inside the game…
+SUBTÍTULOS	SUBTITLES
+Subtítulos (*.srt;*.ass)|*.srt;*.ass	Subtitles (*.srt;*.ass)|*.srt;*.ass
+SUBTÍTULOS · 	SUBTITLES · 
+Subtítulos · {0}/{1} traducidas	Subtitles · {0}/{1} translated
+Subtítulos ASS (*.ass)|*.ass	ASS subtitles (*.ass)|*.ass
+Subtítulos de vídeo	Video subtitles
+Subtítulos en 3D	3D subtitles
+Subtítulos exportados	Subtitles exported
+Subtítulos exportados (el .srt guarda colores, negrita y cursiva, pero no la fuente ni el fondo: para eso, .ass)	Subtitles exported (.srt keeps colors, bold and italic, but not the font or the background: for that, use .ass)
+Subtítulos SRT (*.srt)|*.srt	SRT subtitles (*.srt)|*.srt
+Sustituir	Replace
+Tamaño	Size
+Tamaño de letra (código 	Font size (code 
+Tamaño del texto	Text size
+Tarjeta gráfica: {0} ({1:F0} GB)	Graphics card: {0} ({1:F0} GB)
+Te pediré tu juego original descifrado (.cia, .cci o .3ds) como base	I will ask for your original decrypted game (.cia, .cci or .3ds) as a base
+Terminar	Finish
+Texto de depuración (no aparece en el juego)	Debug text (does not appear in the game)
+Texto de depuración: los textos de este archivo son nombres del motor y de menús de prueba que no aparecen en el juego normal. No hace falta traducirlos.	Debug text: the texts in this file are engine names and test menus that do not appear in the normal game. They do not need translating.
+Texto destacado (rojo)	Highlighted text (red)
+Textos	Texts
+TEXTURAS DEL JUEGO	GAME TEXTURES
+Tiene {0} líneas; el cuadro de texto solo muestra {1}.	It has {0} lines; the text box only shows {1}.
+Tipo de cuadro de texto	Text box type
+Título y créditos en el menú HOME	Title and credits in the HOME menu
+Todas	All
+Todas las escenas	All scenes
+Todas las páginas vacías del juego, archivo por archivo	All the game's empty pages, file by file
+Todas las traducciones caben en el cuadro.	All translations fit in the box.
+Todas las vistas	All views
+Todavía no has editado ninguna imagen.	You have not edited any image yet.
+Todavía no hay fotos. Abre el juego y llega a un cuadro de texto.	There are no photos yet. Open the game and get to a text box.
+Todavía no hay líneas que exportar.	There are no lines to export yet.
+Todavía no se ha abierto el juego.	The game has not been opened yet.
+Todo lo que hay en el juego se entiende o es un dato sin nada que traducir.	Everything in the game is understood or is data with nothing to translate.
+Todo lo que lleva texto, imágenes o sonido se puede editar en la app.	Everything that has text, images or sound can be edited in the app.
+Todo revisado	All reviewed
+Todos	All
+Todos los códigos	All codes
+Todos los códigos…	All codes…
+Todos los idiomas	All languages
+Tomar foto ({0}/{1}) · F9	Take photo ({0}/{1}) · F9
+Tomar foto (0/{0}) · F9	Take photo (0/{0}) · F9
+TRADUCCIÓN	TRANSLATION
+Traducción al español	Translation into Spanish
+TRADUCCIÓN AUTOMÁTICA	MACHINE TRANSLATION
+TRADUCCIÓN AUTOMÁTICA · SIN INTERNET	MACHINE TRANSLATION · OFFLINE
+Traducción automática lista	Machine translation ready
+Traducción automática sin revisar: corrígela o pulsa «Revisada»	Unreviewed machine translation: correct it or press "Reviewed"
+Traducción demasiado larga para el juego	Translation too long for the game
+Traducción detenida: {0} páginas escritas como borrador.	Translation stopped: {0} pages written as a draft.
+Traducción: escríbela en cada línea o pulsa ✦ (una línea) / «✦ Traducir todas». Lo traducido por la máquina queda «Por revisar». En el vídeo se graba la traducción; si una línea se queda vacía, sale el texto original. Para que encaje en la pantalla de la 3DS, mejor frases cortas (dos líneas como mucho): parte las largas con «Dividir aquí».	Translation: type it on each line or press ✦ (one line) / "✦ Translate all". What the machine translates stays "To review". The video burns in the translation; if a line is left empty, the original text appears. To fit on the 3DS screen, short sentences are best (two lines at most): split long ones with "Split here".
+Traduce al español las líneas que aún no tienen traducción, con el mismo motor y glosario que Textos. Quedan «Por revisar».	Translates into Spanish the lines that do not have a translation yet, with the same engine and glossary as Texts. They stay "To review".
+Traduce con la máquina las páginas vacías de este archivo (borrador por revisar)	Translates with the machine the empty pages of this file (draft to review)
+Traduce juegos de 3DS al español: textos, imágenes, audio y vídeo con subtítulos, todo en un mismo sitio.	Translate 3DS games into Spanish: texts, images, audio and video with subtitles, all in one place.
+Traducidas por la máquina: corrígelas o pulsa «Revisada»	Translated by the machine: correct them or press "Reviewed"
+TRADUCIDO POR	TRANSLATED BY
+Traducidos	Translated
+Traduciendo la línea	Translating the line
+Traduciendo los subtítulos	Translating the subtitles
+Traducir esta línea automáticamente (mismo motor y glosario que Textos)	Translate this line automatically (same engine and glossary as Texts)
+Traducir este archivo	Translate this file
+Traducir página	Translate page
+Traducir todo	Translate all
+Traducir todo lo pendiente	Translate everything pending
+Traducirá con {0} ({1})	It will translate with {0} ({1})
+Traduzco desde	I translate from
+Tras «Traducir todas»:\n	After "Translate all":\n
+tras «Usar»	after "Use"
+tras añadir letras	after adding letters
+tu grabación (	your recording (
+Tu juego	Your game
+Tu juego es {0} ({1})	Your game is {0} ({1})
+Tu PC	Your PC
+tu tarjeta gráfica	your graphics card
+Tu traducción usa {0} letras que la fuente no tiene: en el juego saldrían en blanco.	Your translation uses {0} letters the font does not have: they would show up blank in the game.
+TU VERSIÓN	YOUR VERSION
+Tus proyectos	Your projects
+Tuya: 	Yours: 
+Un archivo…	One file…
+Un informe de texto con todos los formatos, ejemplos y sus primeros bytes, sin rutas de tu PC. Súbelo a un issue del proyecto para que se añadan más formatos.	A text report with all the formats, examples and their first bytes, with no paths from your PC. Upload it to an issue on the project so more formats get added.
+Un personaje sale de escena	A character leaves the scene
+Una consola solo abre juegos de su región. «Región libre» quita ese bloqueo en el .cia y el .cci / .3ds para que funcione en cualquier consola.	A console only opens games from its own region. "Region free" removes that lock in the .cia and the .cci / .3ds so it works on any console.
+Una línea por término: original = traducción. Lo que va tras « #» es una nota para la máquina. Para un nombre que no se traduce basta con escribirlo solo (Khura'in). La máquina lo usa al traducir y el editor te avisa si una página no lo sigue. Se guarda en el proyecto y en el .tsproj.	One line per term: original = translation. Whatever comes after « #» is a note for the machine. For a name that is not translated, just write it on its own (Khura'in). The machine uses it when translating and the editor warns you if a page does not follow it. It is saved in the project and in the .tsproj.
+unas {0:F0} horas	about {0:F0} hours
+Unir con la siguiente · U	Join with the next one · U
+Unir la 1 con la siguiente:\n	Join 1 with the next one:\n
+unos {0} minutos	about {0} minutes
+Usa «Guardar como…» para crear un archivo .tsproj y retomarlo cuando quieras	Use "Save as…" to create a .tsproj file and pick it up again whenever you want
+Usa el recomendado para tu tarjeta (	Use the one recommended for your card (
+Usa un volcado de tu propio juego. Si está cifrado, descífralo en tu consola con GodMode9 («Build CIA (decrypted)» o, para cartuchos, «Decrypt file (…)» del .3ds) o extrae su romfs.	Use a dump of your own game. If it is encrypted, decrypt it on your console with GodMode9 ("Build CIA (decrypted)" or, for cartridges, "Decrypt file (…)" on the .3ds) or extract its romfs.
+Usar carpeta…	Use folder…
+Usar este modelo	Use this model
+Usar la tarjeta gráfica si la hay (mucho más rápido)	Use the graphics card if there is one (much faster)
+Usar mi WAV…	Use my WAV…
+Usar otro juego…	Use another game…
+Usar todas las importadas	Use all the imported ones
+Velocidad del texto »	Text speed »
+Velocidad del texto: 	Text speed: 
+Ver	View
+VER COMO IMAGEN	VIEW AS IMAGE
+Ver la escena	View the scene
+Ver las letras dentro del juego, con todos tus cambios	See the letters inside the game, with all your changes
+Ver los dos ojos	View both eyes
+Vídeo	Video
+Vídeo MP4 (*.mp4)|*.mp4	MP4 video (*.mp4)|*.mp4
+Vista previa	Preview
+VOCES, MÚSICA Y EFECTOS	VOICES, MUSIC AND EFFECTS
+Voltear	Flip
+Volver	Back
+Volver a analizar	Analyze again
+Volver a bajar	Download again
+Volver a comprobar	Check again
+Volver a descargar herramientas…	Download tools again…
+Volver a la fuente original	Back to the original font
+Volver a la lista inicial	Back to the initial list
+Volver a las carpetas junto al programa	Back to the folders next to the program
+Volver a las escenas	Back to the scenes
+Volver a texto normal	Back to normal text
+Volver a tus proyectos	Back to your projects
+Volver al audio que encontró la app	Back to the audio the app found
+Volver al original	Back to the original
+Voz {0} (archivo de audio EVT_…_{1})	Voice {0} (audio file EVT_…_{1})
+Voz del personaje	Character voice
+Vuelve a codificar la escena en .moflex con los subtítulos grabados y la mete en el juego	Re-encodes the scene as .moflex with the subtitles burned in and puts it into the game
+Vuelve a usar la escena original del juego	Uses the game's original scene again
+Vuelve al color normal	Back to the normal color
+Vuelve al estilo normal en lo seleccionado (o en toda la línea)	Back to the normal style on the selection (or on the whole line)
+Vuelve el aspecto de antes	Brings back the previous look
+WAV guardado	WAV saved
+Whisper (whisper.cpp, licencia MIT) escucha la escena y saca lo que se dice con sus tiempos. No va dentro de la app: se guarda aparte, en 	Whisper (whisper.cpp, MIT licence) listens to the scene and extracts what is said with its timing. It is not inside the app: it is stored separately, in 
+Whisper creará las líneas de nuevo y se perderán las {0} que hay ahora (con sus traducciones).	Whisper will create the lines again and the {0} that exist now (with their translations) will be lost.
+Whisper es opcional: reconoce la voz de las escenas para autosubtitularlas	Whisper is optional: it recognizes the speech in the scenes to auto-subtitle them
+Whisper instalado: 	Whisper installed: 
+Whisper listo	Whisper ready
+Whisper no ha oído diálogo en esta escena.	Whisper heard no dialogue in this scene.
+Whisper: reconocimiento de voz	Whisper: speech recognition
+y traducir	and translate
+Ya estaba instalado	It was already installed
+Ya extraída	Already extracted
+Ya extraída (o una carpeta de parche)	Already extracted (or a patch folder)
+Ya hay una tarea en marcha.	A task is already running.
+Ya hay una traducción automática en marcha.	A machine translation is already running.
+Ya lo tengo: elegir carpeta…	I already have it: choose folder…
+Ya tienes {0} fotos. Pulsa «Terminar».	You already have {0} photos. Press "Finish".
+👤 Avatar	👤 Avatar
+👤 sale	👤 leaves
+💬 activo	💬 active
+🗑 Quitar CUDA	🗑 Remove CUDA
+ (carpeta temporal)	 (temporary folder)
+ (EE. UU.)	 (US)
+ (junto al programa)	 (next to the program)
+ (nuevo)	 (new)
+ (SHA-256 comprobado)	 (SHA-256 checked)
+ (tu carpeta de usuario)	 (your user folder)
+ · archivo grande leído desde el disco	 · large file read from disk
+ · comprimido (	 · compressed (
+ · descifrado, listo para usar.	 · decrypted, ready to use.
+ · descifrado. 	 · decrypted. 
+ · el sonido no coincide	 · the sound does not match
+ · quedan ~{0:0} min	 · about {0:0} min left
+ · quedan ~{0:0} s	 · about {0:0} s left
+ · sonido original intacto	 · original sound intact
+ · un proyecto con el juego completo y su .cia pueden ocupar 3-5 GB	 · a project with the full game and its .cia can take 3-5 GB
+- Analizado el {0:yyyy-MM-dd HH:mm} · {1:N0} archivos revisados (también los de dentro de contenedores y comprimidos) · 	- Analyzed on {0:yyyy-MM-dd HH:mm} · {1:N0} files checked (including those inside containers and compressed files) · 
+ cursiva	 italic
+ dañados	 damaged
+ Descífralo primero con GodMode9 («Build CIA (decrypted)»).	 Decrypt it first with GodMode9 ("Build CIA (decrypted)").
+ está dañado	 is damaged
+ negrita	 bold
+ no coincide con la oficial (tamaño o huella SHA-256 distintos). No se ha instalado nada.	 does not match the official one (different size or SHA-256 hash). Nothing has been installed.
+ no coincide con la versión oficial (huella SHA-256 distinta). No se ha instalado nada.	 does not match the official version (different SHA-256 hash). Nothing has been installed.
+ no se ha podido comprimir bien	 could not be compressed properly
+ no se ha podido comprobar	 could not be verified
+ Pulsa «Añadir letras a la fuente» para dibujarlas con el estilo del juego.	 Press "Add letters to the font" to draw them in the game's style.
+ Sus hojas están en ETC1 (con pérdida): al cambiarla se vuelven a comprimir y pierden un poco de calidad; para añadirle letras sueltas, mejor cambiarla entera.	 Its sheets are in ETC1 (lossy): when you change it they are recompressed and lose a little quality; to add a few letters, it is better to change the whole font.
+ Usa otras (p. ej. sin tilde).	 Use others (e.g. without accents).
+## Ejemplos de lo que no se puede editar	## Examples of what cannot be edited
+## Totales por estado	## Totals by status
+## Volcados para ingeniería inversa	## Dumps for reverse engineering
+#AMB con un archivo fuera de sitio	#AMB with a file out of place
+#AMB cortado	#AMB truncated
+#AMB de Bandai Namco	#AMB from Bandai Namco
+#MSG · textos de Sega	#MSG · Sega texts
+#MSG con un texto fuera de sitio	#MSG with a text out of place
+#MSG cortado	#MSG truncated
+(Informe recortado para que no pase de unos 2 MB.)	(Report trimmed so it does not exceed about 2 MB.)
+(se abre)	(it opens)
+(tu audio editado)	(your edited audio)
+(tu imagen editada)	(your edited image)
+(tu versión)	(your version)
+(Un contenedor cuenta su tamaño entero, también lo que tiene dentro.)	(A container counts its whole size, including what is inside it.)
+(vacía) 	(empty) 
+(Versión corta: el informe completo, con ejemplos y volcados, se guarda con «Guardar .log».)	(Short version: the full report, with examples and dumps, is saved with "Save .log".)
+) no tienen ñ, tildes, ¿ o ¡: esas letras saldrían en blanco en los textos que las usen. Pulsa «Añadir letras a la fuente» para dibujarlas con el estilo del juego.	) have no ñ, accents, ¿ or ¡: those letters would show up blank in the texts that use them. Press "Add letters to the font" to draw them in the game's style.
+). Elige .cci / .3ds o el parche LayeredFS.	). Choose .cci / .3ds or the LayeredFS patch.
+). Mueve la app a una carpeta tuya (Documentos o Escritorio), no a Archivos de programa.	). Move the app to a folder of your own (Documents or Desktop), not to Program Files.
+, espaciado {0:+0;-0}	, spacing {0:+0;-0}
+, pero su controlador es antiguo para CUDA: actualízalo o usa Vulkan.	, but its driver is too old for CUDA: update it or use Vulkan.
+.bin con un archivo fuera de sitio	.bin with a file out of place
+.cci / .3ds → .cia	.cci / .3ds → .cia
+.cia → .cci	.cia → .cci
+.dat de Inti Creates con más de un archivo	Inti Creates .dat with more than one file
+.dat de Inti Creates dañado	Damaged Inti Creates .dat
+.irarc con un archivo fuera de sitio	.irarc with a file out of place
+: al exportar, los textos traducidos se escriben con esas letras (los que no se traducen siguen con las del juego). 	: when exporting, the translated texts are written with those letters (the untranslated ones keep the game's). 
+: audio no válido	: invalid audio
+: CUDA es el motor propio de NVIDIA: lee el texto algo más rápido y admite más traducciones a la vez. Al escribir, con algunos modelos va igual que Vulkan.	: CUDA is NVIDIA's own engine: it reads the text a little faster and supports more translations at once. When writing, with some models it is the same as Vulkan.
+: de momento solo se convierten juegos y demos.	: for now only games and demos are converted.
+: el .arc tiene otras entradas, se importa entero	: the .arc has other entries, it is imported whole
+: es la de los créditos, solo con las letras que usan; para escribir otras, cámbiala por una fuente del ordenador. 	: it is the credits one, with only the letters they use; to write others, change it to a computer font. 
+: esas letras saldrán en blanco.	: those letters will show up blank.
+: imagen no válida	: invalid image
+: juego no probado. Al crear el proyecto se buscarán textos, imágenes y audio en los formatos que conoce la app (Nintendo, MT Framework).	: untested game. When the project is created, texts, images and audio will be searched for in the formats the app knows (Nintendo, MT Framework).
+: no se pudo leer el texto	: the text could not be read
+; las letras japonesas se quedan como están. 	; Japanese letters stay as they are. 
+\n  {0:N0} textos detectados, p. ej.: 	\n  {0:N0} texts detected, e.g.: 
+{0:F1} GB libres en {1}	{0:F1} GB free on {1}
+{0} (compilación {1}): se recomienda Windows 10 1809 o posterior.	{0} (build {1}): Windows 10 1809 or later is recommended.
+{0} · compilación {1}	{0} · build {1}
+{0} · pista {1}	{0} · track {1}
+{0} archivos dentro	{0} files inside
+{0} páginas de texto	{0} text pages
+{0} textos detectados	{0} texts detected
+{0}: {1} mensaje(s) con otro número de páginas, no importados	{0}: {1} message(s) with a different number of pages, not imported
+{0}: tiene otro número de mensajes ({1} en vez de {2}), no se puede casar página a página	{0}: has a different number of messages ({1} instead of {2}), it cannot be matched page by page
+| Estado | Archivos | Tamaño |	| Status | Files | Size |
+| Nº | Tipo | Formato | Firma | Compresión | Tamaño | Estado | Apartado |	| No. | Type | Format | Signature | Compression | Size | Status | Section |
+«{0}» necesita un archivo {1}.	«{0}» needs a {1} file.
+«{0}» no cabe en el sitio del original ({1} de {2} bytes)	«{0}» does not fit in the original's space ({1} of {2} bytes)
+«{0}» no cabe en su sitio ({1} bytes, máximo {2}) y este texto no tiene punteros: acórtalo.	«{0}» does not fit in its space ({1} bytes, maximum {2}) and this text has no pointers: shorten it.
+» crece por encima de 64 KB: este tipo de CPK no lo admite aún	» grows beyond 64 KB: this type of CPK does not support that yet
+» de una forma que la app aún no puede cambiar	» in a way the app cannot change yet
+» es demasiado grande para un archivo .fa (máx. 8 MB)	» is too big for a .fa file (max. 8 MB)
+» es demasiado grande para un archivo XPCK	» is too big for an XPCK file
+» es más grande que el original y este PACK no deja que crezca	» is bigger than the original and this PACK does not let it grow
+» no es un número	» is not a number
+» no puede cambiar de tamaño	» cannot change size
+» no se puede cambiar por fila	» cannot be changed row by row
+» no tiene datos	» has no data
+» no tiene el tamaño original	» does not have the original size
+»: datos comprimidos dañados	»: damaged compressed data
+3DS-LZ de Bandai Namco	Bandai Namco 3DS-LZ
+4 bits con paleta	4 bits with palette
+8 bits con paleta	8 bits with palette
+actualización	update
+AIF · imagen de Level-5	AIF · Level-5 image
+AIF con un formato que la app no conoce (0x{0:X2})	AIF with a format the app does not know (0x{0:X2})
+AIF con un tamaño no válido	AIF with an invalid size
+AIF con una sección dañada	AIF with a damaged section
+AIF cortado	AIF truncated
+AIF sin imagen	AIF without image
+Al exportar, la traducción usa las letras latinas estrechas del propio juego y un espacio de verdad; las letras que no tiene (ñ, tildes, ¿, ¡, F, Q, z…) se dibujan estrechas a partir de las suyas. 	When exporting, the translation uses the game's own narrow Latin letters and a real space; the letters it lacks (ñ, accents, ¿, ¡, F, Q, z…) are drawn narrow from its own. 
+Algún código se ha colocado solo en su posición aproximada.	Some code was placed only at its approximate position.
+Algunas fuentes del juego (	Some of the game's fonts (
+Análisis terminado	Analysis finished
+Analizando 	Analyzing 
+Analizando {0} › {1} ({2:N0} / {3:N0})	Analyzing {0} › {1} ({2:N0} / {3:N0})
+ancho fijo ({0} px por letra)	fixed width ({0} px per letter)
+ANS · animación de Capcom	ANS · Capcom animation
+Añadiendo el sonido original	Adding the original sound
+APK con un archivo fuera de sitio	APK with a file out of place
+APK con una sección dañada	APK with a damaged section
+APK de Bandai Namco	Bandai Namco APK
+APK sin tabla de archivos	APK without a file table
+Aprendido de capturas del propio juego en el emulador	Learned from screenshots of the game itself in the emulator
+ARC de MT Framework	MT Framework ARC
+ARC0 (.fa) de Level-5	Level-5 ARC0 (.fa)
+ARC0 con tablas no válidas	ARC0 with invalid tables
+ARC0 con un archivo fuera de rango: 	ARC0 with a file out of range: 
+archivo {0} (en {1})	file {0} (in {1})
+Archivo comprimido de X3 dañado	Damaged X3 compressed file
+Archivo de recursos de Fantasy Life	Fantasy Life resource file
+Archivo de The Nonary Games fuera de sitio	The Nonary Games file out of place
+Archivo del CPK demasiado grande: 	CPK file too big: 
+Archivo demasiado grande para esta compresión (máx. 16 MB)	File too big for this compression (max. 16 MB)
+Archivo demasiado grande para LZ10 (máx. 16 MB)	File too big for LZ10 (max. 16 MB)
+Archivo principal de The Nonary Games (cifrado)	The Nonary Games main file (encrypted)
+Archivos sin poder editarse todavía: 	Files that cannot be edited yet: 
+ARCV de Level-5	Level-5 ARCV
+ATBC (.bam) de Atlus	Atlus ATBC (.bam)
+ATBC dañado	Damaged ATBC
+Audio de escenas	Scene audio
+Audio de escenas · 	Scene audio · 
+Azahar 	Azahar 
+Azahar (opcional)	Azahar (optional)
+Azahar no está instalado.	Azahar is not installed.
+B123 (.fa) de Level-5	Level-5 B123 (.fa)
+B123 con un archivo fuera de sitio	B123 with a file out of place
+BCBNK · instrumentos	BCBNK · instruments
+BCFNT · fuente (se edita en Fuentes)	BCFNT · font (edited in Fonts)
+BCFNT · fuente (solo	BCFNT · font (only
+BCFNT · fuente (solo se lee qué letras tiene)	BCFNT · font (only which letters it has is read)
+BCGRP · grupo de sonidos	BCGRP · sound group
+BCH · modelo o animación 3D (sin texturas)	BCH · 3D model or animation (no textures)
+BCH · modelo o textura 3D	BCH · 3D model or texture
+BCH · modelo o textura 3D (sus texturas se editan)	BCH · 3D model or texture (its textures can be edited)
+BCLAN · animación de pantalla	BCLAN · screen animation
+BCLIM con tamaño no válido	BCLIM with an invalid size
+BCLIM/BFLIM · imagen	BCLIM/BFLIM · image
+BCLYT · diseño de pantalla	BCLYT · screen layout
+BCRES/CGFX · modelo 3D (sus texturas se editan)	BCRES/CGFX · 3D model (its textures can be edited)
+BCRES/CGFX · modelo, cámara o animación 3D (sin texturas)	BCRES/CGFX · 3D model, camera or animation (no textures)
+BCSAR · banco de sonidos (voces y efectos)	BCSAR · sound bank (voices and effects)
+BCSAR big endian no soportado	Big-endian BCSAR not supported
+BCSAR sin INFO o FILE	BCSAR without INFO or FILE
+BCSEQ · secuencia musical	BCSEQ · music sequence
+BCSTM · audio	BCSTM · audio
+BCSTM big endian no soportado	Big-endian BCSTM not supported
+BCSTM sin INFO o DATA	BCSTM without INFO or DATA
+BCSTM: faltan canales	BCSTM: channels missing
+BCWAR · banco de sonidos (se editan sus clips)	BCWAR · sound bank (its clips can be edited)
+BCWAV · sonido	BCWAV · sound
+BCWSD · sonidos	BCWSD · sounds
+BF · script de Atlus con mensajes	BF · Atlus script with messages
+BFFNT · fuente (se edita en Fuentes)	BFFNT · font (edited in Fonts)
+BFFNT · fuente (solo	BFFNT · font (only
+BFFNT · fuente (solo se lee qué letras tiene)	BFFNT · font (only which letters it has is read)
+BFLAN · animación de pantalla	BFLAN · screen animation
+BFLYT · diseño de pantalla	BFLYT · screen layout
+BFP con un archivo fuera de sitio	BFP with a file out of place
+BFP cortado	BFP truncated
+BFP de VBlank	VBlank BFP
+BIN de Bandai Namco	Bandai Namco BIN
+BIN de Yo-kai Watch Sangokushi	Yo-kai Watch Sangokushi BIN
+Bloque Level-5 incompleto	Incomplete Level-5 block
+Bloque Level-5 vacío	Empty Level-5 block
+Bloque LZ4 dañado	Damaged LZ4 block
+BLZ dañado	Damaged BLZ
+BMD · mensajes de Atlus	BMD · Atlus messages
+BMG · textos de Nintendo	BMG · Nintendo texts
+BMG sin INF1 o DAT1	BMG without INF1 or DAT1
+BTXT con un texto fuera de sitio	BTXT with a text out of place
+BTXT cortado	BTXT truncated
+Buscando la última versión de Azahar en GitHub	Looking for the latest version of Azahar on GitHub
+Buscando la última versión de llama.cpp con CUDA	Looking for the latest version of llama.cpp with CUDA
+Buscando la última versión de llama.cpp en GitHub	Looking for the latest version of llama.cpp on GitHub
+Buscando la última versión de whisper.cpp en GitHub	Looking for the latest version of whisper.cpp on GitHub
+Buscando los fotogramas con subtítulo…	Looking for the frames with subtitles…
+Buscando textos: 	Looking for texts: 
+Cabecera .gmd no válida	Invalid .gmd header
+Cabecera BCSTM no válida	Invalid BCSTM header
+Cabecera desconocida de 0x{0:X} bytes con un {1} dentro	Unknown header of 0x{0:X} bytes with a {1} inside
+Cabecera MCA no válida	Invalid MCA header
+Caja gris oscura con borde blanco y el nombre en una pestaña encima. El juego parte las líneas solo y, si el texto es largo, lo desplaza (flecha ▼): no hay límite	Dark gray box with a white border and the name on a tab above. The game splits the lines by itself and, if the text is long, scrolls it (▼ arrow): there is no limit
+Caja roja de la pantalla de arriba, con la etiqueta del nombre a la izquierda (2 líneas)	Red box on the top screen, with the name label on the left (2 lines)
+Calculando hashes	Calculating hashes
+Capítulo {0}	Chapter {0}
+Capítulo 1	Chapter 1
+Capítulo 2	Chapter 2
+Capítulo 3	Chapter 3
+Capítulo 4	Chapter 4
+Capítulo 5	Chapter 5
+Capítulo 6	Chapter 6
+Capítulo 7	Chapter 7
+Capítulo 8	Chapter 8
+Capítulo 9	Chapter 9
+Cargando el modelo de traducción en 	Loading the translation model in 
+Carpeta con archivos de un juego: se buscarán textos, imágenes y audio en los formatos que conoce la app.	Folder with a game's files: texts, images and audio will be searched for in the formats the app knows.
+Carpeta del programa: 	Program folder: 
+Carpeta romfs con archivos de Ace Attorney.	romfs folder with Ace Attorney files.
+Carpeta romfs con formatos de Nintendo (MSBT, SZS, BCLIM, BCSTM…).	romfs folder with Nintendo formats (MSBT, SZS, BCLIM, BCSTM…).
+CDAR con un archivo fuera de sitio	CDAR with a file out of place
+CDAR cortado	CDAR truncated
+CDAR de Koei Tecmo	Koei Tecmo CDAR
+Celdas de {0}×{1} px en {2} hoja(s). Cada letra guarda su ancho: se puede ajustar el espaciado o dibujarla de nuevo con una fuente del ordenador.	{0}×{1} px cells in {2} sheet(s). Each letter keeps its width: the spacing can be adjusted or it can be redrawn with a computer font.
+CGFX sin DATA	CGFX without DATA
+CGFX: diccionario de texturas dañado	CGFX: damaged texture dictionary
+CGRP con un archivo fuera de sitio	CGRP with a file out of place
+CGRP sin INFO o FILE	CGRP without INFO or FILE
+code.bin (ejecutable del juego)	code.bin (game executable)
+Códec de audio Mobiclip {0} no soportado	Mobiclip audio codec {0} not supported
+Codificación BCSTM {0} no soportada	BCSTM encoding {0} not supported
+Codificando en Mobiclip	Encoding in Mobiclip
+Codificando moflex… ({0} tramo{1} a la vez, {2} de {3} fotogramas)	Encoding moflex… ({0} segment{1} at a time, {2} of {3} frames)
+Codificando vídeo	Encoding video
+Código de control MSBT incompleto	Incomplete MSBT control code
+Colores aprendidos de las texturas del propio juego (relleno {0}, borde {1})	Colors learned from the game's own textures (fill {0}, border {1})
+Comparando 	Comparing 
+Compresión desconocida: 	Unknown compression: 
+Compresión Level-5 {0} desconocida	Unknown Level-5 compression {0}
+Comprimido o cifrado (método desconocido)	Compressed or encrypted (unknown method)
+Comprobación fallida al escribir «	Check failed while writing «
+Comprobando el vídeo nuevo	Checking the new video
+Comprobando el vídeo nuevo…	Checking the new video…
+Comprobando las huellas SHA-256	Checking the SHA-256 hashes
+Con el orden de la 3DS el ancho y el alto tienen que ser múltiplos de 8.	With the 3DS order, the width and height have to be multiples of 8.
+Construyendo RomFS	Building RomFS
+Contenedor (la app lo abre)	Container (the app opens it)
+Conversación	Conversation
+Conversor (opcional)	Converter (optional)
+CPK 	CPK 
+CPK con la tabla ITOC tras los archivos: aún no soportado	CPK with the ITOC table after the files: not supported yet
+CPK con un archivo fuera de rango: 	CPK with a file out of range: 
+CPK con una tabla de tamaño no válido	CPK with a table of invalid size
+CPK de CriWare (se abre desde el proyecto)	CriWare CPK (opened from the project)
+CPK sin «	CPK without «
+CPK sin tabla de archivos	CPK without a file table
+CPK: no se ha podido descomprimir 	CPK: could not decompress 
+Creando el .cci	Creating the .cci
+Creando el .cci descifrado	Creating the decrypted .cci
+Creando el .cia	Creating the .cia
+Creando el .cia descifrado	Creating the decrypted .cia
+Créditos	Credits
+Créditos · 	Credits · 
+CRILAYLA necesita al menos 256 bytes	CRILAYLA needs at least 256 bytes
+CRO · código del juego	CRO · game code
+CRR · lista de código	CRR · code list
+CTE · imagen de Spike Chunsoft	CTE · Spike Chunsoft image
+CTPK · paquete de texturas	CTPK · texture pack
+CTX · imagen de Kadokawa	CTX · Kadokawa image
+CTX 10 	CTX 10 
+CTX con un formato que la app no conoce	CTX with a format the app does not know
+ctxb · texturas de Grezzo	ctxb · Grezzo textures
+Cuadro de diálogo de Ace Attorney	Ace Attorney dialogue box
+Cuadro rojo grande de tutoriales y explicaciones (muchas líneas)	Large red box for tutorials and explanations (many lines)
+CWAV DSP sin coeficientes	CWAV DSP without coefficients
+CWAV no soportado (codificación {0})	CWAV not supported (encoding {0})
+DARC · contenedor de Nintendo	DARC · Nintendo container
+DARC dañado	Damaged DARC
+DARC dañado: un archivo sale del final	Damaged DARC: a file goes past the end
+DARC de DS · contenedor (no soportado)	DS DARC · container (not supported)
+DAT de Dragon Quest (cifrado)	Dragon Quest DAT (encrypted)
+DAT de Inti Creates (IrLz)	Inti Creates DAT (IrLz)
+Datos 	Data 
+Datos del juego (nada que traducir)	Game data (nothing to translate)
+Datos IrLz dañados	Damaged IrLz data
+Datos LZ dañados	Damaged LZ data
+Datos LzEnc cortados	Truncated LzEnc data
+Datos LzEnc dañados	Damaged LzEnc data
+Datos SPC dañados	Damaged SPC data
+DDS · textura	DDS · texture
+Decodificando el audio de la escena	Decoding the scene's audio
+dentro del vídeo	inside the video
+Depuración	Debug
+Descargando {0} ({1:F1} GB)	Downloading {0} ({1:F1} GB)
+Descargando Azahar {0} ({1:F0} MB)	Downloading Azahar {0} ({1:F0} MB)
+Descargando el modelo {0} ({1:F0} MB)	Downloading the model {0} ({1:F0} MB)
+Descargando las herramientas del autor desde GitHub	Downloading the author's tools from GitHub
+Descargando llama.cpp {0} ({1:F0} MB)	Downloading llama.cpp {0} ({1:F0} MB)
+Descargando llama.cpp {0} con CUDA {1} ({2:F0} MB)	Downloading llama.cpp {0} with CUDA {1} ({2:F0} MB)
+Descargando whisper.cpp {0} ({1:F0} MB)	Downloading whisper.cpp {0} ({1:F0} MB)
+Descifrando (puede tardar un par de minutos)	Decrypting (it may take a couple of minutes)
+Descifrar .cci / .3ds	Decrypt .cci / .3ds
+Descifrar .cia	Decrypt .cia
+Desconocido («	Unknown («
+Descripción	Description
+DGKP con un archivo fuera de sitio	DGKP with a file out of place
+DGKP cortado	DGKP truncated
+DGKP de Arc System Works	Arc System Works DGKP
+Diálogo	Dialogue
+Dibujando los subtítulos	Drawing the subtitles
+Dibujando los subtítulos…	Drawing the subtitles…
+DMR (tri-Ace)	DMR (tri-Ace)
+DMR (tri-Ace, dentro de los mensajes)	DMR (tri-Ace, inside the messages)
+DMR · mensajes de tri-Ace (con su propia fuente)	DMR · tri-Ace messages (with their own font)
+DMR · textos de tri-Ace con letras propias	DMR · tri-Ace texts with their own letters
+DMR · textos de tri-Ace con letras propias sin identificar (créditos)	DMR · tri-Ace texts with their own unidentified letters (credits)
+DMR cortado	DMR truncated
+DPK de Square Enix	Square Enix DPK
+DVLB · shader de la GPU	DVLB · GPU shader
+Ejecutable del juego (code.bin)	Game executable (code.bin)
+Ejecutable del juego (sin textos)	Game executable (no texts)
+El .cci no tiene partición 0	The .cci has no partition 0
+El .cia de origen está incompleto	The source .cia is incomplete
+El .cia está cifrado (title key).	The .cia is encrypted (title key).
+El .cia no empieza por el contenido principal	The .cia does not start with the main content
+El .cia no tiene contenido principal	The .cia has no main content
+El .moflex no declara ningún vídeo	The .moflex does not declare any video
+el análisis tardó {0:N0} s	the analysis took {0:N0} s
+El ancho y el alto tienen que estar entre 1 y 4096.	The width and height have to be between 1 and 4096.
+El archivo de origen no es un .cci / .3ds	The source file is not a .cci / .3ds
+El archivo de origen no es un .cia	The source file is not a .cia
+El archivo del juego está incompleto.	The game file is incomplete.
+El archivo ya no es el que se analizó: vuelve a crear el proyecto.	The file is no longer the one that was analyzed: create the project again.
+El audio está vacío.	The audio is empty.
+El carácter «{0}» no se puede escribir en este juego	The character «{0}» cannot be written in this game
+El contenido NCCH está cifrado.	The NCCH content is encrypted.
+El diálogo «{0}» no cabe: ocupa {1} bytes y su espacio es de {2}. Acórtalo un poco.	The dialogue «{0}» does not fit: it takes {1} bytes and its space is {2}. Shorten it a little.
+El ejecutable no se ha podido comprimir	The executable could not be compressed
+El ExeFS no contiene «	The ExeFS does not contain «
+El ExeFS nuevo no cabe en el espacio original	The new ExeFS does not fit in the original space
+El GMM no puede pasar de 64 KB	The GMM cannot exceed 64 KB
+El modelo tarda demasiado en cargar: 	The model takes too long to load: 
+El paquete descargado no trae azahar.exe.	The downloaded package does not contain azahar.exe.
+El paquete descargado no trae llama-server.exe.	The downloaded package does not contain llama-server.exe.
+El paquete descargado no trae whisper-cli.exe.	The downloaded package does not contain whisper-cli.exe.
+El paquete no trae 	The package does not contain 
+El que mejor traduce. Muy lento sin tarjeta gráfica (ideal con 8 GB de memoria de vídeo).	The best translator. Very slow without a graphics card (ideal with 8 GB of video memory).
+el tramo {0}-{1} salió con {2} fotogramas	segment {0}-{1} came out with {2} frames
+El vídeo generado no coincide con el original: 	The generated video does not match the original: 
+El vídeo no tiene la 	The video does not have the 
+El WAV está vacío.	The WAV is empty.
+Elige otro nombre: no se puede sobrescribir el .cia original.	Choose another name: the original .cia cannot be overwritten.
+Elige otro nombre: no se puede sobrescribir el juego original.	Choose another name: the original game cannot be overwritten.
+Encontrado, pero sin libass: no podrá dibujar subtítulos. Instala la versión completa.	Found, but without libass: it will not be able to draw subtitles. Install the full version.
+Episodio {0}	Episode {0}
+Episodio 1	Episode 1
+Episodio 2	Episode 2
+Episodio 3	Episode 3
+Episodio 4	Episode 4
+Episodio 5	Episode 5
+Episodio especial	Special episode
+Es un 	It is a 
+Esa carpeta es la romfs original de este proyecto: elige la carpeta traducida.	That folder is this project's original romfs: choose the translated folder.
+Escena {0:00}	Scene {0:00}
+Escena {0} de {1} ({2}): {3}{4}	Scene {0} of {1} ({2}): {3}{4}
+Escenarios de puzle	Puzzle stages
+Escenas 	Scenes 
+Escenas con retratos: caja de pergamino abajo con el nombre del personaje en una pestaña oscura encima (2 líneas)	Scenes with portraits: parchment box at the bottom with the character's name on a dark tab above (2 lines)
+Escribiendo el .cci	Writing the .cci
+Escribiendo el .cia	Writing the .cia
+Escribiendo el informe…	Writing the report…
+Escuchando la escena con Whisper	Listening to the scene with Whisper
+Ese .cia es de otro juego o región ({0}); el proyecto es de {1}.	That .cia is from another game or region ({0}); the project is for {1}.
+Ese .cia ya está descifrado.	That .cia is already decrypted.
+Ese archivo es de otro juego o región ({0}); el proyecto es de {1}.	That file is from another game or region ({0}); the project is for {1}.
+Ese archivo no es un proyecto de 	That file is not a project of 
+Ese archivo ya está descifrado.	That file is already decrypted.
+Espacio libre	Free space
+esperando…	waiting…
+Esta carpeta está vacía: elige la carpeta romfs del juego.	This folder is empty: choose the game's romfs folder.
+Esta pista usa FastAudio, un códec de Mobiclip que la app sabe leer pero todavía no sabe volver a escribir.	This track uses FastAudio, a Mobiclip codec the app can read but cannot write back yet.
+Este .fa solo se lee desde el disco	This .fa is only read from disk
+Este BCSTM usa PCM de 8 bits: aún no se puede reemplazar.	This BCSTM uses 8-bit PCM: it cannot be replaced yet.
+Este CPK guarda «	This CPK stores «
+Este PNG no es de 8 bits sin entrelazado.	This PNG is not 8-bit non-interlaced.
+Este título no tiene ExeFS	This title has no ExeFS
+Este título no tiene RomFS	This title has no RomFS
+Este título no tiene RomFS.	This title has no RomFS.
+Este vídeo lleva el audio en un códec Mobiclip que FFmpeg todavía no soporta (pasa con Spirit of Justice), así que no se puede abrir.	This video has its audio in a Mobiclip codec that FFmpeg does not support yet (it happens with Spirit of Justice), so it cannot be opened.
+ETC1 siempre va en bloques: el ancho y el alto tienen que ser múltiplos de 8.	ETC1 always works in blocks: the width and height have to be multiples of 8.
+Extrayendo 	Extracting 
+FAB con un trozo dañado	FAB with a damaged piece
+FAB cortado	FAB truncated
+FAB de Headstrong	Headstrong FAB
+FABTEX sin imagen	FABTEX without image
+Falta Mobipeg (el codificador de .moflex). Descárgalo desde la pantalla de inicio (Programas → Mobipeg → «Descargar…») o ponlo en la carpeta «bin\\Programs\\mobipeg».	Mobipeg (the .moflex encoder) is missing. Download it from the start screen (Programs → Mobipeg → "Download…") or put it in the "bin\Programs\mobipeg" folder.
+Faltan las herramientas del conversor. Descárgalas desde el menú.	The converter tools are missing. Download them from the menu.
+FBIN dañado	Damaged FBIN
+FBIN de Atlus	Atlus FBIN
+FFmpeg falló: 	FFmpeg failed: 
+Firma de TMD desconocida 0x{0:X}	Unknown TMD signature 0x{0:X}
+FMG cortado	FMG truncated
+FNT de Inti Creates	Inti Creates FNT
+Formato de BCLIM {0} no soportado	BCLIM format {0} not supported
+Formato de hoja de fuente {0} no soportado	Font sheet format {0} not supported
+Formato de hoja no soportado	Sheet format not supported
+Formato de imagen Level-5 0x{0:X2} no soportado	Level-5 image format 0x{0:X2} not supported
+Formato de imagen no reconocido	Unrecognized image format
+Formato de píxel desconocido.	Unknown pixel format.
+Formato de textura {0} no soportado	Texture format {0} not supported
+Formato de textura desconocido 0x{0:X}	Unknown texture format 0x{0:X}
+FPAC con un archivo fuera de sitio	FPAC with a file out of place
+FPAC cortado	FPAC truncated
+FPAC de Arc System Works	Arc System Works FPAC
+Fuente big endian no soportada	Big-endian font not supported
+Fuente de iconos o de otro idioma: no dibuja los textos traducidos, así que no se ofrece cambiarla.	Icon font or font for another language: it does not draw the translated texts, so changing it is not offered.
+Fuente de Level-5	Level-5 font
+Fuente de Level-5 (en Fuentes solo se ven sus letras)	Level-5 font (only its letters are shown in Fonts)
+Fuente de Level-5 (solo se lee qué letras tiene)	Level-5 font (only which letters it has is read)
+Fuente de Level-5 no válida	Invalid Level-5 font
+Fuente GFD dañada	Damaged GFD font
+Fuente GFD fuera de un archivo .arc	GFD font outside of a .arc file
+Fuente no soportada	Font not supported
+Fuente sin anchos o sin mapa de letras	Font without widths or without a letter map
+Fuente sin FINF	Font without FINF
+Fuente sin TGLP donde se esperaba	Font without TGLP where expected
+G1T · imágenes de Koei Tecmo	G1T · Koei Tecmo images
+G1T cortado	G1T truncated
+GAR de Grezzo (Zelda)	Grezzo GAR (Zelda)
+GARC · contenedor de Pokémon	GARC · Pokémon container
+GARC dañado: un archivo sale del final	Damaged GARC: a file goes past the end
+GARC sin FATB	GARC without FATB
+GARC sin FATO	GARC without FATO
+GARC sin FIMB	GARC without FIMB
+Generando 	Generating 
+GFD (Capcom)	GFD (Capcom)
+GFD · fuente de Capcom	GFD · Capcom font
+GFD · fuente de Capcom (se edita en Fuentes)	GFD · Capcom font (edited in Fonts)
+GFD · fuente de Capcom (se le pueden añadir letras)	GFD · Capcom font (letters can be added to it)
+GMD · textos de Capcom	GMD · Capcom texts
+GMSG · textos de Grezzo (Zelda)	GMSG · Grezzo texts (Zelda)
+GMSG con un texto fuera de rango	GMSG with a text out of range
+Guardando 	Saving 
+Guardando el informe ({0:N0} archivos)…	Saving the report ({0:N0} files)…
+Guardando el resultado	Saving the result
+Habitantes y carteles (texto que empieza por «*:»): la misma caja pero sin pestaña de nombre, unas 3 líneas; el juego parte y desplaza el texto	Villagers and signs (text that starts with «*:»): the same box but without a name tab, about 3 lines; the game splits and scrolls the text
+herramientas v1.0.6.3 (SHA-256 comprobado)	tools v1.0.6.3 (SHA-256 checked)
+Hojas de la fuente con un tamaño inesperado	Font sheets with an unexpected size
+HPI · índice de un HPB de Atlus	HPI · Atlus HPB index
+Huffman incompleto	Incomplete Huffman data
+Icono y banner	Icon and banner
+Idioma «	Language «
+Idioma desconocido (carpeta 	Unknown language (folder 
+Ilustraciones de eventos	Event illustrations
+imagen	image
+Imagen con un formato que la app no conoce ({0})	Image with a format the app does not know ({0})
+Imagen con un tamaño no válido	Image with an invalid size
+Imagen CTE con un formato desconocido ({0})	CTE image with an unknown format ({0})
+Imagen CTE con un tamaño no válido	CTE image with an invalid size
+Imagen de Sting cortada	Truncated Sting image
+Imagen de Sting dañada	Damaged Sting image
+Imagen de Sting en PNG: la app solo conoce la de paleta	Sting image in PNG: the app only knows the palette one
+Imagen IMGC no válida	Invalid IMGC image
+Imagen TMX con un formato que la app no conoce (0x{0:X2})	TMX image with a format the app does not know (0x{0:X2})
+Imagen TMX con una paleta que la app no conoce (0x{0:X2})	TMX image with a palette the app does not know (0x{0:X2})
+Imagen TMX cortada	Truncated TMX image
+IMG0 · imagen	IMG0 · image
+IMG0 con un tamaño no válido	IMG0 with an invalid size
+IMGC · imagen de Level-5	IMGC · Level-5 image
+Indexando 	Indexing 
+Índice .idx dañado	Damaged .idx index
+Índice de 	Index of 
+Índice HPI cortado	Truncated HPI index
+Informe listo	Report ready
+jARC de Ganbarion	Ganbarion jARC
+jCMP de Ganbarion	Ganbarion jCMP
+jCMP sin jARC dentro	jCMP without a jARC inside
+jIMG · imagen de Ganbarion	jIMG · Ganbarion image
+jIMG con un formato que la app no conoce ({0})	jIMG with a format the app does not know ({0})
+jMSG · textos	jMSG · texts
+Juego de 3DS	3DS game
+La app aún no sabe cambiar esta fuente: 	The app cannot change this font yet: 
+La app lee qué letras tiene, pero aún no puede dibujarla ni cambiarla: la tabla que dice dónde está cada letra en su imagen va comprimida y su formato aún no se conoce entero, así que reescribirla podría romper el texto del juego.	The app reads which letters it has, but cannot draw or change it yet: the table that says where each letter is in its image is compressed and its format is not fully known yet, so rewriting it could break the game's text.
+La app lee qué letras tiene, pero aún no sabe dibujarla ni cambiarla.	The app reads which letters it has, but cannot draw or change it yet.
+La app lo entiende, pero no hay opción para editarlo	The app understands it, but there is no option to edit it
+La app no puede abrir esta fuente: 	The app cannot open this font: 
+La app no sabe cambiar esta fuente: 	The app does not know how to change this font: 
+la carpeta del programa	the program folder
+La columna CPK «	The CPK column «
+La compresión 	The compression 
+La compresión BLZ no se ha podido comprobar	The BLZ compression could not be verified
+La descarga de 	The download of 
+la escena no empieza con un fotograma clave	the scene does not start with a key frame
+La escena tiene una distribución de pistas que la app aún no sabe rehacer.	The scene has a track layout the app cannot rebuild yet.
+La fuente del juego no tiene 	The game's font does not have 
+La fuente va dentro del archivo de mensajes, en celdas de {0}×{1} px, y tiene {2} huecos libres para letras nuevas	The font is inside the messages file, in {0}×{1} px cells, and has {2} free slots for new letters
+La hoja de letras del DMR no es un CTPK	The DMR letter sheet is not a CTPK
+La imagen «	The image «
+La imagen ocupa {0:N0} bytes y no cabe en el archivo a partir de 0x{1:X}.	The image takes {0:N0} bytes and does not fit in the file from 0x{1:X}.
+La imagen tiene demasiados trozos distintos para este formato.	The image has too many different pieces for this format.
+La imagen tiene que medir {0}×{1} px.	The image has to be {0}×{1} px.
+La máquina dudó con esta página.	The machine hesitated on this page.
+La más ligera. Se equivoca más con nombres y voces con música.	The lightest. It makes more mistakes with names and voices over music.
+La mejor calidad, sobre todo en japonés. Más rápida que «Muy buena».	The best quality, especially in Japanese. Faster than "Very good".
+La muestra de abajo es como saldrá.	The sample below is how it will look.
+La pista nueva no encaja en el vídeo (¿es de otra versión de la escena?).	The new track does not fit the video (is it from another version of the scene?).
+La tabla de nombres es demasiado grande (máx. 64 KB de texto)	The name table is too big (max. 64 KB of text)
+la tarjeta gráfica	the graphics card
+La textura «	The texture «
+La versión CUDA no ve tu tarjeta (¿controlador de NVIDIA antiguo?). Se queda Vulkan. 	The CUDA version does not see your card (old NVIDIA driver?). Vulkan stays. 
+Las hojas de esta fuente están en ETC1: no se pueden editar sin perder calidad	This font's sheets are in ETC1: they cannot be edited without losing quality
+Las particiones del .cci se solapan	The .cci partitions overlap
+Letras de hasta {0} px en {1} página(s) de {2}×{3}. La app lee y dibuja sus letras, pero aún no puede añadirle las que faltan: su formato es propio de este juego y hay que escribirlo con cuidado.	Letters up to {0} px in {1} page(s) of {2}×{3}. The app reads and draws its letters, but cannot add the missing ones yet: its format is specific to this game and has to be written carefully.
+Leyendo ejemplos: {0} ({1:N0} / {2:N0})	Reading examples: {0} ({1:N0} / {2:N0})
+Leyendo el archivo	Reading the file
+Leyendo el archivo del juego…	Reading the game file…
+Línea de texto demasiado larga	Text line too long
+Lista .irlst dañada	Damaged .irlst list
+llama.cpp {0} con CUDA {1} (SHA-256 comprobado)	llama.cpp {0} with CUDA {1} (SHA-256 checked)
+llama.cpp devolvió un error ({0}): {1}	llama.cpp returned an error ({0}): {1}
+llama.cpp no está instalado.	llama.cpp is not installed.
+llama.cpp no responde: 	llama.cpp does not respond: 
+llama.cpp se ha cerrado al cargar el modelo: 	llama.cpp closed while loading the model: 
+llama-server.exe no arranca en este PC: 	llama-server.exe does not start on this PC: 
+LMD · textos	LMD · texts
+los fotogramas copiados no salen iguales	the copied frames do not come out the same
+makerom no pudo crear el .cci: 	makerom could not create the .cci: 
+makerom no pudo crear el archivo: 	makerom could not create the file: 
+Más precisa, pero tarda bastante más sin tarjeta gráfica.	More precise, but it takes quite a bit longer without a graphics card.
+Máxima	Maximum
+MBM · textos de Atlus	MBM · Atlus texts
+MBM con un texto fuera de rango	MBM with a text out of range
+MCA · audio de Capcom	MCA · Capcom audio
+MDT · textos de Square Enix	MDT · Square Enix texts
+Mensaje PAPA dañado	Damaged PAPA message
+Mensajes · 	Messages · 
+Mensajes del juego · 	Game messages · 
+Menú	Menu
+Menús	Menus
+Menús y botones: pantalla negra y botones verde oliva con una línea	Menus and buttons: black screen and olive-green buttons with a line
+Menús y sistema	Menus and system
+MES · textos de Arc System Works	MES · Arc System Works texts
+Minijuego de la tienda	Shop minigame
+Minijuego del conejo	Rabbit minigame
+Minijuego del robot	Robot minigame
+mixta: letras de {0} px y letras latinas estrechas ({1}–{2} px)	mixed: {0} px letters and narrow Latin letters ({1}–{2} px)
+Mobipeg falló: 	Mobipeg failed: 
+modelo 	model 
+Modelo 3D / animación (nada que traducir)	3D model / animation (nothing to translate)
+MOFLEX · vídeo	MOFLEX · video
+Montando el vídeo…	Assembling the video…
+Motor de Level-5 (archivos .fa): diálogos, puzles, menús, imágenes, audio y vídeos editables.	Level-5 engine (.fa files): editable dialogues, puzzles, menus, images, audio and videos.
+Motor de tri-Ace: los mensajes (archivos DMR, en japonés con su propia fuente) se editan en Textos y al exportar se dibujan en la fuente las letras españolas que falten; los sonidos de los paquetes mpak, en Audio. Los créditos aún no se editan.	tri-Ace engine: the messages (DMR files, in Japanese with their own font) are edited in Texts and when exporting the missing Spanish letters are drawn into the font; the sounds in the mpak packages, in Audio. The credits cannot be edited yet.
+mpak · paquete de sonidos de tri-Ace	mpak · tri-Ace sound package
+mpak sin sonidos	mpak without sounds
+mrph · deformaciones de un modelo 3D	mrph · 3D model morphs
+MSBF · flujo de mensajes	MSBF · message flow
+MSBP · ajustes de mensajes	MSBP · message settings
+MSBT · textos	MSBT · texts
+MSBT big endian no soportado	Big-endian MSBT not supported
+MSBT sin TXT2	MSBT without TXT2
+MSG1 dañado	Damaged MSG1
+MSG1: no se puede escribir la tabla de punteros	MSG1: the pointer table cannot be written
+MSG1: página fuera de su diálogo	MSG1: page outside its dialogue
+MTXT · imagen de MercurySteam	MTXT · MercurySteam image
+Música	Music
+Muy buena	Very good
+NARC sin BTAF	NARC without BTAF
+NARC sin BTNF	NARC without BTNF
+NARC sin GMIF	NARC without GMIF
+NLP de Konami	Konami NLP
+No analizado del todo: lo omitiste mientras se analizaba	Not fully analyzed: you skipped it while it was being analyzed
+No cabe en el cuadro: acórtala.	It does not fit in the box: shorten it.
+No cabe: ocupa {0} bytes y el original tiene sitio para {1}. Acórtalo (no se ha guardado).	It does not fit: it takes {0} bytes and the original has room for {1}. Shorten it (it has not been saved).
+no cuadran los fotogramas	the frames do not add up
+No encontrado: sin él no se pueden meter escenas subtituladas dentro del juego.	Not found: without it, subtitled scenes cannot be put into the game.
+No encuentro el archivo: 	I cannot find the file: 
+No encuentro el modelo de traducción: 	I cannot find the translation model: 
+No encuentro el modelo de Whisper: 	I cannot find the Whisper model: 
+No encuentro en GitHub una versión de llama.cpp con CUDA que sirva para tu controlador de NVIDIA.	I cannot find a llama.cpp version with CUDA on GitHub that works with your NVIDIA driver.
+No encuentro FFmpeg. Instálalo con: winget install ffmpeg	I cannot find FFmpeg. Install it with: winget install ffmpeg
+No encuentro la versión de Azahar para Windows en GitHub.	I cannot find the Windows version of Azahar on GitHub.
+No encuentro la versión de llama.cpp para Windows en GitHub.	I cannot find the Windows version of llama.cpp on GitHub.
+No encuentro la versión de whisper.cpp para Windows en GitHub.	I cannot find the Windows version of whisper.cpp on GitHub.
+No encuentro tu juego original en el disco: la app lo necesita como base. Ábrelo desde «Exportar».	I cannot find your original game on disk: the app needs it as a base. Open it from "Export".
+No encuentro una tarjeta NVIDIA en este PC.	I cannot find an NVIDIA card in this PC.
+No es un archivo .gmd	Not a valid .gmd file
+No es un archivo .qm de Grezzo	Not a valid Grezzo .qm file
+No es un archivo contenedor: 	Not a container file: 
+No es un archivo de mensajes de Dragon Quest	Not a valid Dragon Quest messages file
+No es un archivo de mensajes de Fire Emblem	Not a valid Fire Emblem messages file
+No es un archivo de mensajes PAPA	Not a valid PAPA messages file
+No es un archivo de recursos de Fantasy Life	Not a valid Fantasy Life resource file
+No es un archivo de texto de Pokémon	Not a valid Pokémon text file
+No es un archivo de The Nonary Games	Not a valid The Nonary Games file
+No es un pack.dat / pack.inc de Capcom	Not a valid Capcom pack.dat / pack.inc
+No es un paquete de mensajes de Dragon Quest	Not a valid Dragon Quest message package
+No es un paquete de Metal Max	Not a valid Metal Max package
+No es un PNG.	Not a PNG.
+No es un script XSCR	Not a valid XSCR script
+No es un vídeo .moflex	Not a valid .moflex video
+No es una imagen de cartucho (.cci / .3ds).	Not a cartridge image (.cci / .3ds).
+No es una pista de audio de vídeo	Not a video audio track
+No es una tabla de nombres de Atlus	Not a valid Atlus name table
+No es una tabla T2B (.cfg.bin) de Level-5	Not a valid Level-5 T2B (.cfg.bin) table
+No está instalado: hace falta para ver y exportar los vídeos.	Not installed: it is needed to view and export the videos.
+No hay tarjeta NVIDIA: Vulkan sirve para AMD, Intel y NVIDIA.	There is no NVIDIA card: Vulkan works on AMD, Intel and NVIDIA.
+No instalado: emulador de 3DS para probar el juego traducido en el PC.	Not installed: 3DS emulator to test the translated game on the PC.
+No instalado: sirve para autosubtitular las escenas animadas.	Not installed: it is used to auto-subtitle the animated scenes.
+No instalado: sirve para convertir y descifrar juegos (.cci, .3ds, .cia).	Not installed: it is used to convert and decrypt games (.cci, .3ds, .cia).
+No parece un juego de 3DS válido (o está dañado).	This does not look like a valid 3DS game (or it is damaged).
+No queda sitio en la hoja de letras del DMR	There is no room left in the DMR letter sheet
+No se conocen las letras de esta fuente DMR: no se puede escribir texto nuevo	The letters of this DMR font are not known: new text cannot be written
+No se encontró un NCCH válido en el archivo.	No valid NCCH was found in the file.
+No se encuentran las texturas de «	The textures of «
+No se ha podido abrir: 	Could not open: 
+no se pudieron comparar los fotogramas	the frames could not be compared
+No se pudo comprobar: 	Could not verify: 
+No se pudo descifrar. Puede que falte alguna clave o que el juego esté dañado.	Could not decrypt. A key may be missing or the game may be damaged.
+No se pudo iniciar 	Could not start 
+No se pudo iniciar FFmpeg	Could not start FFmpeg
+No se pudo iniciar llama-server.	Could not start llama-server.
+No se puede apuntar al texto nuevo	Cannot point to the new text
+No se puede crear un {0} a partir de un {1}.	A {0} cannot be created from a {1}.
+No se puede dibujar «{0}» con esta fuente	«{0}» cannot be drawn with this font
+No se puede escribir en la carpeta del programa (	Cannot write to the program folder (
+no se puede leer	cannot be read
+No se puede leer: 	Cannot read: 
+No sigue el glosario: 	Does not follow the glossary: 
+nombre del reino	kingdom name
+nombre: no se traduce	name: not translated
+Nombres y opciones de los menús: una línea sobre pergamino, sobre el damasco azul de la pantalla de abajo	Menu names and options: one line on parchment, on the blue damask of the bottom screen
+número de canales distinto	different number of channels
+o en un hueco libre de la textura si sale más ancha, y se apuntan su ancho y su avance.	or in a free slot of the texture if it comes out wider, and its width and advance are noted down.
+Objetos encontrados	Objects found
+Opciones y nombres de los menús: una línea en caja oscura	Menu options and names: one line in a dark box
+Opening del juego	Game opening
+Opening episodio 	Opening episode 
+Openings y ending	Openings and ending
+OSB con un formato que la app no conoce ({0})	OSB with a format the app does not know ({0})
+OSB con un tamaño no válido	OSB with an invalid size
+Otras imágenes	Other images
+Otros textos	Other texts
+pack.dat: el archivo 	pack.dat: the file 
+PAPA · textos de Marvelous (Story of Seasons)	PAPA · Marvelous texts (Story of Seasons)
+Paquete de Capcom (pack.dat + pack.inc, LZ11)	Capcom package (pack.dat + pack.inc, LZ11)
+Paquete de Metal Max 4	Metal Max 4 package
+Para crear un .cia hace falta partir de un .cia (tu juego original es 	To create a .cia you need to start from a .cia (your original game is 
+Para dibujar los subtítulos hace falta FFmpeg completo. Instálalo con: winget install ffmpeg	Full FFmpeg is needed to draw the subtitles. Install it with: winget install ffmpeg
+Para PCs con poca memoria. Más rápido, pero comete bastantes más errores.	For PCs with little memory. Faster, but it makes quite a few more mistakes.
+Parece comprimido o cifrado con un método que la app no conoce	It looks compressed or encrypted with a method the app does not know
+PC/SB de Nintendo	Nintendo PC/SB
+Permisos de escritura	Write permissions
+Personajes secundarios	Secondary characters
+picaRg · imagen	picaRg · image
+picaRg con un formato que la app no conoce (0x{0:X4})	picaRg with a format the app does not know (0x{0:X4})
+PKG de MercurySteam (Metroid)	MercurySteam PKG (Metroid)
+Por formato: ruta dentro del juego, tamaño, primeros 32 bytes y los textos que se detectan en él.	By format: path inside the game, size, first 32 bytes and the texts detected in it.
+Preparando el audio	Preparing the audio
+Programa encontrado, pero falta un modelo de voz.	Program found, but a voice model is missing.
+proporcional ({0}–{1} px)	proportional ({0}–{1} px)
+Puzles · instrucciones	Puzzles · instructions
+QM · textos de Grezzo (Zelda)	QM · Grezzo texts (Zelda)
+QM con un texto fuera de rango	QM with a text out of range
+Rápida	Fast
+Recomendada: buen equilibrio entre calidad y tiempo.	Recommended: good balance between quality and time.
+Recomendado: buena calidad y velocidad razonable incluso sin tarjeta gráfica.	Recommended: good quality and reasonable speed even without a graphics card.
+Reconocido, pero no editable	Recognized, but not editable
+Reconstruyendo el .cia descifrado	Rebuilding the decrypted .cia
+Resúmenes de la historia	Story summaries
+Revisa dónde van los colores.	Check where the colors go.
+RomFS sin cabecera IVFC	RomFS without IVFC header
+RTEX · imagen de FurYu	RTEX · FurYu image
+RTEX con un formato que la app no conoce (0x{0:X2})	RTEX with a format the app does not know (0x{0:X2})
+RTEX con un tamaño no válido	RTEX with an invalid size
+SARC big endian no soportado	Big-endian SARC not supported
+SARC sin SFAT	SARC without SFAT
+SARC sin SFNT	SARC without SFNT
+Se actualiza solo al cambiar algo de 	Updates itself when something changes in 
+Se puede editar en la app	It can be edited in the app
+Se pueden leer sus letras pero no editarla: 	Its letters can be read but not edited: 
+Separando las particiones	Splitting the partitions
+sin letras latinas	no Latin letters
+sin región	no region
+Sin sonido (el vídeo no tiene audio)	No sound (the video has no audio)
+Sin sonido: no se encontró su audio	No sound: its audio was not found
+Sin tarjeta gráfica compatible: el equilibrado es el que mejor va con el procesador.	No compatible graphics card: the balanced one works best with the processor.
+Sin tarjeta gráfica y con poca memoria: el ligero es el que se puede usar.	No graphics card and little memory: the light one is the one you can use.
+SMAS · textos	SMAS · texts
+SMDH · icono	SMDH · icon
+SMDH · icono y título	SMDH · icon and title
+SPC con un tipo de archivo desconocido ({0})	SPC with an unknown file type ({0})
+SPR3 · hoja de sprites de Atlus	SPR3 · Atlus sprite sheet
+STEX · imagen de Atlus	STEX · Atlus image
+Sus letras están en {0} textura(s) .tex aparte: cada una tiene su recuadro (del alto de la línea) y su avance. Al cambiarla, cada letra se dibuja en su recuadro, 	Its letters are in {0} separate .tex texture(s): each has its box (the height of the line) and its advance. When you change it, each letter is drawn in its box, 
+T2B (.cfg.bin) · tabla con textos de Level-5	T2B (.cfg.bin) · Level-5 text table
+Tabla @UTF no válida	Invalid @UTF table
+Tabla de datos	Data table
+taiwanés	Taiwanese
+TBL · tabla de nombres de Atlus	TBL · Atlus name table
+TEX · imagen de Capcom	TEX · Capcom image
+TEX · imagen de Sting	TEX · Sting image
+Texto de Pokémon	Pokémon text
+Texto plano	Plain text
+Texto plano (XML, HTML, CSV…)	Plain text (XML, HTML, CSV…)
+Texto sin terminar	Unfinished text
+Texto técnico: tradúcelo a mano.	Technical text: translate it by hand.
+Textos de Dragon Quest	Dragon Quest texts
+Textos largos de menús y ayudas (varias líneas)	Long menu and help texts (several lines)
+Textura (de CTPK o de un modelo 3D)	Texture (from a CTPK or a 3D model)
+Textura CTPK con tamaño no válido	CTPK texture with an invalid size
+Tiene letras que este texto no puede guardar: no se ha guardado.	It has letters this text cannot store: it has not been saved.
+Tipo de columna CPK {0} desconocido	Unknown CPK column type {0}
+Título 	Title 
+título del sistema	system title
+título DSi	DSi title
+TMX · imagen de Atlus	TMX · Atlus image
+todas las regiones	all regions
+TOTX · imagen de Bandai Namco	TOTX · Bandai Namco image
+Tu tarjeta es una 	Your card is a 
+Tu tarjeta solo tiene {0:F0} GB de memoria de vídeo: el ligero es el que cabe.	Your card only has {0:F0} GB of video memory: the light one is the one that fits.
+Tu tarjeta tiene {0:F0} GB de memoria de vídeo: cabe el modelo que mejor traduce y va rápido.	Your card has {0:F0} GB of video memory: the model that translates best fits and runs fast.
+Tu tarjeta tiene {0:F0} GB de memoria de vídeo: el equilibrado cabe entero y va rápido; el de calidad no cabría bien.	Your card has {0:F0} GB of video memory: the balanced one fits entirely and runs fast; the quality one would not fit well.
+Tutoriales y descripciones: panel de pergamino con varias líneas en la pantalla de abajo	Tutorials and descriptions: parchment panel with several lines on the bottom screen
+U8 de Nintendo (Wii)	Nintendo U8 (Wii)
+Un CPK se reconstruye en disco (BuildTo)	A CPK is rebuilt on disk (BuildTo)
+Usa los formatos de Nintendo: textos, imágenes y audio editables.	It uses Nintendo formats: editable texts, images and audio.
+Usa un formato propio de Capcom (pack.dat): la app lo abre y analiza, pero los guiones usan una codificación propia que aún no se lee. Por ahora: audio y exportar.	It uses a Capcom-specific format (pack.dat): the app opens and analyzes it, but the scripts use their own encoding that cannot be read yet. For now: audio and export.
+Vacío	Empty
+Versión de MCA {0} aún no soportada	MCA version {0} not supported yet
+Vídeos	Videos
+Vídeos · 	Videos · 
+WAV comprimido: guárdalo como PCM (sin compresión)	Compressed WAV: save it as PCM (uncompressed)
+WAV de {0} bits no soportado	{0}-bit WAV not supported
+WAV sin datos de audio	WAV without audio data
+Whisper (opcional)	Whisper (optional)
+Whisper falló: 	Whisper failed: 
+Whisper no está instalado.	Whisper is not installed.
+whisper-cli.exe no arranca en este PC: 	whisper-cli.exe does not start on this PC: 
+Wp16 solo guarda archivos de tamaño par	Wp16 only saves files of even size
+XBB con un archivo fuera de rango	XBB with a file out of range
+XBB de datos	Data XBB
+XBB de datos (tabla con hashes, sin archivos)	Data XBB (table with hashes, no files)
+XETM · imagen de Bandai Namco	XETM · Bandai Namco image
+XETM con un formato que la app no conoce ({0})	XETM with a format the app does not know ({0})
+XFSA con tablas no válidas	XFSA with invalid tables
+XFSA con un archivo fuera de rango: 	XFSA with a file out of range: 
+XFSP · efectos de Level-5	XFSP · Level-5 effects
+XPCK con tablas no válidas	XPCK with invalid tables
+XPCK con un archivo fuera de rango	XPCK with a file out of range
+XQ32 · guion de eventos de Level-5	XQ32 · Level-5 event script
+XSCR · textos de Level-5	XSCR · Level-5 texts
+XSCR no válido	Invalid XSCR
+ya estaba lista	it was already ready
+Yaz0 dañado	Damaged Yaz0
+Yaz0 incompleto	Incomplete Yaz0
+ZAR/GAR con un archivo fuera de rango: 	ZAR/GAR with a file out of range: 
+zlib dañado	Damaged zlib
+ZTEX · imágenes de Level-5	ZTEX · Level-5 images
+ZTEX cortado	Truncated ZTEX
+X3 cortado	X3 truncated
+X3 con un archivo fuera de sitio	X3 with a file out of place
+U8 cortado	U8 truncated
+U8 con un archivo fuera de sitio	U8 with a file out of place
+TARC cortado	TARC truncated
+TARC con un archivo fuera de sitio	TARC with a file out of place
+SPC cortado	SPC truncated
+SPC con un archivo fuera de sitio	SPC with a file out of place
+SMAS cortado	SMAS truncated
+SMAS con un texto fuera de sitio	SMAS with a text out of place
+PCK de Sting sin tabla de archivos	Sting PCK without a file table
+PCK de Sting cortado	Sting PCK truncated
+PCK de Sting con un archivo fuera de sitio	Sting PCK with a file out of place
+No es una imagen XETM ni jIMG	Not a valid XETM ni jIMG image
+No es una imagen TMX	Not a valid TMX image
+No es una imagen RTEX	Not a valid RTEX image
+No es una imagen OSB de Inti Creates	Not a valid Inti Creates OSB image
+No es una imagen IMGC	Not a valid IMGC image
+No es una imagen IMG0	Not a valid IMG0 image
+No es una imagen F3XT ni CTX	Not a valid F3XT ni CTX image
+No es una imagen de Sting	Not a valid de Sting image
+No es una imagen CVT ni picaRg	Not a valid CVT ni picaRg image
+No es una imagen CTE	Not a valid CTE image
+No es una imagen COMP de Sega	Not a valid Sega COMP image
+No es una imagen AIF de Level-5	Not a valid Level-5 AIF image
+No es una fuente GFD	Not a valid GFD font
+No es una fuente de Level-5	Not a valid de Level-5 font
+No es una fuente BCFNT/BFFNT	Not a valid BCFNT/BFFNT font
+No es una fuente .bfnt de Fire Emblem	Not a valid Fire Emblem .bfnt font
+No es un ZTEX de Level-5	Not a valid Level-5 ZTEX
+No es un X3 de Koei Tecmo	Not a valid Koei Tecmo X3
+No es un U8	Not a valid U8
+No es un TOTX	Not a valid TOTX
+No es un TDT	Not a valid TDT
+No es un TARC de Konami	Not a valid Konami TARC
+No es un SPR3 de Atlus	Not a valid Atlus SPR3
+No es un SPC de Spike Chunsoft	Not a valid Spike Chunsoft SPC
+No es un SMAS	Not a valid SMAS
+No es un SKB de Tamsoft	Not a valid Tamsoft SKB
+No es un PKG de MercurySteam	Not a valid MercurySteam PKG
+No es un PCK de Sting	Not a valid Sting PCK
+No es un PCK de Level-5	Not a valid Level-5 PCK
+No es un PC/SB	Not a valid PC/SB
+No es un PACK de Square Enix	Not a valid Square Enix PACK
+No es un PACK de Konami	Not a valid Konami PACK
+No es un P@CK de tri-Ace	Not a valid tri-Ace P@CK
+No es un NLP de Konami	Not a valid Konami NLP
+No es un MTXT	Not a valid MTXT
+No es un mpak de tri-Ace	Not a valid tri-Ace mpak
+No es un MES de Chase	Not a valid Chase MES
+No es un MDT	Not a valid MDT
+No es un LMD	Not a valid LMD
+No es un jMSG	Not a valid jMSG
+No es un jARC	Not a valid jARC
+No es un GMML	Not a valid GMML
+No es un GMM	Not a valid GMM
+No es un G1T	Not a valid G1T
+No es un FPAC	Not a valid FPAC
+No es un FMG	Not a valid FMG
+No es un FAB de Headstrong	Not a valid Headstrong FAB
+No es un ENC de Kadokawa	Not a valid Kadokawa ENC
+No es un DPK de Square Enix	Not a valid Square Enix DPK
+No es un DMR de tri-Ace	Not a valid tri-Ace DMR
+No es un DGKP	Not a valid DGKP
+No es un datapack de Spike Chunsoft	Not a valid Spike Chunsoft datapack
+No es un CWAV	Not a valid CWAV
+No es un CWAR	Not a valid CWAR
+No es un CTPK	Not a valid CTPK
+No es un CGRP	Not a valid CGRP
+No es un CDAR	Not a valid CDAR
+No es un BTXT	Not a valid BTXT
+No es un BMG	Not a valid BMG
+No es un BFP de Retro City Rampage	Not a valid Retro City Rampage BFP
+No es un BCSTM	Not a valid BCSTM
+No es un BCSAR	Not a valid BCSAR
+No es un BCLIM/BFLIM	Not a valid BCLIM/BFLIM
+No es un B123 de Level-5	Not a valid Level-5 B123
+No es un audio MCA	Not a valid MCA audio
+No es un ARCV de Level-5	Not a valid Level-5 ARCV
+No es un archivo ZAR/GAR de Grezzo	Not a valid Grezzo ZAR/GAR file
+No es un archivo Yaz0	Not a valid Yaz0 file
+No es un archivo XPCK	Not a valid XPCK file
+No es un archivo XFSA	Not a valid XFSA file
+No es un archivo XBB	Not a valid XBB file
+No es un archivo WAV	Not a valid WAV file
+No es un archivo SMDH	Not a valid SMDH file
+No es un archivo SARC	Not a valid SARC file
+No es un archivo NARC	Not a valid NARC file
+No es un archivo MSBT	Not a valid MSBT file
+No es un archivo MBM de Atlus	Not a valid Atlus MBM file
+No es un archivo GMSG	Not a valid GMSG file
+No es un archivo GARC v4/v6	Not a valid GARC v4/v6 file
+No es un archivo DARC	Not a valid DARC file
+No es un archivo ctxb	Not a valid ctxb file
+No es un archivo CGFX	Not a valid CGFX file
+No es un archivo BCH	Not a valid BCH file
+No es un archivo ATBC/FBIN de Atlus	Not a valid Atlus ATBC/FBIN file
+No es un archivo ARC0	Not a valid ARC0 file
+No es un APK de Bandai Namco	Not a valid Bandai Namco APK
+No es un 3DS-LZ	Not a valid 3DS-LZ
+No es un .vap de Inti Creates	Not a valid Inti Creates .vap
+No es un .tex de MT Framework	Not a valid MT Framework .tex
+No es un .fnt de Inti Creates	Not a valid Inti Creates .fnt
+No es un .dat de Inti Creates	Not a valid Inti Creates .dat
+No es un .dat de Dragon Quest	Not a valid Dragon Quest .dat
+No es un .bin de Sangokushi	Not a valid Sangokushi .bin
+No es un .bin de Bandai Namco	Not a valid Bandai Namco .bin
+No es un .arc de MT Framework	Not a valid MT Framework .arc
+No es un #MSG	Not a valid #MSG
+No es un #AMB	Not a valid #AMB
+MES cortado	MES truncated
+MES con un texto fuera de sitio	MES with a text out of place
+MDT cortado	MDT truncated
+LZ10 dañado	Damaged LZ10
+LMD cortado	LMD truncated
+LMD con un texto fuera de sitio	LMD with a text out of place
+jMSG cortado	jMSG truncated
+jIMG cortado	jIMG truncated
+jARC cortado	jARC truncated
+jARC con un archivo fuera de sitio	jARC with a file out of place
+HPI con un archivo fuera de sitio	HPI with a file out of place
+Programas	Programs
+La tarjeta gráfica se ha sobrecargado	The graphics card is overloaded
+¿Quieres intentarlo sin la tarjeta gráfica, usando solo el procesador? Puede tardar bastante más.	Do you want to try again without the graphics card, using only the processor? It may take quite a bit longer.
+El motor de traducción se ha cerrado, casi seguro porque la tarjeta gráfica se ha quedado sin memoria o ha fallado.	The translation engine closed, almost certainly because the graphics card ran out of memory or failed.
+Sí, usar solo el procesador	Yes, use only the processor
+¿Quieres intentarlo con un modelo más ligero, «{0}»? Traduce algo peor, pero usa menos memoria.	Do you want to try a lighter model, «{0}»? It translates a bit worse, but uses less memory.
+Sí, probar «{0}»	Yes, try «{0}»
+
+Paquete de mensajes UTF-8 con zlib (tablas id/offset)	Winning Eleven messages (UTF-8, zlib)
+No es un paquete de mensajes zlib	Not a Winning Eleven message bundle
+Paquete de mensajes zlib dañado	Damaged Winning Eleven message bundle
+Bloque de mensajes no válido	Invalid message block
+Cadena de mensaje no válida	Invalid message string
+Un mensaje supera 65.535 bytes	A message exceeds 65,535 bytes
+HCA · audio de CriWare (sin textos)	CriWare HCA audio (no text)
+CRID/USM · vídeo de CriWare (sin textos)	CriWare CRID/USM video (no text)
+Mobipeg	Mobipeg
+Mobipeg es el codificador de vídeo .moflex: descárgalo desde aquí o elige una carpeta que ya tengas	Mobipeg is the .moflex video encoder: download it from here or choose a folder you already have
+Mobipeg es el codificador de vídeo .moflex que Kiri usa para subtitular escenas dentro del juego. Es un programa aparte, de código abierto (basado en FFmpeg, con sus propias licencias). Se descarga de su página oficial en GitHub (unos 38 MB) a «bin\\Programs\\mobipeg» y se comprueba su huella SHA-256. No va dentro de Kiri.	Mobipeg is the .moflex video encoder Kiri uses to subtitle scenes inside the game. It is a separate open-source program (based on FFmpeg, with its own licences). It is downloaded from its official GitHub page (about 38 MB) to «bin\Programs\mobipeg» and its SHA-256 hash is checked. It is not part of Kiri.
+Volver a descargar	Download again
+Usar otra carpeta…	Use another folder…
+Descargando Mobipeg	Downloading Mobipeg
+Descargando Mobipeg {0} ({1:F0} MB)	Downloading Mobipeg {0} ({1:F0} MB)
+Buscando la última versión de Mobipeg en GitHub	Looking for the latest version of Mobipeg on GitHub
+No encuentro la versión de Mobipeg para Windows en GitHub.	I cannot find the Windows version of Mobipeg on GitHub.
+GitHub no da la huella SHA-256 de Mobipeg: no se instala por seguridad.	GitHub does not give Mobipeg's SHA-256 hash: it is not installed, for safety.
+El paquete descargado no trae ffmpeg.exe.	The downloaded package does not contain ffmpeg.exe.
+El Mobipeg descargado no trae el formato .moflex.	The downloaded Mobipeg does not have the .moflex format.
+Mobipeg 	Mobipeg 
+Textos con tabla de punteros ({0})	Texts with a pointer table ({0})
+Tabla de textos de ancho fijo ({0})	Fixed-width text table ({0})
+Textos sueltos con terminador nulo ({0}; caben en su hueco)	Loose null-terminated texts ({0}; they must fit in their slot)
+ · se editan en Textos › Detectado automáticamente	 · edit them in Texts › Detected automatically
+Ejecutable del juego: textos sueltos dentro del código (solo caben en su sitio)	Game executable: loose texts inside the code (they must fit in place)
+El archivo no encaja con la regla	The file does not match the rule
+Diseño de regla desconocido	Unknown rule layout
+La regla no encontró textos	The rule found no texts
+Los datos no siguen la regla	The data does not follow the rule
+Datos comprimidos dañados	Damaged compressed data
+Esta regla es de solo lectura	This rule is read-only
+Regla aprendida	Learned rule
+Propuesta por Kiri a partir de un archivo desconocido; revísala antes de fiarte.	Proposed by Kiri from an unknown file; review it before trusting it.
+{0} textos a distancia fija de {1} bytes	{0} texts at a fixed distance of {1} bytes
+tabla de {0} punteros a textos	table of {0} pointers to texts
+Regla de formato (textos): {0}	Format rule (texts): {0}
+Buscar proyectos de una versión anterior…	Find projects from an earlier version…
+Copia aquí los proyectos hechos con una versión anterior de Kiri; los originales no se tocan	Copies here the projects made with an earlier version of Kiri; the originals are not touched
+Elige la carpeta «Proyectos» de la versión anterior (o la carpeta donde tenías Kiri)	Choose the earlier version's «Proyectos» folder (or the folder where you had Kiri)
+No he encontrado proyectos en esa carpeta.	I did not find any projects in that folder.
+Proyectos de una versión anterior	Projects from an earlier version
+He encontrado {0} proyecto(s) de versiones anteriores de Kiri:\n{1}\n\n¿Quieres copiarlos aquí para seguir trabajando con ellos? Los originales no se tocan.	I found {0} project(s) from earlier versions of Kiri:\n{1}\n\nDo you want to copy them here so you can keep working on them? The originals are not touched.
+Sí, copiarlos	Yes, copy them
+Copiando proyectos	Copying projects
+Copiando «{0}»…	Copying «{0}»…
+{0} proyecto(s) copiados	{0} project(s) copied
+ · {0} ya estaban	 · {0} were already there
+ · {0} con error (siguen en su sitio)	 · {0} with errors (they stay where they were)
+No se han podido leer {0} proyecto(s) de la carpeta (siguen sin tocar): {1}	{0} project(s) in the folder could not be read (they are left untouched): {1}
+No se puede leer «{0}» de este proyecto ({1}). No se ha cambiado nada: haz una copia de la carpeta del proyecto antes de seguir.	Cannot read «{0}» of this project ({1}). Nothing has been changed: make a copy of the project folder before going on.
+No es un script SCMF	Not an SCMF script
+Cambió el número de textos del script	The number of texts in the script changed
+Este formato no admite letras fuera del plano básico de Unicode: 	This format does not support letters outside the Unicode basic plane: 
+No es un script de Lua compilado	Not a compiled Lua script
+Versión de Lua no soportada	Unsupported Lua version
+Lua con tamaños de tipos no soportados	Lua with unsupported type sizes
+No es una fuente FN7C	Not an FN7C font
+FN7C cortada	Truncated FN7C
+SCMF · guion de eventos con textos y diálogos (Bandai Namco)	SCMF · event script with dialogue (Bandai Namco)
+S14S · voz de Bandai Namco (códec sin identificar; no se puede reproducir ni reemplazar)	S14S · Bandai Namco voice (unidentified codec; cannot be played or replaced)
+FN7C · fuente de Bandai Namco (se edita en Fuentes)	FN7C · Bandai Namco font (edited in Fonts)
+Lua compilado · textos de los scripts	Compiled Lua · script texts
+Lua compilado (sin textos)	Compiled Lua (no texts)
+ACB · tabla de sonidos de CriWare (nombres de sonidos, sin textos)	ACB · CriWare sound table (sound names, no texts)
+Preparando el archivo (su nombre tiene caracteres especiales)	Preparing the file (its name has special characters)
+El programa de descifrado no ha podido abrir el archivo: su nombre o su carpeta tienen caracteres que no entiende (por ejemplo, japoneses). Copia el juego a una carpeta con un nombre sencillo y vuelve a probar.	The decryption program could not open the file: its name or folder has characters it does not understand (for example, Japanese). Copy the game to a folder with a simple name and try again.
+Falta la seed de este juego en seeddb.bin (los juegos de la eShop recientes la necesitan). Hace falta un seeddb.bin más nuevo: vuelve a bajar las herramientas del conversor o ponlo en la carpeta «conversor».	This game's seed is missing from seeddb.bin (recent eShop games need it). A newer seeddb.bin is needed: download the converter tools again or put it in the «conversor» folder.
+Detalle en {0}	Details in {0}
+No es una voz S14S	Not an S14S voice
+Este FFmpeg no genera los paquetes Opus que necesita la voz (¿sin libopus?).	This FFmpeg does not produce the Opus packets the voice needs (no libopus?).
+FN7C (Bandai Namco)	FN7C (Bandai Namco)
+PCK/DAT de Bandai Namco (tabla de archivos)	Bandai Namco PCK/DAT (file table)
+No es una tabla de archivos de Bandai Namco	Not a Bandai Namco file table
+Buscar texto	Find text
+Buscando el texto	Searching for the text
+Escribe al menos 2 caracteres.	Type at least 2 characters.
+Buscar	Search
+ya sale en Textos	already in Texts
+NO sale en Textos	NOT in Texts
+Escribe un texto tal como lo ves en el juego (vale una parte). Se busca en todos los archivos, también dentro de contenedores y comprimidos, en UTF-8, UTF-16 y Shift-JIS, y te dice si ya sale en Textos.	Type a text as you see it in the game (part of it is enough). It is searched in every file, also inside containers and compressed data, as UTF-8, UTF-16 and Shift-JIS, and it tells you whether it already appears in Texts.
+No se ha encontrado en ningún archivo. Puede estar en un formato comprimido o cifrado que la app aún no abre, dibujado como imagen, o escrito de otra forma (prueba con otra parte de la frase).	Not found in any file. It may be in a compressed or encrypted format the app cannot open yet, drawn as an image, or written differently (try another part of the phrase).
+IMDL · modelo 3D de Bandai Namco (sin textos)	IMDL · Bandai Namco 3D model (no texts)
+IMTN · movimiento de un modelo de Bandai Namco (sin textos)	IMTN · Bandai Namco model motion (no texts)
+IANM · animación de Bandai Namco (sin textos)	IANM · Bandai Namco animation (no texts)
+IEFD · efecto de Bandai Namco (sin textos)	IEFD · Bandai Namco effect (no texts)
+Datos de modelos, animaciones y efectos (sin textos)	Model, animation and effect data (no texts)
+Colocación de enemigos, cofres y zonas del mapa (identificadores internos)	Enemy, chest and zone placement on the map (internal identifiers)
+Tabla de texturas comunes (sin textos)	Common texture table (no texts)
+«{0}» no cabe ({1} bytes, máximo {2}) y este archivo no puede crecer: acórtalo.	«{0}» does not fit ({1} bytes, maximum {2}) and this file cannot grow: shorten it.
+Este bloque de textos ya no es el que se analizó: vuelve a crear el proyecto.	This block of texts is no longer the one that was analysed: create the project again.
+Los textos de este bloque (se reparten {0} bytes) pasan en total por {1} bytes: acorta alguno.	The texts in this block (they share {0} bytes) exceed the total by {1} bytes: shorten some.
+ Sugerencia: «{0}».	 Suggestion: «{0}».
+No es un audio HCA sin cifrar	Not an unencrypted HCA audio
+Este FFmpeg no sabe decodificar HCA: 	This FFmpeg cannot decode HCA: 
+El audio HCA se puede oír y exportar, pero no reemplazar: no existe un codificador HCA libre.	HCA audio can be played and exported, but not replaced: there is no free HCA encoder.
+HCA · audio de CriWare (se oye y se exporta; no se puede reemplazar)	HCA · CriWare audio (can be played and exported; cannot be replaced)
+HCA · audio de CriWare cifrado (sin textos)	HCA · encrypted CriWare audio (no texts)
+Este FFmpeg no genera los paquetes Opus que necesita la voz (¿sin codificador Opus?): 	This FFmpeg does not produce the Opus packets the voice needs (no Opus encoder?): 
+{0} (dentro de un envoltorio de 32 bytes con zlib; Kiri no lo abre aún)	{0} (inside a 32-byte wrapper with zlib; Kiri does not open it yet)
+Datos con envoltorio de 32 bytes y zlib (tipo {0}: gráficos, modelos o tablas; sin textos)	Data with a 32-byte wrapper and zlib (type {0}: graphics, models or tables; no texts)
+Paquete de recursos con subentradas zlib (texturas, modelos; sin textos)	Resource pack with zlib sub-entries (textures, models; no texts)
+Tabla de datos del juego con identificadores internos (sin textos)	Game data table with internal identifiers (no texts)
+Configuración de sonido de CriWare (ACF, sin textos)	CriWare sound configuration (ACF, no texts)
+Escucha cualquier clip, guárdalo como WAV y vuelve a importar tu versión (botón ↑ o arrastrando el archivo sobre su fila: WAV, MP3, OGG, FLAC…). Se convierte solo a la frecuencia y canales del original y se incluye en el .cia y en el parche. «Reemplazar varios…» importa una carpeta entera por nombres.	Play any clip, save it as WAV and import your version back (↑ button or dropping the file on its row: WAV, MP3, OGG, FLAC…). It is converted to the original's rate and channels and goes into the .cia and the patch. “Replace several…” imports a whole folder by names.
+Reemplazar varios…	Replace several…
+Elige una carpeta: cada archivo de audio reemplaza al audio del juego que se llama igual (el nombre de su WAV al guardarlo)	Pick a folder: each audio file replaces the game audio with the same name (the name its WAV gets when saved)
+Audio (WAV, MP3, OGG, FLAC…)	Audio (WAV, MP3, OGG, FLAC…)
+Todos los archivos	All files
+ · ojo: dura {0:0.0} s y el original {1:0.0} s	 · note: it lasts {0:0.0} s and the original {1:0.0} s
+Elige la carpeta con tus audios (se emparejan por nombre)	Pick the folder with your audio (matched by name)
+Reemplazando audios	Replacing audio
+{0} audio(s) reemplazados	{0} audio clip(s) replaced
+ · {0} sin reemplazar (p. ej. {1}: {2})	 · {0} not replaced (e.g. {1}: {2})
+Importando {0} ({1} de {2})	Importing {0} ({1} of {2})
+ningún audio del juego se llama así	no game audio has that name
+{0} audios del juego se llaman así: reemplázalo a mano	{0} game audio clips have that name: replace it by hand
+{0:0.0} s (el original {1:0.0} s)	{0:0.0} s (the original {1:0.0} s)
+ · adaptado a la frecuencia y canales del original	 · adapted to the original's rate and channels
+Para importar audio que no sea WAV hace falta FFmpeg. Instálalo con: winget install ffmpeg	Importing audio other than WAV needs FFmpeg. Install it with: winget install ffmpeg
+FFmpeg no pudo leer este audio: 	FFmpeg could not read this audio: 
+El audio nuevo no tiene los mismos canales que el original	The new audio does not have the same channels as the original
+Este HCA es de una versión antigua (curva ATH) que el codificador aún no escribe.	This HCA is from an old version (ATH curve) that the encoder does not write yet.
+HCA con parámetros no válidos	HCA with invalid parameters
+{0} audios del juego se llaman así: ponle delante su archivo (p. ej. «{1}») o reemplázalo a mano	{0} game audio clips have that name: put its file in front (e.g. “{1}”) or replace it by hand
+No es un vídeo CRID/USM de CRI	This is not a CRI CRID/USM video
+Bloque USM dañado en 0x{0:X}	Damaged USM chunk at 0x{0:X}
+El vídeo nuevo no tiene fotogramas	The new video has no frames
+Este vídeo tiene transparencia: con otro número de fotogramas hace falta también su transparencia nueva.	This video has transparency: with a different number of frames it also needs its new transparency.
+La transparencia no tiene los mismos fotogramas que el vídeo.	The transparency does not have the same frames as the video.
+El audio nuevo no es ADX	The new audio is not ADX
+Falta FFmpeg: instálalo desde la revisión del sistema de la pantalla de inicio.	FFmpeg is missing: install it from the system check on the start screen.
+Este vídeo usa {0}: Kiri solo sabe volver a codificar vídeos USM en MPEG-1 (Sofdec), que es el que comprueba que el juego acepta.	This video uses {0}: Kiri can only re-encode USM videos in MPEG-1 (Sofdec), the one it checks the game accepts.
+Este vídeo lleva el sonido en HCA: se puede conservar el original, pero aún no se puede codificar uno nuevo en HCA.	This video has HCA sound: the original can be kept, but a new one cannot be encoded in HCA yet.
+Este vídeo no tiene sonido: no se le puede añadir uno.	This video has no sound: one cannot be added.
+Codificando el vídeo en MPEG-1	Encoding the video in MPEG-1
+{0} fotogramas · el mayor {1} KB (límite del juego {2} KB)	{0} frames · biggest {1} KB (game limit {2} KB)
+No se pudo dejar el vídeo dentro del límite de tamaño de fotograma del juego: 	The video could not be kept within the game's frame size limit:
+No hay nada que cambiar en el vídeo.	There is nothing to change in the video.
+Codificando la transparencia	Encoding the transparency
+ · transparencia nueva	 · new transparency
+Codificando el sonido en ADX	Encoding the sound in ADX
+Montando el vídeo USM	Building the USM video
+ · {0}x{1} · {2:0.###} fps · {3} leídos por FFmpeg, errores {4}	 · {0}x{1} · {2:0.###} fps · {3} read by FFmpeg, errors {4}
+ · sonido ADX nuevo ({0:0.0} s)	 · new ADX sound ({0:0.0} s)
+El vídeo generado no pasó la comprobación: 	The generated video did not pass the check:
+ · {0} KB más grande que el original	 · {0} KB bigger than the original
+CRID/USM · vídeo de CriWare {0} {1}x{2}, {3:0.0} s	CRID/USM · CriWare video {0} {1}x{2}, {3:0.0} s
+ · con transparencia	 · with transparency
+ (se ve, se subtitula y se reemplaza en Vídeo)	 (watch, subtitle and replace it in Video)
+ (se ve y se exporta en Vídeo; no se puede volver a codificar)	 (watch and export it in Video; it cannot be re-encoded)
+✓ Vídeo reemplazado	✓ Video replaced
+Reemplazar vídeo…	Replace video…
+Pon otro vídeo en esta escena (y, si quieres, su sonido). Se convierte al formato del juego: mismo tamaño, fotogramas y límites que el original.	Put another video in this scene (and, if you want, its sound). It is converted to the game's format: same size, frames and limits as the original.
+Elige el vídeo nuevo	Choose the new video
+¿Qué sonido lleva la escena?	Which sound should the scene have?
+Puedes conservar el sonido original del juego o usar el del vídeo nuevo (se convierte a ADX, como el original). La escena sigue durando {0:0.0} s: si el vídeo nuevo es más largo se corta, y si es más corto se queda en su última imagen.	You can keep the game's original sound or use the new video's (converted to ADX, like the original). The scene still lasts {0:0.0} s: if the new video is longer it is cut, and if it is shorter it holds its last picture.
+Usar el sonido del vídeo nuevo	Use the new video's sound
+Reemplazando la escena	Replacing the scene
+Escena reemplazada: {0}. Se incluirá al exportar. (Aún no probado en consola.)	Scene replaced: {0}. It will be included when exporting. (Not tested on a console yet.)
+Escena lista para el juego: {0}. Se incluirá al exportar. (Aún no probado en consola.)	Scene ready for the game: {0}. It will be included when exporting. (Not tested on a console yet.)
+S14S · voz Siren14 (ITU-T G.722.1 Anexo C) de Bandai Namco: se oye, se exporta y se reemplaza	S14S · Siren14 voice (ITU-T G.722.1 Annex C) by Bandai Namco: plays, exports and can be replaced
+HCA · audio de CriWare: se oye, se exporta y se reemplaza	HCA · CriWare audio: plays, exports and can be replaced
+No es una voz S14S	Not an S14S voice
+El ACB no tiene formas de onda dentro (AFS2)	The ACB has no waveforms inside (AFS2)
+AFS2 no válido	Invalid AFS2
+El sonido nuevo no cabe en el banco ACB: ocupa {0} bytes y su hueco {1}. Hazlo más corto (en proporción, {2:P0} de lo que dura ahora).	The new sound does not fit in the ACB bank: it takes {0} bytes and its slot {1}. Make it shorter (about {2:P0} of its current length).
+Cuando un archivo desconocido parece una tabla de textos pero no es seguro, queda aquí como propuesta. Si la confirmas se guarda para siempre y se aplica a cualquier juego (al crear un proyecto o volver a analizar).	When an unknown file looks like a table of texts but it is not certain, it stays here as a proposal. If you confirm it, it is saved for good and applied to any game (when creating a project or analyzing again).
+Importar reglas…	Import rules…
+{0} reglas importadas, {1} descartadas	{0} rules imported, {1} discarded
+Exportar reglas confirmadas…	Export confirmed rules…
+{0} reglas exportadas	{0} rules exported
+Propuestas pendientes: {0}	Pending proposals: {0}
+{0} · confianza {1:P0}	{0} · confidence {1:P0}
+Confirmar	Confirm
+Regla guardada. Vuelve a analizar para aplicarla a este juego.	Rule saved. Analyze again to apply it to this game.
+Rechazar	Reject
+Reglas confirmadas: {0}	Confirmed rules: {0}
+Reglas	Rules
+No se encuentra «{0}». ¿Se ha movido o borrado el juego original?	Cannot find "{0}". Was the original game moved or deleted?
+{0}: {1} traducciones no caben en su sitio (la primera: «{2}»). Míralas en Textos con el filtro «No caben».	{0}: {1} translations do not fit (the first one: «{2}»). See them in Texts with the “Don't fit” filter.
+No caben	Don't fit
+Traducciones que no caben en su sitio y quedarían en el idioma original	Translations that do not fit and would stay in the original language
+En este archivo todas las traducciones caben.	Every translation in this file fits.
+Bloque {0} de este archivo: {1} textos se reparten {2} bytes; gastados {3} ({4}). Este texto: original {5}, ahora {6}, puede llegar a {7} bytes.	Block {0} of this file: {1} texts share {2} bytes; {3} used ({4}). This text: original {5}, now {6}, it can reach {7} bytes.
+te pasas por {0}	{0} over
+quedan {0}	{0} left
+ Acorta textos del bloque o quedarán en original (filtro «No caben»).	 Shorten texts in the block or they will stay in the original (“Don't fit” filter).
+• {0}{1}: «{2}» ({3} bytes, sitio {4})	• {0}{1}: «{2}» ({3} bytes, room {4})
+, bloque {0}	, block {0}
+… y {0} más	… and {0} more
+{0} traducciones no caben	{0} translations do not fit
+Puedes crear el juego dejando esas en el idioma original (tus traducciones no se borran) o cancelar e ir a acortarlas.	You can create the game leaving those in the original language (your translations are not deleted) or cancel and go shorten them.
+Crear dejándolas en original	Create leaving them in the original
+Textos que no caben	Texts that do not fit
+¿Quieres ir a verlos en Textos, con el filtro «No caben»?	Do you want to see them in Texts, with the “Don't fit” filter?
+Ir a los textos	Go to the texts
+No cabe: ocupa {0} bytes y puede ocupar {1}. No se guardará hasta que lo acortes.	It does not fit: it takes {0} bytes and it can take {1}. It will not be saved until you shorten it.
+{0}: no se puede saber con seguridad a qué texto pertenece cada traducción; no se ha movido nada.	{0}: it cannot be known for sure which text each translation belongs to; nothing was moved.
+La numeración de los textos detectados había cambiado: {0} traducciones se han vuelto a poner en su texto y {1} quedan dudosas (ver reparacion.txt en la carpeta del proyecto). Hay una copia de antes en la misma carpeta.	The numbering of the detected texts had changed: {0} translations were put back on their text and {1} are doubtful (see reparacion.txt in the project folder). A copy from before is in the same folder.
+
+Buscar en todos los textos	Search all texts
+Buscar (p. ej. Phoenix, igiari, bgm)	Search (e.g. Phoenix, igiari, bgm)
+TEXTOS	TEXTS
+Ver como imagen	View as image
+Cambiar la fuente	Change the font
+Voces, música y efectos	Voices, music and effects
+Texto de prueba de las dos vistas	Test text for both views
+Páginas traducidas y revisadas (sin borradores de la máquina).	Translated and reviewed pages (no machine drafts).
+Excede los caracteres máx.: alguna línea tiene más de {0} caracteres y puede salirse del cuadro.	Over the character limit: a line has more than {0} characters and may overflow the box.
+Excede las líneas máx.: tiene más líneas de las que muestra el cuadro de texto.	Over the line limit: more lines than the text box shows.
+{0} registros de {1} bytes con {2} columnas de texto	{0} records of {1} bytes with {2} text columns
+Usar	Use
+Japón	Japan
+japonés	Japanese
+América	Americas
+americano	American
+europeo	European
+coreano	Korean
+chino	Chinese
+australiano	Australian
+Taiwán	Taiwan
+Corea	Korea
+Español	Spanish
+español	Spanish
+inglés	English
+Alemán	German
+Italiano	Italian
+Neerlandés	Dutch
+Portugués	Portuguese
+Ruso	Russian
+Coreano	Korean
+Danés	Danish
+Finés	Finnish
+Húngaro	Hungarian
+Catalán	Catalan
+Traducciones recolocadas	Translations put back in place
+Abrir la carpeta del proyecto	Open the project folder
+La numeración de los textos detectados había cambiado: {0} traducciones se han vuelto a poner en su texto. Hay una copia de antes en la carpeta del proyecto (copia-antes-de-reparar).	The numbering of the detected texts had changed: {0} translations have been put back on their own text. A copy from before is in the project folder (copia-antes-de-reparar).
+colores	colors
+colores fijos	fixed colors
+Texturas SD3 de Konami: se ven, se exportan y se reemplazan en Imágenes	Konami SD3 textures: view, export and replace them in Images
+La textura «{0}» no puede cambiar de tamaño dentro de su paquete.	The texture «{0}» cannot change size inside its package.
+Ver más ({0} sin mostrar)	Show more ({0} not shown)
+Resumen	Summary
+Formatos	Formats
+Informe	Report
+Filtrar	Filter
+Sin poder editarse todavía: {0} (archivos). Están al principio de las listas de «Formatos» y «Sin entender».	Not editable yet: {0} (files). They are at the top of the «Formats» and «Not understood» lists.
+Texto	Text
+Otros	Other
+Imagen	Image
+ACERCA DE	ABOUT
+Edición Open Source 1.0.0 (versión del programa 1.1.4).	Open Source edition 1.0.0 (program version 1.1.4).
+Software libre con licencia GPL-3.0 y condiciones adicionales (archivo LICENSE). Sin ninguna garantía.	Free software under GPL-3.0 with additional terms (LICENSE file). No warranty of any kind.

@@ -1,0 +1,32 @@
+[
+  {
+    "schema": 1,
+    "id": "we2014-nombres-48",
+    "name": "Tabla de nombres de ancho fijo, registros de 48 bytes (Winning Eleven 2014)",
+    "status": "draft",
+    "game": "Winning Eleven 2014: cpk/dt01.cpk, entradas 00531-00542 (nombres UTF-8)",
+    "notes": "Escrita a partir de notas de análisis, SIN comprobar con datos reales (el juego no está en la carpeta de pruebas). Cabecera de 32 bytes (0x/00 00 00, tamaño, tamaño); registro = [u32 id][u32 id'][nombre con relleno de ceros]; al final un índice de u16 por registro. 00537 es Shift-JIS (katakana) y no está cubierta aquí.",
+    "match": {
+      "magic": [ { "at": 0, "hex": "??000000" } ],
+      "checks": [ { "at": 4, "type": "u32", "equals_to": "file_size" } ],
+      "min_size": 128
+    },
+    "layout": { "type": "fixed_table", "start": 32, "stride": 48, "text_at": 8, "width": 40, "tail_per_record": 2 },
+    "text": { "encoding": "utf-8", "newline_crlf": false }
+  },
+  {
+    "schema": 1,
+    "id": "we2014-nombres-56",
+    "name": "Tabla de nombres de ancho fijo, registros de 56 bytes (Winning Eleven 2014)",
+    "status": "draft",
+    "game": "Winning Eleven 2014: cpk/dt01.cpk (nombres completos, UTF-8)",
+    "notes": "Igual que la de 48 bytes pero con el nombre en 48 bytes. Sin comprobar con datos reales.",
+    "match": {
+      "magic": [ { "at": 0, "hex": "??000000" } ],
+      "checks": [ { "at": 4, "type": "u32", "equals_to": "file_size" } ],
+      "min_size": 128
+    },
+    "layout": { "type": "fixed_table", "start": 32, "stride": 56, "text_at": 8, "width": 48, "tail_per_record": 2 },
+    "text": { "encoding": "utf-8", "newline_crlf": false }
+  }
+]

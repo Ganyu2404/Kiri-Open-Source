@@ -1,0 +1,87 @@
+[
+  {
+    "schema": 1,
+    "id": "bs7j-datos-modelos",
+    "name": "Datos de modelos, animaciones y efectos (sin textos)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",
+    "notes": "Entradas internas de los .pck/.dat de Bandai Namco que no son texturas: tablas de acciones/movimientos (con nombres japoneses internos como «ダッシュ» que NO se muestran), colisiones y parámetros. Los nombres de animación no son textos del juego: traducirlos rompería el enlace con las animaciones.",
+    "match": {
+      "path_regex": "^(ObjectModel|MapModel|EventAnime|Effect|Anime)/.+\\.(pck|dat)\\|.+",
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "data"
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-datos-mapa",
+    "name": "Colocación de enemigos, cofres y zonas del mapa (identificadores internos)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",
+    "notes": "Tablas con puntos de aparición, cofres, trampas y salidas; las cadenas (ENEMY_POP_1, MAP_OUT, TRE_A, group1, 立ち…) son identificadores que usan los scripts Lua, no se muestran al jugador.",
+    "match": {
+      "path_regex": "^MapAreaData/.+\\.dat$",
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "data"
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-datos-texinfo",
+    "name": "Tabla de texturas comunes (sin textos)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",
+    "notes": "Índice de las texturas de System/CommonTexPack.txp.",
+    "match": {
+      "path_regex": "^System/CommonTexInfo\\.dat$",
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "data"
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-datos-sistema",
+    "name": "Tabla de datos del juego con identificadores internos (sin textos)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",
+    "notes": "Revisadas una a una: solo tienen identificadores ASCII (BG_GRASSLAND, BUP_MELIODAS_NORMAL, EFFECT_BLOW, SE CURSOR…), rutas y números; ninguna cadena japonesa. DecodeTable.dat son 128 pares (índice, valor) sin uso conocido para el texto.",
+    "match": {
+      "path_regex": "^System/(AssistTalk|EventBgData|EventBustupData|EventEffectData|ExpData|Logo|MapInfo|SeData|ShopData|TreasureData|QuestEnemyList|DecodeTable)\\.dat$",
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "data"
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-datos-acf",
+    "name": "Configuración de sonido de CriWare (ACF, sin textos)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J)",
+    "notes": "Tabla @UTF con categorías y buses de mezcla.",
+    "match": {
+      "path_regex": "^Sound/Project\\.acf$",
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "data"
+    }
+  }
+]

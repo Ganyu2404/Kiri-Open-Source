@@ -1,0 +1,22 @@
+{
+  "texts": [
+    {
+      "id": "@exefs/code",
+      "name": "muestra0",
+      "group": "Muestra",
+      "pages": 3
+    },
+    {
+      "id": "datos/mensajes.bin",
+      "name": "muestra1",
+      "group": "Muestra",
+      "pages": 3
+    }
+  ],
+  "images": [],
+  "audio": [],
+  "video": [],
+  "maxline": 30,
+  "engine": "nintendo",
+  "fonts": {}
+}

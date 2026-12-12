@@ -1,0 +1,466 @@
+[
+  {
+    "schema": 1,
+    "id": "bs7j-systemstring",
+    "name": "Textos del sistema (id + 256 bytes)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J) · romfs System/SystemStringData.dat",
+    "notes": "Tabla de datos con cabecera u32 = nº de registros y registros de ancho fijo (start 4). Cada columna de texto es un campo UTF-8 con relleno de ceros; los anchos salen del hueco mínimo observado en todos los registros (los números de después nunca se tocan). Esta familia de tablas (count + registros de ancho fijo) es de uso general en el motor de Bandai Namco de este juego: en otro juego basta copiar la regla cambiando stride/columnas. Texto con códigos [A] [B] y %s que hay que conservar.",
+    "match": {
+      "checks": [
+        {
+          "at": 0,
+          "type": "u32",
+          "min": 1,
+          "max": 100000
+        }
+      ],
+      "path_regex": "(^|/)System/SystemStringData\\.dat$",
+      "min_size": 16,
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "fixed_table",
+      "start": 4,
+      "stride": 260,
+      "count_field": {
+        "at": 0,
+        "type": "u32"
+      },
+      "exact_size": true,
+      "text_at": 4,
+      "width": 256
+    },
+    "text": {
+      "encoding": "utf-8",
+      "newline_crlf": true
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-eventcg",
+    "name": "Galería de imágenes de evento (título)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J) · romfs System/EventCgData.dat",
+    "notes": "Tabla de datos con cabecera u32 = nº de registros y registros de ancho fijo (start 4). Cada columna de texto es un campo UTF-8 con relleno de ceros; los anchos salen del hueco mínimo observado en todos los registros (los números de después nunca se tocan). Esta familia de tablas (count + registros de ancho fijo) es de uso general en el motor de Bandai Namco de este juego: en otro juego basta copiar la regla cambiando stride/columnas.",
+    "match": {
+      "checks": [
+        {
+          "at": 0,
+          "type": "u32",
+          "min": 1,
+          "max": 100000
+        }
+      ],
+      "path_regex": "(^|/)System/EventCgData\\.dat$",
+      "min_size": 16,
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "fixed_table",
+      "start": 4,
+      "stride": 336,
+      "count_field": {
+        "at": 0,
+        "type": "u32"
+      },
+      "exact_size": true,
+      "text_at": 132,
+      "width": 64
+    },
+    "text": {
+      "encoding": "utf-8",
+      "newline_crlf": true
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-manual",
+    "name": "Manual (título y cuerpo con códigos @color/@sprite)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J) · romfs System/ManualData.dat",
+    "notes": "Tabla de datos con cabecera u32 = nº de registros y registros de ancho fijo (start 4). Cada columna de texto es un campo UTF-8 con relleno de ceros; los anchos salen del hueco mínimo observado en todos los registros (los números de después nunca se tocan). Esta familia de tablas (count + registros de ancho fijo) es de uso general en el motor de Bandai Namco de este juego: en otro juego basta copiar la regla cambiando stride/columnas. El cuerpo lleva comandos @load/@color/@sprite/@col_reset que no se deben cambiar.",
+    "match": {
+      "checks": [
+        {
+          "at": 0,
+          "type": "u32",
+          "min": 1,
+          "max": 100000
+        }
+      ],
+      "path_regex": "(^|/)System/ManualData\\.dat$",
+      "min_size": 16,
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "fixed_table",
+      "start": 4,
+      "stride": 628,
+      "count_field": {
+        "at": 0,
+        "type": "u32"
+      },
+      "exact_size": true,
+      "columns": [
+        {
+          "text_at": 4,
+          "width": 40
+        },
+        {
+          "text_at": 44,
+          "width": 576
+        }
+      ]
+    },
+    "text": {
+      "encoding": "utf-8",
+      "newline_crlf": true
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-ability",
+    "name": "Habilidades (nombre y descripción)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J) · romfs System/AbilityData.dat",
+    "notes": "Tabla de datos con cabecera u32 = nº de registros y registros de ancho fijo (start 4). Cada columna de texto es un campo UTF-8 con relleno de ceros; los anchos salen del hueco mínimo observado en todos los registros (los números de después nunca se tocan). Esta familia de tablas (count + registros de ancho fijo) es de uso general en el motor de Bandai Namco de este juego: en otro juego basta copiar la regla cambiando stride/columnas.",
+    "match": {
+      "checks": [
+        {
+          "at": 0,
+          "type": "u32",
+          "min": 1,
+          "max": 100000
+        }
+      ],
+      "path_regex": "(^|/)System/AbilityData\\.dat$",
+      "min_size": 16,
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "fixed_table",
+      "start": 4,
+      "stride": 304,
+      "count_field": {
+        "at": 0,
+        "type": "u32"
+      },
+      "exact_size": true,
+      "columns": [
+        {
+          "text_at": 4,
+          "width": 40
+        },
+        {
+          "text_at": 44,
+          "width": 172
+        }
+      ]
+    },
+    "text": {
+      "encoding": "utf-8",
+      "newline_crlf": true
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-cooking",
+    "name": "Cocina (nombre y efecto)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J) · romfs System/CookingData.dat",
+    "notes": "Tabla de datos con cabecera u32 = nº de registros y registros de ancho fijo (start 4). Cada columna de texto es un campo UTF-8 con relleno de ceros; los anchos salen del hueco mínimo observado en todos los registros (los números de después nunca se tocan). Esta familia de tablas (count + registros de ancho fijo) es de uso general en el motor de Bandai Namco de este juego: en otro juego basta copiar la regla cambiando stride/columnas.",
+    "match": {
+      "checks": [
+        {
+          "at": 0,
+          "type": "u32",
+          "min": 1,
+          "max": 100000
+        }
+      ],
+      "path_regex": "(^|/)System/CookingData\\.dat$",
+      "min_size": 16,
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "fixed_table",
+      "start": 4,
+      "stride": 256,
+      "count_field": {
+        "at": 0,
+        "type": "u32"
+      },
+      "exact_size": true,
+      "columns": [
+        {
+          "text_at": 4,
+          "width": 40
+        },
+        {
+          "text_at": 44,
+          "width": 172
+        }
+      ]
+    },
+    "text": {
+      "encoding": "utf-8",
+      "newline_crlf": true
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-material",
+    "name": "Materiales (nombre, descripción y lectura)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J) · romfs System/MaterialData.dat",
+    "notes": "Tabla de datos con cabecera u32 = nº de registros y registros de ancho fijo (start 4). Cada columna de texto es un campo UTF-8 con relleno de ceros; los anchos salen del hueco mínimo observado en todos los registros (los números de después nunca se tocan). Esta familia de tablas (count + registros de ancho fijo) es de uso general en el motor de Bandai Namco de este juego: en otro juego basta copiar la regla cambiando stride/columnas.",
+    "match": {
+      "checks": [
+        {
+          "at": 0,
+          "type": "u32",
+          "min": 1,
+          "max": 100000
+        }
+      ],
+      "path_regex": "(^|/)System/MaterialData\\.dat$",
+      "min_size": 16,
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "fixed_table",
+      "start": 4,
+      "stride": 312,
+      "count_field": {
+        "at": 0,
+        "type": "u32"
+      },
+      "exact_size": true,
+      "columns": [
+        {
+          "text_at": 4,
+          "width": 40
+        },
+        {
+          "text_at": 52,
+          "width": 172
+        },
+        {
+          "text_at": 232,
+          "width": 80
+        }
+      ]
+    },
+    "text": {
+      "encoding": "utf-8",
+      "newline_crlf": true
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-player",
+    "name": "Personajes jugables (nombre y descripción)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J) · romfs System/PlayerData.dat",
+    "notes": "Tabla de datos con cabecera u32 = nº de registros y registros de ancho fijo (start 4). Cada columna de texto es un campo UTF-8 con relleno de ceros; los anchos salen del hueco mínimo observado en todos los registros (los números de después nunca se tocan). Esta familia de tablas (count + registros de ancho fijo) es de uso general en el motor de Bandai Namco de este juego: en otro juego basta copiar la regla cambiando stride/columnas.",
+    "match": {
+      "checks": [
+        {
+          "at": 0,
+          "type": "u32",
+          "min": 1,
+          "max": 100000
+        }
+      ],
+      "path_regex": "(^|/)System/PlayerData\\.dat$",
+      "min_size": 16,
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "fixed_table",
+      "start": 4,
+      "stride": 388,
+      "count_field": {
+        "at": 0,
+        "type": "u32"
+      },
+      "exact_size": true,
+      "columns": [
+        {
+          "text_at": 4,
+          "width": 40
+        },
+        {
+          "text_at": 44,
+          "width": 208
+        }
+      ]
+    },
+    "text": {
+      "encoding": "utf-8",
+      "newline_crlf": true
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-quest",
+    "name": "Misiones (título, descripción y título corto)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J) · romfs System/QuestData.dat",
+    "notes": "Tabla de datos con cabecera u32 = nº de registros y registros de ancho fijo (start 4). Cada columna de texto es un campo UTF-8 con relleno de ceros; los anchos salen del hueco mínimo observado en todos los registros (los números de después nunca se tocan). Esta familia de tablas (count + registros de ancho fijo) es de uso general en el motor de Bandai Namco de este juego: en otro juego basta copiar la regla cambiando stride/columnas.",
+    "match": {
+      "checks": [
+        {
+          "at": 0,
+          "type": "u32",
+          "min": 1,
+          "max": 100000
+        }
+      ],
+      "path_regex": "(^|/)System/QuestData\\.dat$",
+      "min_size": 16,
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "fixed_table",
+      "start": 4,
+      "stride": 656,
+      "count_field": {
+        "at": 0,
+        "type": "u32"
+      },
+      "exact_size": true,
+      "columns": [
+        {
+          "text_at": 32,
+          "width": 40
+        },
+        {
+          "text_at": 72,
+          "width": 336
+        },
+        {
+          "text_at": 456,
+          "width": 48
+        }
+      ]
+    },
+    "text": {
+      "encoding": "utf-8",
+      "newline_crlf": true
+    }
+  },
+  {
+    "schema": 1,
+    "id": "bs7j-itemdata",
+    "name": "Objetos, equipo y accesorios (5 tablas: nombre, descripción, lectura)",
+    "status": "stable",
+    "game": "Nanatsu no Taizai: Shinjitsu no Enzai (CTR-P-BS7J) · System/ItemData.dat",
+    "notes": "Cinco tablas «u32 n + registros» encadenadas (12×320, 100×352, 30×436, 85×784, 5×60 sin textos). Nombre 40 bytes, descripción 172, lectura en kana 80 (las dos primeras tablas). Descubierto resolviendo la cadena con ids consecutivos 0,1,2 al inicio de cada registro.",
+    "match": {
+      "path_regex": "(^|/)System/ItemData\\.dat$",
+      "checks": [
+        {
+          "at": 0,
+          "type": "u32",
+          "min": 1,
+          "max": 100000
+        }
+      ],
+      "min_size": 64,
+      "games": [
+        "000400000014F800"
+      ]
+    },
+    "layout": {
+      "type": "table_chain",
+      "tables": [
+        {
+          "stride": 320,
+          "columns": [
+            {
+              "text_at": 4,
+              "width": 40
+            },
+            {
+              "text_at": 52,
+              "width": 172
+            },
+            {
+              "text_at": 240,
+              "width": 80
+            }
+          ]
+        },
+        {
+          "stride": 352,
+          "columns": [
+            {
+              "text_at": 4,
+              "width": 40
+            },
+            {
+              "text_at": 52,
+              "width": 172
+            },
+            {
+              "text_at": 272,
+              "width": 80
+            }
+          ]
+        },
+        {
+          "stride": 436,
+          "columns": [
+            {
+              "text_at": 4,
+              "width": 40
+            },
+            {
+              "text_at": 52,
+              "width": 172
+            }
+          ]
+        },
+        {
+          "stride": 784,
+          "columns": [
+            {
+              "text_at": 4,
+              "width": 40
+            },
+            {
+              "text_at": 52,
+              "width": 172
+            }
+          ]
+        },
+        {
+          "stride": 60,
+          "columns": []
+        }
+      ]
+    },
+    "text": {
+      "encoding": "utf-8",
+      "newline_crlf": true
+    }
+  }
+]
